@@ -77,5 +77,3 @@ in `batocera.conf`.
 
 The file `/userdata/system/es.arg.override` will be erased every time the CRT script
 is executed. Backing up the file is recommended.
-
-To persist the changes, execute `batocera-save-overlay`.
