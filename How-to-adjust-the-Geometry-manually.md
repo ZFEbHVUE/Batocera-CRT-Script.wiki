@@ -35,7 +35,7 @@ Then reboot
 
 ### Generate a new custom EDID file used for boot only for you custom monitor profile. (Optional)
 **1)**
-switchres 641 480 60 -f 641x480@60 -i switchres.ini -e
+`switchres 641 480 60 -f 641x480@60 -i switchres.ini -e`
 This will create a file named `custom.bin`
 
 **2)**
