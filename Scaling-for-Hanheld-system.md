@@ -26,14 +26,40 @@
 
 Find the line 
 
-`	user_mode                 auto`
+* `	user_mode                 auto`
 
 Change it to 
 
-`	user_mode                 320x240`
+* `	user_mode                 320x240`
+
+* You can also use super resolutions if you want a little bit crispier image.
+* 320*8 = 2560
+* `	user_mode                 2560x240`
+
+Also change this
+
+* `	dotclock_min              0`
+
+to this
+
+* ` 	dotclock_min              25.0`
 
 12. Save the file. 
+13. Start the GBA game again from Emulation Station
+14. Go in to the Quick Menu with [HOTKEY] + South button or shift+F1
+15. Quick Menu->Shaders->Load
+* Navigate to the Pixel-art-scaling folder
+* Then choose the `shader pixel_aa_xform.slangp`
 
+16. Go into Shader Parameters
+Change the following settings in this order
+* Force integer scaling vertically = (1.00)
+* Force integer scaling horizontally = (1.00)
+
+17. Go out of the Shader Parameters and save the shader setting.
+* Shader->Save->Save Content Directory Preset
+   
+Next time you load up any GameBoy Advance Game the settings will be applied to all games. 
 
 
 
