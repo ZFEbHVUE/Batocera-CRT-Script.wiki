@@ -64,6 +64,56 @@ Change the following settings in this order
 * Next time you load up any GameBoy Advance Game the settings will be applied to all games. 
 
 
+# Example GameBoy Advance
 
+1. Start a game from Emulation Station
+1. Go in to the Quick Menu with [HOTKEY] + South button or shift+F1
+1. Now back to the Main Menu
+1. _Settings->Video->Scaling->Aspect Ratio_
+1. Set it from Core **provided** to **custom** 
+1. Now back again to the Quick Menu 
+1. _Override->Save Content Directory Override_
+1. Exit out from the emulator and go in to the newly created folder named in this example to `VBA-M` in the folder
+
+`/userdata/system/configs/retroarch/config`
+
+9. Edit the file `gba.cfg` and delete everything except this line
+
+* `aspect_ratio_index = "23"`
+* Then add in these 3 lines
+* `custom_viewport_height = "160"`
+* `custom_viewport_width = "240"`
+* `video_scale_integer = "true"`
+
+10. Now lets make a switchres.ini override file
+
+* From the terminal type
+
+`cp /etc/switchres.ini /userdata/system/configs/retroarch/config/VBA-M/gba.switchres.ini`
+
+11. Edit the file `gba.switchres.ini`
+
+Find the line 
+
+* `	user_mode                 auto`
+
+Change it to 
+
+* `	user_mode                 320x240`
+
+* You can also use super resolutions if you want a little bit crispier image.
+* 320*8 = 2560
+* `	user_mode                 2560x240`
+
+Also change this
+
+* `	dotclock_min              0`
+
+to this
+
+* ` 	dotclock_min              25.0`
+
+
+* Next time you load up any GameBoy Advance Game the settings will be applied to all games. 
 
 
