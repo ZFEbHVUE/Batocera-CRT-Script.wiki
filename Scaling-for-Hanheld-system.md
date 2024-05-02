@@ -58,8 +58,10 @@ Change the following settings in this order
 
 17. Go out of the Shader Parameters and save the shader setting.
 * Shader->Save->Save Content Directory Preset
-   
-Next time you load up any GameBoy Advance Game the settings will be applied to all games. 
+* file named `gba.slangp` will now be saved to the directory 
+* `/userdata/system/configs/retroarch/config/VBA-M`
+
+* Next time you load up any GameBoy Advance Game the settings will be applied to all games. 
 
 
 
