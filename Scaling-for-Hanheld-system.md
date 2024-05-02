@@ -1,4 +1,4 @@
-# Example GameBoy Advance
+# Example GameBoy Advance using a shader
 
 1. Start a game from Emulation Station
 1. Go in to the Quick Menu with [HOTKEY] + South button or shift+F1
