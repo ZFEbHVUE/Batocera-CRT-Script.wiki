@@ -4,4 +4,5 @@ If you would like to contribute to the wiki page then see examples here [Awesome
 
 and make a pull request by uploading files to the folder 
 
-`wiki_page_contributions`
+`Batocera-CRT-Script/wiki_page/wiki_page_contributions`
+
