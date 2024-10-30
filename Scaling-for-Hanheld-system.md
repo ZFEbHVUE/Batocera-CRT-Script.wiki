@@ -53,8 +53,8 @@ to this
 
 16. Go into Shader Parameters
 Change the following settings in this order
-* Force integer scaling vertically = (1.00)
 * Force integer scaling horizontally = (1.00)
+* Force integer scaling vertically = (1.00)
 
 17. Go out of the Shader Parameters and save the shader setting.
 * Shader->Save->Save Content Directory Preset
