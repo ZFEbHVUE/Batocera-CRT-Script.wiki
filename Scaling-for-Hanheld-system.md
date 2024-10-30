@@ -47,7 +47,7 @@ to this
 12. Save the file. 
 13. Start the GBA game again from Emulation Station
 14. Go in to the Quick Menu with [HOTKEY] + South button or shift+F1
-15. Quick Menu->Shaders->Load
+15. Quick Menu->Shaders->Load Preset
 * Navigate to the Pixel-art-scaling folder
 * Then choose the `shader pixel_aa_xform.slangp`
 
