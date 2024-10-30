@@ -57,7 +57,7 @@ Change the following settings in this order
 * Force integer scaling vertically = (1.00)
 
 17. Go out of the Shader Parameters and save the shader setting.
-* Shader->Save->Save Content Directory Preset
+* Shaders->Save Preset->Save Content Directory Preset
 * file named `gba.slangp` will now be saved to the directory 
 * `/userdata/system/configs/retroarch/config/VBA-M`
 
