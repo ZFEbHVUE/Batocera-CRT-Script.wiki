@@ -98,7 +98,8 @@ Change the following settings in this order
 9. Edit the file `gba.cfg` and delete everything except this line
 
 * `aspect_ratio_index = "23"`
-* Then add in these 3 lines
+* Then add in these 4 lines
+* `menu_linear_filter = "true"`
 * `custom_viewport_height = "160"`
 * `custom_viewport_width = "240"`
 * `video_scale_integer = "true"`
