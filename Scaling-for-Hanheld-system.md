@@ -155,7 +155,7 @@ Change the following settings in this order
 
 ***
 
-# Example GameBoy Advance - Not recommended 
+# Example GameBoy Advance - Without using a shader (not recommended) 
 
 1. Start a game from Emulation Station
 1. Go in to the Quick Menu with [HOTKEY] + South button or shift+F1
