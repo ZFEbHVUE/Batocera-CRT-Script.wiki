@@ -136,21 +136,28 @@ Change the following settings in this order
 
 * Next time you load up any Game Gear Game the settings will be applied to all games. 
 
-***
+# Overlays in Retroarch using a shader
 
-* **In v39 the shader `shader pixel_aa_xform.slangp` is not here by default since it was created before v39 was released.**
-* **It was requested and created by fishku for just this particular use-case.** 
-* **To add it into batocera do the following.**
+Edit the file *.*.cfg and add these lines
 
-1. Download the latest nightly release of Retroarch from the [libretro build-bot ](https://buildbot.libretro.com/nightly/linux/x86_64/)
-2. Find the latest version of RetroArch.7z and download it
-3. Extract the contend of the folder 
-* `RetroArch.7z\RetroArch-Linux-x86_64\RetroArch-Linux-x86_64.AppImage.home\.config\retroarch\shaders\shaders_slang`
-4. Connect to you Batocera installation and navigate to the folder 
-* `/usr/share/batocera/shaders`
-5. Copy the files from the folder you just extracted and overwrite the files
-6. Don't forget to save the overlay from the terminal 
-* batocera-save-overlay
+* aspect_ratio_index = "24"
+* auto_shaders_enable = "true"
+* input_osk_overlay_opacity = "0.700000"
+* input_overlay = "~/configs/retroarch/overlays/borders/overlay_name.cfg"
+* input_overlay_enable = "true"
+* input_overlay_enable_autopreferred = "true"
+* input_overlay_opacity = "0.700000"
+* input_overlay_scale_landscape = "1.000000"
+* input_overlay_scale_portrait = "1.000000"
+* input_overlay_behind_menu = "true"
+
+Overlays are in the folder
+
+`/userdata/system/Batocera-CRT-Script/extra/overlays`
+
+Copy the borders folder to
+
+`/userdata/system/configs/retroarch/overlays/`
 
 
 ***
