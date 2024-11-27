@@ -1,4 +1,4 @@
-## GunCon2 Micro-Calibrations Guide
+## GunCon2 Micro-Calibrations
 
 
 Micro Calibrations in-game
