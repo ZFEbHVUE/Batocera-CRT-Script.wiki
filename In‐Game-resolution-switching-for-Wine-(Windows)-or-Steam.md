@@ -94,4 +94,13 @@ For arcade_15 its
 
 = `batocera-resolution setMode 480x240.60.00031`
 
+For ntsc its 
+`480x240.60.00026:480x240 1.0:0:0 15KHz 59.94Hz`
+
+=
+ 
+`480x240.60.00026`
+
+= `batocera-resolution setMode 480x240.60.00026`
+
 
