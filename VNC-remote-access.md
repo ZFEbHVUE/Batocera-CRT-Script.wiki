@@ -7,9 +7,9 @@ Example:
 
 Recommended Clients
 
-[TightVNC](https://www.tightvnc.com/download.php)
-
 [TigerVNC](https://github.com/TigerVNC/tigervnc/releases)
+
+[TightVNC](https://www.tightvnc.com/download.php)
 
 [UltraVNC](https://uvnc.com/downloads/ultravnc.html)
 
