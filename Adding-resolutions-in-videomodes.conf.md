@@ -17,7 +17,7 @@ It should output two lines similar to this:
 
 Now we know that it works for you monitor profile. 
 
-Now let's add it to `videomodes.conf`
+Now let's add it to the available videomodes
 
 Edit both files : `/userdata/system/videomodes.conf` & `/userdata/system/videomodes.conf.bak`
 
