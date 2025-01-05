@@ -29,7 +29,7 @@ Now lets break it up.
 
 Lets look at the first line.
 
-240x240.60.00001:240x240 1.0:0:0 15KHz 60Hz
+`240x240.60.00001:240x240 1.0:0:0 15KHz 60Hz`
 
 The first section is the resolution `240x240.60` 
 
