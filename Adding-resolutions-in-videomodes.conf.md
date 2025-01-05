@@ -19,16 +19,29 @@ Now we know that it works for you monitor profile.
 
 Now let's add it to `videomodes.conf`
 
-Edit: `/userdata/system/videomodes.conf`
+Edit both files : `/userdata/system/videomodes.conf` & `/userdata/system/videomodes.conf.bak`
 
-`384x224.60.00:384x224 60 Hz`
+Now lets lets look at how the resolutions are added.
 
-The first line `384x224.60.00` is what is read by switchres. 
+We are going to use the monitor profile `arcade_15` as a reference for this. 
 
-The second line after `:` is what is displayed in video modes in Emulation Station. 
+Now lets break it up. 
 
-In this example it is `384x224 60 Hz`
+Lets look at the first line.
 
-You can name it to whatever you want but it is easier to name it to the resolution you added. 
+240x240.60.00001:240x240 1.0:0:0 15KHz 60Hz
 
-That's it. Just save the file and the resolution is added. 
+The first section is the resolution `240x240.60` 
+
+The second is the number `00001` in the list
+
+The third after `:` is the text displayed in Emulation Station and also the geometry adjustments read by switchres
+`240x240 1.0:0:0 15KHz 60Hz`
+
+Ok so lets now add the resolution to the conf files. 
+
+`384x216.60.00054:384x216 1.0:0:0 15KHz 60Hz`
+
+it should be placed at the bottom of the files and the number needs to be `54` since the resolution above ends with `53`
+
+That's it. Just save the files and the resolution is added. 
