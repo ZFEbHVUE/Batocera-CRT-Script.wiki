@@ -1,47 +1,51 @@
-### How to add and test resolutions
-  
-Let's start with adding the resolution **384x224@60hz**
+# How to Add and Test Resolutions on Batocera for CRT Use  
 
-From terminal type
+This guide will walk you through adding and testing the resolution **384x224@60Hz** on your CRT setup.  
 
-`switchres 384 224 60 -i switchres.ini -c`
+## Step 1: Test the Resolution  
 
-Or using the force `-f` command like this
+1. Open the terminal and type the following command to test the resolution:  
+   ```bash
+   switchres 384 224 60 -i switchres.ini -c
+   ```  
+   Alternatively, you can use the `-f` (force) command to specify the resolution name:  
+   ```bash
+   switchres 384 224 60 -f 384x224@60 -i switchres.ini -c
+   ```  
 
-`switchres 384 224 60 -f 384x224@60 -i switchres.ini -c`
+2. After running the command, you should see an output similar to this:  
+   ```  
+   Switchres: Calculating best video mode for 384x224@60.000000 orientation: normal  
+   Switchres: Modeline "384x224_50 15.600000KHz 50.000000Hz" 7.378800 384 395 430 473 224 259 261 312   -hsync -vsync  
+   ```  
+   If the output appears without errors, this resolution is compatible with your monitor profile.  
 
-It should output two lines similar to this: 
+---
 
-`Switchres: Calculating best video mode for 384x224@60.000000 orientation: normal`
-`Switchres: Modeline "384x224_50 15.600000KHz 50.000000Hz" 7.378800 384 395 430 473 224 259 261 312   -hsync -vsync`
+## Step 2: Add the Resolution to the Available Video Modes  
 
-Now we know that it works for you monitor profile. 
+1. Open the following files in a text editor:  
+   - `/userdata/system/videomodes.conf`  
+   - `/userdata/system/videomodes.conf.bak`  
 
-Now let's add it to the available videomodes
+2. Understand the format used in these files by reviewing an existing resolution entry. For example:  
+   ```  
+   240x240.60.00001:240x240 1.0:0:0 15KHz 60Hz  
+   ```  
+   - **First section:** The resolution (`240x240.60`)  
+   - **Second section:** A unique number in the list (`00001`)  
+   - **Third section:** The text displayed in EmulationStation and the geometry adjustments read by `switchres` (`240x240 1.0:0:0 15KHz 60Hz`)  
 
-Edit both files : `/userdata/system/videomodes.conf` & `/userdata/system/videomodes.conf.bak`
+3. Add the new resolution entry at the bottom of both files. Use the next sequential number based on the last entry in the file. For instance:  
+   ```  
+   384x224.60.00054:384x224 1.0:0:0 15KHz 60Hz  
+   ```  
+   In this example:  
+   - The resolution is `384x224.60`  
+   - The unique number is `00054` because the previous entry ended with `53`  
 
-Now lets lets look at how the resolutions are added.
+4. Save the changes to both `videomodes.conf` and `videomodes.conf.bak`.  
 
-We are going to use the monitor profile `arcade_15` as a reference for this. 
+---
 
-Now lets break it up. 
-
-Lets look at the first line.
-
-`240x240.60.00001:240x240 1.0:0:0 15KHz 60Hz`
-
-The first section is the resolution `240x240.60` 
-
-The second is the number `00001` in the list
-
-The third after `:` is the text displayed in Emulation Station and also the geometry adjustments read by switchres
-`240x240 1.0:0:0 15KHz 60Hz`
-
-Ok so lets now add the resolution to the conf files. 
-
-`384x216.60.00054:384x216 1.0:0:0 15KHz 60Hz`
-
-it should be placed at the bottom of the files and the number needs to be `54` since the resolution above ends with `53`
-
-That's it. Just save the files and the resolution is added. 
+Once you’ve saved the files, the resolution **384x224@60Hz** will be added to the system and ready for use.  
