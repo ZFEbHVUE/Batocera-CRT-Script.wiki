@@ -1,55 +1,61 @@
-## GunCon2 Micro-Calibrations
+## GunCon2 Micro-Calibrations  
 
+### In-Game Micro-Calibrations  
 
-Micro Calibrations in-game
+- **Button C + D-pad left/right** → Decrease `x-min` → Use this if your gun is off the left side of the screen.  
+- **Button C + D-pad up/down** → Increase `x-max` → Use this if your gun is off the right side of the screen.  
 
-Button C + D-pad left/right → decrease x-min → apply if your gun is out on left of the screen
+### Issue with Micro-Calibrations  
 
-Button C + D-pad up/down → increase x-max → apply if your gun is out on right of the screen
+The GunCon2 micro-calibrations reset on reboot and vary across different resolutions. To ensure the calibrations persist, follow the steps below:  
 
+---
 
-The GunCon2 Micro-Calibrations will reset on reboot and is also not the same for every resolution.
-So let's solve that
+### Step 1: Capture Calibration Values  
 
-When you have calibrated a core/emulator/application with micro calibrations do the following
+1. **SSH into your system** and run the following command:  
+   ```bash
+   evtest
+   ```  
 
-SSH
+2. Select the device:  
+   ```bash
+   Namco GunCon 2
+   ```  
 
-`evtest`
+3. Look for the following event code and values:  
+   ```
+       Event code 3 (ABS_RX)
+         Value      0
+         Min      135
+         Max      735
+   ```  
 
-Choose
+4. Write down the `Min` and `Max` values:  
+   - `min = -m 135`  
+   - `max = -M 735`  
 
-`Namco GunCon 2`
+---
 
-Look at value 
+### Step 2: Edit the Calibration Script  
 
-`    Event code 3 (ABS_RX)`
+1. Open the file `/userdata/system/scripts/1_GunCon2.sh` for editing.  
 
-`      Value      0`
+2. Find the section for the emulator or core you are calibrating. For example, under **Nintendo NES**, locate the following line:  
+   ```bash
+   #if [[ "$4" == "nestopia" ]]; then evdev-joystick --e /dev/input/by-id/usb-0b9a_016a-event-mouse -m 122 -M 730 -a 3 -f 0; fi
+   ```  
 
-`      Min      135`
+3. Remove the `#` at the beginning of the line to uncomment it. Replace the existing `-m` and `-M` values with your calibration values:  
+   ```bash
+   if [[ "$4" == "nestopia" ]]; then evdev-joystick --e /dev/input/by-id/usb-0b9a_016a-event-mouse -m 135 -M 735 -a 3 -f 0; fi
+   ```  
 
-`      Max      735`
+4. Save the file.  
 
-Write the last two values down
+---
 
-min = `-m 135`
+### Step 3: Apply the Calibration  
 
-max = `-M 735`
+The new calibration values will now be saved and automatically applied the next time you start the emulator.  
 
-Now lets edit 
-`/userdata/system/scripts/1_GunCon2.sh`
-
-In this example we are editing Nestopia under 
-
-**## Nintendo NES ##**
-
-`#if [[ "$4" == "nestopia" ]]; then evdev-joystick --e /dev/input/by-id/usb-0b9a_016a-event-mouse -m 122 -M 730 -a 3 -f 0; fi`
-
-Remove the `#` then replace them with your values.
-
-`if [[ "$4" == "nestopia" ]]; then evdev-joystick --e /dev/input/by-id/usb-0b9a_016a-event-mouse -m 135 -M 735 -a 3 -f 0; fi`
-
-Save the file
-
-These values are now saved and will be applied next time you start the emulator.
