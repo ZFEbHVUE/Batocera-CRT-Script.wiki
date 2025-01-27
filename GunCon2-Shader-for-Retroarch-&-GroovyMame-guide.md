@@ -1,32 +1,37 @@
-## RetroArch
 
-* Button Select (Hotkey) + A
+## RetroArch  
 
-* Quick Menu->Shaders->Video Shaders (ON)->Load->misc->image-adjustment.slangp
-* ->Shader Parameters
-* Play around with the options
-> Black level, Brightness Boost and if you like Luminance.
+1. Press **Button Select (Hotkey) + A** to access the Quick Menu.  
 
-This will give you perfect accuracy with the GunCon2.
+2. Navigate to:  
+   - **Quick Menu** → **Shaders** → **Video Shaders (ON)** → **Load** → `misc` → `image-adjustment.slangp`  
+   - Then go to **Shader Parameters**.  
 
-Don't forget to save you game shader setting
+3. Adjust the following parameters to achieve perfect accuracy with the GunCon2:  
+   - **Black Level**  
+   - **Brightness Boost**  
+   - Optionally: **Luminance**  
 
-* Quick Menu->Shaders->Save->Save Game Preset
+4. Save your shader settings for the specific game:  
+   - **Quick Menu** → **Shaders** → **Save** → **Save Game Preset**  
 
+---
 
-***
+## MAME (GroovyMAME)  
 
-## Mame (GroovyMame) 
+### GunLight Plugin Setup  
 
-GunLight Plugin Setup
+1. While the game is running and both the **Gun** and **Gamepad** are connected:  
+   - Press **Hotkey + A** (or **TAB** on the keyboard).  
 
+2. Navigate to:  
+   - **Plugin Options** → **GunLight** → **Add GunLight Button**  
 
-* In-Game while game is running and Gun+Gamepad connected do the following
-* Hotkey+A (or TAB on Keyboard )
-* Plugin Options->GunLight->Add gunlight button
+---
 
-**Important**
-The Guns are setup with using some kind of piggy backing on the connected controller.
-One controller connected for every gun used. A wired gamepad is recommended since it will not disconnect during play.
+### Important Notes  
 
-So make sure you have a GamePad Connected.
+- The guns are set up by piggybacking on the connected controller.  
+- You will need one controller connected for each gun you use.  
+- It is recommended to use a **wired gamepad**, as it will not disconnect during gameplay.  
+```
