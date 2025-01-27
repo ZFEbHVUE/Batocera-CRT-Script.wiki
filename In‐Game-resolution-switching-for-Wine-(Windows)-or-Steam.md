@@ -1,55 +1,62 @@
-Using padtokey profile
+## In‐Game Resolution Switching for Wine (Windows) or Steam  
 
-This example is for steam and the game **Teenage Mutant Ninja Turtles Shredder's Revenge**
+### Using PadToKey Profile  
 
-* Hold down button A (South)
-* Under OPTIONS
-* CREATE PADTOKEY PROFILE
-* Navigate all the way down to COMBINATIONS
-* Select Hotkey+South
-* Set it to any key you like
-* Save the profile 
+This example demonstrates resolution switching for **Steam** and the game **Teenage Mutant Ninja Turtles Shredder's Revenge**.  
 
-Edit the padtokey file
-````
-/userdata/roms/steam/Teenage Mutant Ninja Turtles Shredder's Revenge.steam.keys
-````
-Replace 
-````
-        {
-            "trigger": [
-                "b",
-                "hotkey"
-            ],
-            "type": "key",
-            "target": "KEY_A"
-        }
-````
+1. Hold down **button A (South)**.  
+2. Navigate to **OPTIONS** and **CREATE PADTOKEY PROFILE**.  
+3. Scroll down to **COMBINATIONS**.  
+4. Select **Hotkey + South** and assign it to any key of your choice.  
+5. Save the profile.  
 
-With this and change the Hotkey combo to trigger L2
-````
-        {
-            "trigger": [
-                "hotkey",
-                "l2"
-            ],
-            "type": "exec",
-            "target": "batocera-resolution setMode 480x240.60.00031",
-            "description": "Switch Resolution"
-        }
-````
+---
 
+### Edit the PadToKey File  
 
-Start game in 480x270p then switch resolution to 480x240p using Hotkey+L2 (left analog trigger)
+Locate and open the PadToKey file for the game:  
+```  
+/userdata/roms/steam/Teenage Mutant Ninja Turtles Shredder's Revenge.steam.keys  
+```  
 
+Replace the following block:  
+```json
+{
+    "trigger": [
+        "b",
+        "hotkey"
+    ],
+    "type": "key",
+    "target": "KEY_A"
+}
+```  
 
-***
+With this, and change the hotkey combination to trigger **L2**:  
+```json
+{
+    "trigger": [
+        "hotkey",
+        "l2"
+    ],
+    "type": "exec",
+    "target": "batocera-resolution setMode 480x240.60.00031",
+    "description": "Switch Resolution"
+}
+```  
 
+---
 
+### Starting and Switching Resolutions  
 
-This is how it should look
+1. Start the game in **480x270p**.  
+2. Switch to **480x240p** during gameplay using **Hotkey + L2** (left analog trigger).  
 
-````
+---
+
+### Final PadToKey Configuration  
+
+This is how the file should look after editing:  
+```json
 {
     "actions_player1": [
         {
@@ -72,35 +79,39 @@ This is how it should look
         }
     ]
 }
-````
+```  
 
-## Resolution Note
+---
 
+## Resolution Note  
 
-batocera-resolution setMode 480x240.60.00031
+The `batocera-resolution setMode 480x240.60.00031` value may vary depending on your monitor profile.  
 
-Might be different for your monitor profile. 
+To find the correct resolution for your setup:  
 
-Open the file 
+1. Open the file:  
+   ```  
+   /userdata/system/videomodes.conf  
+   ```  
 
-````/userdata/system/videomodes.conf````
+2. Look for the relevant entry. For example:  
 
-For arcade_15 its 
-`480x240.60.00031:480x240 1.0:0:0 15KHz 60Hz`
+   **For arcade_15**:  
+   ```  
+   480x240.60.00031:480x240 1.0:0:0 15KHz 60Hz  
+   ```  
+   - Equivalent:  
+     ```  
+     batocera-resolution setMode 480x240.60.00031  
+     ```  
 
-=
- 
-`480x240.60.00031`
-
-= `batocera-resolution setMode 480x240.60.00031`
-
-For ntsc its 
-`480x240.60.00026:480x240 1.0:0:0 15KHz 59.94Hz`
-
-=
- 
-`480x240.60.00026`
-
-= `batocera-resolution setMode 480x240.60.00026`
+   **For NTSC**:  
+   ```  
+   480x240.60.00026:480x240 1.0:0:0 15KHz 59.94Hz  
+   ```  
+   - Equivalent:  
+     ```  
+     batocera-resolution setMode 480x240.60.00026  
+     ```  
 
 
