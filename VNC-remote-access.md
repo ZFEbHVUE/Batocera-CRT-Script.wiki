@@ -1,21 +1,27 @@
-By default the script installs a VNC server that can be started from terminal using the command
-`vnc`
+# VNC Remote Access
 
-Example:
+By default, the Batocera CRT Script installs a VNC server that can be started from the terminal using the following command:
 
-`[root@BATOCERA /userdata/system]# vnc`
+```
+vnc
+```
 
-Recommended Clients
+### Example
 
-[TigerVNC](https://github.com/TigerVNC/tigervnc/releases)
+```
+[root@BATOCERA /userdata/system]# vnc
+```
 
-[TightVNC](https://www.tightvnc.com/download.php)
+## Recommended VNC Clients
 
-[UltraVNC](https://uvnc.com/downloads/ultravnc.html)
+- [TigerVNC](https://github.com/TigerVNC/tigervnc/releases)
+- [TightVNC](https://www.tightvnc.com/download.php)
+- [UltraVNC](https://uvnc.com/downloads/ultravnc.html)
 
-You can also use the command 
-`vnc-scaled` 
+You can also use the `vnc-scaled` command for a 1920x1080 output when configuring from your desktop PC. This will provide more screen space for configuration tasks.
 
-for an output of 1920x1080 when doing your configuration from your desktop PC to get more screen space.
-But doing so it is recommended to have your crt on another av channel or off when doing so. 
-This is only to be used when using the xfce window manager (f1 key) 
+### Important Note:
+
+If you choose to use `vnc-scaled`, it is recommended to either switch your CRT to another AV channel or turn it off while using this mode. 
+
+The `vnc-scaled` command should only be used when the XFCE window manager is active (activated by pressing the F1 key).
