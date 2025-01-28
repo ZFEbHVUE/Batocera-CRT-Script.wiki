@@ -1,6 +1,6 @@
-# switchres.ini Override
 
-## Forcing Super Resolution for Specific Games in RetroArch
+
+## Forcing Super Resolution for Specific Games in a sub-folder RetroArch
 
 1. Create a new under-folder in `/userdata/roms/psx/`
    - Name the folder `super_res`
