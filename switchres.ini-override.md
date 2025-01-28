@@ -2,7 +2,7 @@
 
 ## Forcing Super Resolution for Specific Games in a sub-folder for RetroArch
 
-1. Create a new under-folder in `/userdata/roms/psx/`
+1. Create a new sub-folder in `/userdata/roms/psx/`
    - Name the folder `super_res`
 
 2. Place the games you want to force a super resolution for in this folder:
@@ -45,7 +45,7 @@ This will trigger the super resolution 2560.
 To make geometry adjustments for specific games in RetroArch, follow these steps:
 
 ### 1. Create a New Folder
-- Create a new folder under `/userdata/roms/psx/` and name it `capcom`.
+- Create a new sub-folder under `/userdata/roms/psx/` and name it `capcom`.
 
 ### 2. Place the Games
 - Place the games you want to adjust the geometry for into the `capcom` folder:
