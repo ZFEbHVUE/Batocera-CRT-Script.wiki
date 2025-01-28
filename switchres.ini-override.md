@@ -1,6 +1,6 @@
 
 
-## Forcing Super Resolution for Specific Games in a sub-folder RetroArch
+## Forcing Super Resolution for Specific Games in a sub-folder for RetroArch
 
 1. Create a new under-folder in `/userdata/roms/psx/`
    - Name the folder `super_res`
@@ -40,7 +40,7 @@
 This will trigger the super resolution 2560.
 
 
-# Individual Geometry Adjustments for Specific Games in RetroArch
+# Individual Geometry Adjustments for Specific Games in a sub-folder for RetroArch
 
 To make geometry adjustments for specific games in RetroArch, follow these steps:
 
