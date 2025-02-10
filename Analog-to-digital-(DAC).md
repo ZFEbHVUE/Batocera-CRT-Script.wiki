@@ -13,6 +13,11 @@
 
 ![Cabledeconn DP2VGA PCB](https://github.com/ZFEbHVUE/Batocera-CRT-Script/blob/main/wiki_page/Cabledeconn_PCB.jpg)  
 
+Llano Display Port DP to VGA Adapter
+
+![Cabledeconn DP2VGA](https://github.com/ZFEbHVUE/Batocera-CRT-Script/blob/main/wiki_page/Llano_Display_Port_DP_to_VGA.png)  
+
+![Cabledeconn DP2VGA PCB](https://github.com/ZFEbHVUE/Batocera-CRT-Script/blob/main/wiki_page/Llano_Display_Port_DP_to_VGA_specs.png)  
 ---
 
 ## Fix for the Flimsy VGA Connection on the DAC  
