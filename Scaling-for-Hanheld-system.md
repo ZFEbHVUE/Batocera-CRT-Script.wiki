@@ -33,7 +33,7 @@
 14. Go into the Quick Menu with [HOTKEY] + South button or Shift+F1  
 15. Quick Menu -> Shaders -> Load Preset
    - Navigate to the Pixel-art-scaling folder
-   - Then choose the `shader pixel_aa_xform.slangp`
+   - Then choose the `shader pixel_aa_xform.slangp` or `box_filter_aa_xform.slangp` (more lightweight) 
 16. Go into Shader Parameters and change the following settings in this order:
    - Force integer scaling horizontally = (1.00)
    - Force integer scaling vertically = (1.00)
@@ -80,7 +80,7 @@ The original hardware internally outputs 160x144 pixels, then horizontally stret
 14. Go into the Quick Menu with [HOTKEY] + South button or Shift+F1  
 15. Quick Menu -> Shaders -> Load Preset
     - Navigate to the Pixel-art-scaling folder
-    - Then choose the `shader pixel_aa_xform.slangp`
+    - Then choose the `shader pixel_aa_xform.slangp` or `box_filter_aa_xform.slangp` (more lightweight) 
 16. Go into Shader Parameters and change the following settings in this order:
     - Force aspect ratio = (0.00)
     - Horizontal aspect ratio = (4.00)
