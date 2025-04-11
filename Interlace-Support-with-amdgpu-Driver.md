@@ -8,6 +8,7 @@ For more details, refer to the [GroovyArcade Wiki](https://gitlab.com/groovyarca
 
 ### Support for the Following dGPUs is Available Only in the Upcoming v42 Release  
 
+- RX 6400
 - RX 6500 XT  
 - RX 6600  
 - RX 6600 XT  
