@@ -230,6 +230,28 @@ This list contains **hopefully** all mobile, embedded, PRO, and OEM-only AMD APU
 - Ryzen AI 9 365
 - Ryzen AI 9 HX 370
 
+---
+
+## 🧱 Phoenix / Hawk Point (RDNA 3 – DCN 3.1.4, Zen 4)
+
+> Ryzen 7040 / 8040 Series APUs with RDNA3 GPU (Radeon 780M/760M); confirmed interlace support via Calamity and Gentoo Wiki
+
+- Ryzen 5 7540U / 7640U  
+- Ryzen 7 7840U / 7840HS / 7840H  
+- Ryzen 9 7940HS / 7940H  
+- Ryzen Z1 / Z1 Extreme  
+- Ryzen 5 8540U  
+- Ryzen 7 8640U  
+- Ryzen 7 8845HS  
+- Ryzen 9 8945HS  
+- PRO 7640U / 7840U / 7540U  
+- PRO 8640U / 8845HS
+
+✅ All Phoenix and Hawk Point APUs confirmed interlace-capable via `amdgpu` driver (DCN 3.1+)
+
+📚 [Gentoo Wiki – AMDGPU Feature Support](https://wiki.gentoo.org/wiki/AMDGPU#Feature_support)
+
+---
 
 ## 📝 Notes
 
