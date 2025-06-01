@@ -1,3 +1,103 @@
+# AMD dGPUs Supporting Interlaced Output via the Linux `amdgpu` Driver
+
+> ✅ **Confirmed Interlace Support**  
+> ❌ **Excluded**: Sea Islands (GCN 2.x), Bonaire, Kabini, Kaveri, Hawaii, Mullins, HD7790, R7 260, R9 290, R7 360, R9 390  
+> 🔎 **Scope**: Discrete GPUs only (no APUs), including OEM, PRO, FirePro, Embedded
+
+---
+
+## 🟣 GCN 1.x – *Southern Islands* (DCE 6.x)
+
+- Radeon HD 7730/7750/7770  
+- Radeon HD 7850/7870  
+- Radeon HD 7950/7970 / 7990  
+- Radeon R7 240/250/250X  
+- Radeon R7 265  
+- Radeon R9 270/270X  
+- Radeon R9 280/280X  
+- Radeon R7 340/350/350X  
+- Radeon R5 240 / R5 430 / R5 435  
+- Radeon 520 (Oland variant)  
+- FirePro W600 / W5000 / W7000 / W8000 / W9000  
+- FirePro S7000 / S9000 / S10000  
+- Embedded Radeon E8860
+
+✅ All confirmed via amdgpu (GCN 1.0)
+
+---
+
+## 🔵 GCN 3.x – *Volcanic Islands* (DCE 10/11)
+
+- Radeon R9 285 / 380 / 380X  
+- Radeon R9 Fury / Fury X / Nano  
+- Radeon Pro Duo (2016)  
+- FirePro W7100  
+- FirePro S7150 / S7150 ×2  
+- Embedded Radeon E8950
+
+✅ Interlace supported (Tonga/Fiji-based)  
+❌ GCN 2.x (Sea Islands) excluded
+
+---
+
+## 🟢 Polaris – *GCN 4.x / Arctic Islands*
+
+- Radeon RX 460 / 470 / 480  
+- Radeon RX 550 / 560 / 570 / 580 / 590  
+- Radeon RX 540 / 550X / 540X  
+- Radeon 530 / 535 / 520 (Polaris variant)  
+- Radeon Pro WX 3100 / 3200 / 4100 / 5100 / 7100  
+- Embedded Radeon E9260 / E9550 / E9560 / E9170
+
+✅ Full interlace support across all Polaris dGPUs
+
+---
+
+## 🔴 Vega – *GCN 5.x*
+
+- Radeon RX Vega 56 / 64  
+- Radeon VII  
+- Radeon Vega Frontier Edition  
+- Radeon Pro WX 8200 / WX 9100  
+- Radeon Pro V340
+
+✅ Interlace supported (confirmed for Vega 10/20)
+
+---
+
+## 🟠 RDNA 1 – Navi 1x (DCN 2.0)
+
+- Radeon RX 5300 / 5300 XT / 5500 / 5500 XT  
+- Radeon RX 5600 XT / 5700 / 5700 XT  
+- Radeon Pro W5500 / W5700  
+- Apple Radeon Pro W5700X
+
+✅ All RDNA1 GPUs support 1080i and standard interlace modes
+
+---
+
+## 🔵 RDNA 2 – Navi 2x (DCN 3.x)
+
+- Radeon RX 6400 / 6500 XT / 6600 / 6600 XT / 6650 XT  
+- Radeon RX 6700 XT / 6750 XT / 6800 / 6800 XT / 6900 XT  
+- Radeon Pro W6400 / W6600 / W6800  
+- Radeon Pro V620  
+- Apple Radeon Pro W6900X Duo
+
+✅ All Navi 2x dGPUs confirmed with interlace support
+
+---
+
+## 🟣 RDNA 3 – Navi 3x (DCN 3.2+)
+
+- Radeon RX 7600 / 7700 XT / 7800 XT / 7900 XT / 7900 XTX  
+- Radeon Pro W7500 / W7600 / W7800 / W7900
+
+✅ Latest RDNA3 dGPUs support interlace via HDMI/DP
+
+---
+
+
 # ✅ AMD APUs with Confirmed Interlace Support via `amdgpu`
 This list contains **hopefully** all mobile, embedded, PRO, and OEM-only AMD APUs that support interlaced video output via the open-source `amdgpu` driver. Grouped by architecture and based on the GroovyArcade wiki, AMD specs, and community testing.
 
@@ -131,4 +231,13 @@ This list contains **hopefully** all mobile, embedded, PRO, and OEM-only AMD APU
 - Ryzen AI 9 HX 370
 
 
-🛠️ Verified via: GroovyArcade wiki, AMD documentation, Wikipedia APU tables, and cross-matched known DCN generations.
+## 📝 Notes
+
+- Interlace support
+- Output via DP only; no native analog on more modern cards where DVI-I/VGA is missing.
+- Embedded and OEM variants use the same silicon and thus inherit support.
+
+📚 Sources:  
+- [GroovyArcade GPU Support Wiki](https://gitlab.com/groovyarcade/support/-/wikis/2-Pre-Requisites-and-Installation/2.1-Hardware-Suggestions-General#interlace-support-with-amdgpu-driver)  
+- [Wikipedia: AMD GPUs](https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units#Desktop_GPUs)  
+- [AMD Official GPU Specs](https://www.amd.com/en/products/specifications/graphics.html)
