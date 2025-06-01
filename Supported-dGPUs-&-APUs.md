@@ -1,7 +1,8 @@
 # AMD dGPUs Supporting Interlaced Output via the Linux `amdgpu` Driver
 
 > ✅ **Confirmed Interlace Support**  
-> ❌ **Excluded**: Sea Islands (GCN 2.x), Bonaire, Kabini, Kaveri, Hawaii, Mullins, HD7790, R7 260, R9 290, R7 360, R9 390  
+> ❌ Excluded: Sea Islands (GCN 2.x), including Bonaire, Kabini, Kaveri, Hawaii, Mullins, HD7790, R7 260, R9 290, R7 360, R9 390, and FirePro S9000 / W8100 / W9100 / S9150 / S9170 (Sea Islands variants)
+
 > 🔎 **Scope**: Discrete GPUs only (no APUs), including OEM, PRO, FirePro, Embedded
 
 ---
@@ -18,7 +19,9 @@
 - Radeon R7 340/350/350X  
 - Radeon R5 240 / R5 430 / R5 435  
 - Radeon 520 (Oland variant)  
+- FirePro D300 / D500 / D700
 - FirePro W600 / W5000 / W7000 / W8000 / W9000  
+- FirePro S4000X
 - FirePro S7000 / S9000 / S10000  
 - Embedded Radeon E8860
 
@@ -33,6 +36,7 @@
 - Radeon Pro Duo (2016)  
 - FirePro W7100  
 - FirePro S7150 / S7150 ×2  
+- FirePro S7100X
 - Embedded Radeon E8950
 
 ✅ Interlace supported (Tonga/Fiji-based)  
@@ -46,8 +50,9 @@
 - Radeon RX 550 / 560 / 570 / 580 / 590  
 - Radeon RX 540 / 550X / 540X  
 - Radeon 530 / 535 / 520 (Polaris variant)  
+- FirePro S9170
 - Radeon Pro WX 3100 / 3200 / 4100 / 5100 / 7100  
-- Embedded Radeon E9260 / E9550 / E9560 / E9170
+- Embedded Radeon E9174 / E9260 / E9550 / E9560 / E9170
 
 ✅ Full interlace support across all Polaris dGPUs
 
@@ -60,6 +65,7 @@
 - Radeon Vega Frontier Edition  
 - Radeon Pro WX 8200 / WX 9100  
 - Radeon Pro V340
+- Radeon Vega Mobile GL/XT
 
 ✅ Interlace supported (confirmed for Vega 10/20)
 
@@ -69,6 +75,7 @@
 
 - Radeon RX 5300 / 5300 XT / 5500 / 5500 XT  
 - Radeon RX 5600 XT / 5700 / 5700 XT  
+- Radeon Pro V3400
 - Radeon Pro W5500 / W5700  
 - Apple Radeon Pro W5700X
 
