@@ -1,9 +1,42 @@
 # AMD dGPUs Supporting Interlaced Output via the Linux `amdgpu` Driver
 
-> ✅ **Confirmed Interlace Support**  
-> ❌ Excluded: Sea Islands (GCN 2.x), including Bonaire, Kabini, Kaveri, Hawaii, Mullins, HD7790, R7 260, R9 290, R7 360, R9 390, and FirePro S9000 / W8100 / W9100 / S9150 / S9170 (Sea Islands variants)
+---
 
-> 🔎 **Scope**: Discrete GPUs only (no APUs), including OEM, PRO, FirePro, Embedded
+## ❌ Excluded dGPUs – Sea Islands (GCN 2.x / DCE 8.x)
+
+> These GPUs are based on the Sea Islands architecture (GCN 2.x) and **do not support interlaced video output** under the `amdgpu` driver, despite the hardware being GCN-class. Interlace modes fail to activate or are not exposed at all.
+
+### Known Unsupported Chips and Products:
+
+- **Bonaire** – Radeon HD 7790, R7 260, R7 260X  
+- **Hawaii** – Radeon R9 290, 290X, 295X2, R9 390, 390X  
+- **Mullins / Kabini / Kaveri** (APU-class, listed above)  
+- **FirePro (Sea Islands variants)**:  
+  - FirePro W8100  
+  - FirePro W9100  
+  - FirePro S9000  
+  - FirePro S9150  
+  - FirePro S9170
+
+> 🛑 Note: These GPUs use **DCE 8.x** display engines which are known to lack interlace support via `amdgpu`, even though they are sometimes loadable using overrides or specific kernel options.
+
+---
+
+## 📊 Interlace Support Summary – Sea Islands dGPUs
+
+| GPU Name             | Codename | GCN Gen | Display Engine | `amdgpu` Loadable | Interlace Support | Status        |
+|----------------------|----------|---------|----------------|-------------------|-------------------|---------------|
+| Radeon HD 7790       | Bonaire  | GCN 2.0 | DCE 8.0         | ⚠️ Override? | ❌ Unsupported     | ✅ Exclude     |
+| Radeon R7 260/260X   | Bonaire  | GCN 2.0 | DCE 8.0         | ⚠️ Override? | ❌ Unsupported     | ✅ Exclude     |
+| Radeon R9 290/290X   | Hawaii   | GCN 2.0 | DCE 8.1         | ⚠️ Override? | ❌ Unsupported     | ✅ Exclude     |
+| Radeon R9 390/390X   | Hawaii   | GCN 2.0 | DCE 8.1         | ✅ (rebrand)       | ❌ Unsupported     | ✅ Exclude     |
+| FirePro W8100/W9100  | Hawaii   | GCN 2.0 | DCE 8.x         | ⚠️ Partial?         | ❌ Unsupported     | ✅ Exclude     |
+| FirePro S9000+       | Sea Isl. | GCN 2.0 | DCE 8.x         | ⚠️ Partial?         | ❌ Unsupported     | ✅ Exclude     |
+
+---
+
+## ✅ **Confirmed Interlace Support**  
+## 🔎 **Scope**: Discrete GPUs only (no APUs), including OEM, PRO, FirePro, Embedded
 
 ---
 
@@ -104,6 +137,45 @@
 
 ---
 
+---
+
+## ❌ APUs Without Interlace Support via `amdgpu`
+
+> These APUs are confirmed **not to support interlaced output** due to GPU or display controller limitations. Even if the `amdgpu` driver can load (with overrides), interlaced resolutions do not function correctly.
+
+- **Llano (2011)** – TeraScale 2  
+- **Trinity / Richland (2012–2013)** – VLIW4 (TeraScale 3)  
+- **Kabini / Temash (2013)** – Jaguar + GCN 1.0  
+- **Kaveri / Godavari (2014–2015)** – GCN 1.1  
+- **Mullins / Beema (2014)** – Puma + GCN 1.1  
+- **Carrizo-L (2015)** – Puma+ + GCN 1.2  
+
+---
+
+## ⚠️ APUs With Unconfirmed Interlace Support
+
+> These APUs may work with the `amdgpu` driver, but **interlaced modes are unverified** and not officially supported in arcade-focused Linux environments.
+
+- **Bristol Ridge (2016)** – Excavator + GCN 1.2  
+- **Mendocino (2022)** – Zen 2 + RDNA 2  
+
+---
+
+## 📊 Interlace Support Summary – Legacy and Unconfirmed APUs
+
+| APU Family        | GPU Gen   | `amdgpu` Driver | Interlace via amdgpu | Status              |
+|------------------|-----------|------------------|------------------------|---------------------|
+| Llano             | TeraScale | ❌ `radeon` only | ❌                    | ✅ Exclude           |
+| Trinity/Richland  | VLIW4     | ❌ `radeon` only | ❌                    | ✅ Exclude           |
+| Kabini/Temash     | GCN 1.0   | ⚠️ Override? | ❌                    | ✅ Exclude           |
+| Kaveri/Godavari   | GCN 1.1   | ⚠️ Override? | ❌                    | ✅ Exclude           |
+| Mullins/Beema     | GCN 1.1   | ⚠️ Override? | ❌                    | ✅ Exclude           |
+| Carrizo-L         | GCN 1.2   | ❌ `radeon` only | ❌                    | ✅ Exclude           |
+| **Bristol Ridge** | GCN 1.2   | ✅ `amdgpu`      | ❓ Not verified        | ⚠️ Unconfirmed       |
+| **Mendocino**     | RDNA 2    | ✅ `amdgpu`      | ❓ Not verified        | ⚠️ Unconfirmed       |
+
+
+---
 
 # ✅ AMD APUs with Confirmed Interlace Support via `amdgpu`
 This list contains **hopefully** all mobile, embedded, PRO, and OEM-only AMD APUs that support interlaced video output via the open-source `amdgpu` driver. Grouped by architecture and based on the GroovyArcade wiki, AMD specs, and community testing.
