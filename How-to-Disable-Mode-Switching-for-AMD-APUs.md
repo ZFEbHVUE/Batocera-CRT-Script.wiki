@@ -11,9 +11,11 @@ The idea is to create a **core override** file that prevents SwitchRes from chan
 To avoid applying it globally, we will **assign it to specific subfolders** based on resolution.
 
 Example:
-- `240_no_mode_switch.switchres.ini` for games running in 240p
 - `224_no_mode_switch.switchres.ini` for games running in 224p  
-  etc.
+- `240_no_mode_switch.switchres.ini` for games running in 240p
+- `448_no_mode_switch.switchres.ini` for games running in 448i
+- `478_no_mode_switch.switchres.ini` for games running in 478i
+- `480_no_mode_switch.switchres.ini` for games running in 480i
 
 ---
 
