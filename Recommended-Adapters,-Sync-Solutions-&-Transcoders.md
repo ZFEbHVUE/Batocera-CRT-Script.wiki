@@ -1,0 +1,193 @@
+# 🔌 Recommended Adapters, Sync Solutions & Transcoders
+ 
+There are many VGA-to-SCART adapters and sync solutions available, each with their own pros and cons. This page outlines various popular devices, with commentary based on testing and community feedback (primarily from the GroovyArcade and Batocera CRT communities).
+
+---
+
+## 🧠 Types of VGA to SCART Solutions
+
+Before looking at specific products, it’s important to clarify the categories:
+
+### 1. VGA to SCART Cable (Passive)
+
+🔹 Not a converter — just a direct **pin-to-pin cable** that connects RGBHV (VGA) to RGBS (SCART), assuming the GPU is outputting a compatible 15kHz signal.  
+🧩 Requires correct timings (e.g., 320x240p or 640x480i) and sync polarity for the display to work.  
+🔌 Some of these cables include:
+
+- A **USB cable** for supplying 5V to SCART pin 16 (RGB mode) and pin 8 (AV switch)
+- A **Molex connector** for providing 5V and/or 12V
+- A **3.5mm audio male connector** to route audio into SCART
+
+
+⚠️ These cables **do not modify the video signal** — there is **no true sync combining, filtering, or amplification**.  
+They rely entirely on your GPU outputting a clean, compatible 15kHz signal (RGBHV, with HSync used directly as CSync).
+
+
+---
+
+### 💬 Notes on Low-Quality Prebuilt Cables
+
+However, despite appearing feature-rich, many are:
+
+- **Unshielded** or poorly grounded
+- Lacking proper **sync attenuation** or filtering
+- Prone to **interference and noise** (both visual and audible)
+
+⚠️ These cables can work, but are often not recommended for high-quality CRT setups.
+
+---
+
+### 2. Sync Combiner / SCART Adapter (Active)
+
+🔹 These devices **combine Horizontal + Vertical sync** into Composite Sync (CSync), and may:
+- Supply blanking voltage to **SCART pin 16** (forces RGB mode)
+- Include basic signal filtering or line drivers
+
+🧠 These are **not full converters**, but they make VGA output more compatible with TVs and SCART equipment.  
+Examples: **UMSA**, **RetroTINK VGA2SCART**, **Mike Chi’s open source design**
+
+---
+
+### 3. 🔄 Transcoders
+
+🔹 These are **active devices** that **translate one analog signal format to another**, such as:
+
+- **VGA (RGBHV) → Component (YPbPr)**
+- **SCART (RGBS) → Component (YPbPr)**
+- **VGA (RGBHV) → RGBS**
+- **RGBS → Composite Sync (CSync)** (in some niche tools)
+
+🧠 These units go beyond passive adapters or sync combiners — they **convert** signal formats to ensure compatibility with consumer CRTs or PVMs.
+
+⚠️ **Digital formats like HDMI are not used here.** These tools work strictly with **analog RGB/YPbPr signals**.
+
+
+---
+
+## ⚙️ Summary of Scart Devices
+
+| Device | Vendor / Creator | Notes |
+|--------|------------------|-------|
+| **VideoAMP** | njz3 & Bandicoot | Advanced VGA amplifier with active sync filtering, EDID emulation, SCART output, and audio routing. Compatible with 15/24/31kHz displays. [Flyer](https://drive.google.com/file/d/1pywUSTQQPyTqKehBwUymppPfzVC7rfd5/view) |
+| **HD15-2-SCART** | Rondo Products | Does **not** supply SCART pin 16 (RGB mode). Relies on TV auto-detection or manual override. |
+| **UMSA (Ultimate SCART Adapter)** | Arcade Forge | Classic design; limited stock; lacks advanced sync protection. |
+| **VGA2SCART Sync Converter** | Retro Upgrades | Based on Mike Chi’s open-source design. Includes USB-powered **SCART pin 16 blanking voltage**. |
+| **RetroTINK VGA to SCART** | Mike Chi (Open Source) | Lacks pin 16 voltage; RGB mode must be forced manually. |
+| **The Ultimate VGA to SCART Adapter** | Scart Vader ([Hackaday](https://hackaday.io/project/165634-the-ultimate-vga-to-scart-adapter)) | Uses PIC microcontroller for sync filtering. Has issues with **slow sync recovery**. DIY build available. |
+| **VGA to SCART Adapter** | Tim Worthington | Has sync protection that blocks out-of-range signals, **causing TVs to switch inputs**. |
+| **The Ultimate VGA to SCART Adapter - Arcade Express Version** | Arcade Express | Known grounding issues; reported **ground loop noise** in picture/audio. |
+| **VGA-SCART CONVERTER F-15** | sirMagb ([Hackaday](https://hackaday.io/project/182801-vga-to-scart-box)) | Enhanced take on the Scart Vader design with improved sync handling. **DIY only**. |
+| **MonochromeRGB** | Aitor Gómez García ([Hackaday](https://hackaday.io/project/176201-monochromergb)) | VGA to SCART adapter for monochrome displays. **DIY only**. |
+| **MonochromeVGA** | Aitor Gómez García ([Hackaday](https://hackaday.io/project/166041-monochromevga)) | VGA to monochrome VGA adapter. **DIY only**. |
+| **Low-Quality Prebuilt VGA to SCART Cables** | Various (RetroCables ES, Arcade Express, etc.) | Often include 5V (USB or Molex) for SCART pins 8 and 16, but suffer from **poor shielding**, **weak sync integrity**, and **audio interference**. |
+
+---
+
+## 🔄 Transcoders (RGB → Component, S-Video, Composite)
+
+Transcoders convert **RGB signals (like VGA or SCART)** into **other analog formats**, such as **YPbPr (Component)**, **Composite**, or **S-Video**.  
+These are useful when your CRT or capture device only supports one of those inputs.
+
+---
+
+### 🎯 Component (YPbPr) Transcoders
+
+| Device | Signal | Notes |
+|--------|--------|-------|
+| **RGB VGA to YPbPr Component**<br>by linuxbot3000 | VGA → Component | Available via [eBay](https://www.ebay.com/itm/174166352619). Simple and reliable transcoder for 15kHz/31kHz signals. |
+| **GreenAntz RGB to Component Transcoder** | SCART/VGA → Component | Open-source build with active sync filtering. See [ArcadeControls thread](http://forum.arcadecontrols.com/index.php/topic,164245.0.html) and [Facebook post](https://www.facebook.com/groups/444560212348840/permalink/1992573517547494/?mibextid=rS40aB7S9Ucbxw6v). |
+| **RetroTINK RGB2COMP** | SCART → Component | [Official site](https://www.retrotink.com/product-page/rgb2comp). Premium transcoder with built-in sync and color level handling. |
+| **SCART RGBS to YPbPr Transcoder**<br>(AliExpress) | SCART → Component | [AliExpress listing](https://www.aliexpress.com/item/502689543.html). Known working, but color wiring is non-standard:<br>• Green → Pb<br>• Red → Y<br>• Blue → Pr |
+| **Arcade Express SCART to YPbPr Converter** | SCART → Component + S-Video | [Product link](https://www.arcadexpress.com/en/video-converters/615-convertidor-de-video-rgbs-scart-a-ycbcr-ypbpr-.html?mot_tcid=75c33dde-5be2-4fc6-ba75-933c02460a9b). Can also be found by searching AliExpress for “SCART RGBS to YUV YCBCR Video Converter”. |
+
+---
+
+### 📺 Composite / S-Video Transcoders
+
+| Device | Signal | Notes |
+|--------|--------|-------|
+| **VGA → Composite / S-Video**<br>by **Antonio Villena** | VGA (RGBHV) → Composite / S-Video | [Product page](https://antoniovillena.com/product/vga-composite-s-video/). 🟢 **Best overall quality**. Uses **AD723 encoder** for superior composite sharpness.<br>⚠️ Be sure to choose the **version with sync combiner** if using RGBHV (VGA). |
+| **RGB VGA to NTSC S-Video / Composite**<br>by **linuxbot3000** | VGA (RGBHV) → Composite / S-Video | Available on [eBay](https://www.ebay.com/itm/174166352619). Uses **CXA2075 encoder**. Lower quality than Villena’s AD723-based model, but functional and reliable. |
+| **AxunWorks RGB to Composite & S-Video v2.0** | SCART (RGBS) → Composite / S-Video | [Product page](https://www.axunworks.com/product-p341706.html). Accepts SCART RGBS. Solid performer for consumer TVs needing legacy video inputs. |
+
+---
+
+📝 **Encoder Chip Comparison**  
+- **AD723 (Antonio Villena)**: Sharper image and cleaner color burst. Considered one of the best analog encoders for RGB → Composite/S-Video.
+- **CXA2075 (linuxbot3000)**: Cheaper Sony chip, still decent but less crisp; more color bleeding.
+
+⚠️ If you're converting from **VGA (RGBHV)** to Composite/S-Video, make sure the adapter includes a **sync combiner** to generate CSync from H+V.
+
+---
+
+📝 Note:  
+These transcoders **do not upscale or digitize** the signal. They maintain analog output at the same horizontal refresh rates and resolutions (e.g. 15kHz 240p).  
+Be mindful of sync levels and color phase if mixing SCART/VGA sources into YPbPr workflows.
+
+---
+
+## ❌ Known Issues with Certain Adapters
+
+### 🧱 Tim Worthington’s Sync Blocking Behavior
+
+When out-of-range sync is detected, the adapter **blocks the signal** entirely. This may cause some TVs to:
+- Switch back to a TV channel
+- Mute video until sync resumes
+
+> *"The thing about cutting the video signal in the absence of a sync signal is apparently not a universal thing — only 1 of my 5 CRTs does that. This mod is useless it turns out."*
+
+#### 📩 Comment from Tim Worthington (by email):
+
+> *"Hi Rion,  
+You want to look at an out-of-sync picture instead? I don't think you'll like that either, but it can be easily accomplished by closing solder jumper JP1 to disable the protection circuit.*  
+>
+> *What I think you actually want to do is blank the screen when the signal is out of sync. The current hardware cannot do this as the circuits to drive SCART pins 8 and 16 are tied together.  
+To blank the screen you must drive pin 16 without driving pin 8. What you can do is open JP2 (this disconnects SCART pin 16) and drive SCART pin 16 with a 12V supply (it's best to put in a 1k resistor in series for safety). This way the TV will remain in AV mode always."*
+
+---
+
+## ⚡ Sync Filtering Problems with Microcontroller-Based Devices
+
+The Scart Vader–style adapters (e.g. from Hackaday or Arcade Express) often use a **PIC16F18313** to:
+- Filter sync
+- Generate 12V from 9V
+- Prevent invalid signals from reaching the display
+
+Unfortunately:
+- These filters are **too slow**, cutting sync during game resolution switches
+- **No updated firmware** was released to fix these issues
+- Arcade Express units had **soldering defects** causing noise due to missing ground wires
+
+---
+
+## 🧠 Recommended: VideoAMP
+
+If you're looking for an all-in-one solution with advanced filtering, switching, and audio support — the **VideoAMP** is unmatched.
+
+### 💡 Key Features
+
+- **Active HSync filter** for sync protection
+- **VGA IN / VGA OUT passthrough** (EDID emulation possible)
+- **SCART output** with proper RGBS handling
+- **AUDIO IN** (3.5mm jack) routed to SCART
+- **GunCon IN** (support for lightgun sync)
+- Switchable **RGBHV / RGBS** modes
+- Audio L/R ↔ R/L flip
+- Fully shielded and properly grounded
+
+More info:  
+📎 https://www.arcade-projects.com/threads/vga-video-amplifier-board-for-arcade-monitor-with-sync-filter.24936/#post-375822  
+📎 https://www.gamoover.net/Forums/index.php?topic=44224.0
+
+---
+
+## ✅ Conclusion
+
+When choosing a converter or transcoder:
+- **Avoid sync-blocking designs** unless you know your TV behavior
+- **Always prefer properly grounded, shielded cables and boards**
+- Look for devices that supply **blanking voltage** on SCART pin 16 (if needed)
+
+The **Retro Upgrades VGA2SCART**, **sirMagb’s F-15**, and **VideoAMP** are currently the most robust options.
+
+
