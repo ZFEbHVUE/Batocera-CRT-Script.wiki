@@ -3,6 +3,24 @@
 
 This guide covers the built-in CRT Tools available from the **Main Menu in EmulationStation** when using the Batocera CRT script.
 
+---
+
+<details>
+<summary><strong>📚 Table of Contents (click to expand)</strong></summary>
+
+- [🧭 CRT Tools in EmulationStation](#-crt-tools-in-emulationstation)
+- [🛠️ Tool Overview](#-tool-overview)
+  - [1. CRT Grid Tool](#1-crt-grid-tool)
+  - [2. CRT Geometry Adjustments](#2-crt-geometry-adjustments)
+  - [🖼️ Grid Comparison (Before and After)](#️-grid-comparison-before-and-after)
+  - [3. ES Centering & Scaling Tool](#3-es-centering--scaling-tool)
+- [⚠️ Important Notes About Geometry](#️-important-notes-about-geometry)
+  - [Always Follow This Order](#always-follow-this-order)
+  - [Why This Matters](#why-this-matters)
+- [🎯 Preserve CRT Range for In-Game Adjustments](#-preserve-crt-range-for-in-game-adjustments)
+
+</details>
+
 ***
 
 ## 🧭 CRT Tools in EmulationStation
@@ -69,7 +87,6 @@ However, arcade cabinets were typically **manually adjusted per game**. The moni
 ⚖️ In short:  
 You don’t want **too little** overscan (some games may look cramped or broken), but also not **too much** (important content like health bars might get cut off). Aim for the red border to **hug the edge** of the visible screen — close to the **first red dots** on the grid.
 
-
 ---
 
 ℹ️ If you’ve already aligned things well using the **CRT Grid Tool (#1)**, you likely won’t need to use this tool.
@@ -79,7 +96,6 @@ You don’t want **too little** overscan (some games may look cramped or broken)
 📌 After using this tool, you should continue with **Tool #3: ES Centering & Scaling** to finish the process.
 
 ***
-
 
 ### 3. ES Centering & Scaling Tool
 
@@ -123,7 +139,3 @@ This is critical because:
 **Do the heavy lifting in the service menu using the grid overlay. Only then use software tools for minor tweaks.**
 
 ***
-
-
-
-
