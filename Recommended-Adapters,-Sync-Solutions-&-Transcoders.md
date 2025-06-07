@@ -278,5 +278,33 @@ Each of these options has been tested or vetted by retro gaming communities such
 
 These are useful when converting 15kHz RGBHV or RGBS into **legacy display formats** such as Composite or S-Video, for use with older consumer CRTs, VHS capture devices, or TVs without SCART/component inputs.
 
+---
+## 🔍 AD723 vs. CXA2075 – Why the AD723 *Can* Look Better for VGA → Composite/S-Video
+
+| Feature                 | **AD723 (Antonio Villena)**                        | **CXA2075 (linuxbot3000)**                          |
+|------------------------|----------------------------------------------------|-----------------------------------------------------|
+| Target use             | VGA (RGBHV) sources at 15 kHz                      | Console RGB (RGBS), not optimized for VGA          |
+| Clock input            | Accepts digital 4FSC clock                         | Requires analog subcarrier (sine wave)             |
+| Input compatibility    | Handles VGA 15 kHz directly                        | Needs sync conditioning for VGA (or may distort)   |
+| Built-in filters       | Has luminance trap (Y-TRAP) for dot crawl         | Has chroma trap and flicker filter (for 240p RGBS) |
+| Output quality         | Clean, soft, stable for PC/VGA to CRT             | Sharper but more prone to artifacts when misused   |
+| Real-world results     | Smoother picture, fewer artifacts with VGA input  | Higher sharpness, but can show flicker, color bleed |
+
+---
+### 🧠 Why AD723 Looks Better in Practice
+
+Although the **CXA2075** is technically more advanced (wider bandwidth, sharper output), it was designed for clean RGBS signals from **consoles**, not VGA sources. It expects proper sync levels, analog subcarrier input, and ideal signal conditions—something VGA doesn’t always provide directly.
+
+The **AD723**, by contrast, was made for **VGA to TV output**. It accepts RGBHV, includes dot crawl reduction via a Y-trap filter, and provides smooth, stable composite and S-Video out with fewer compatibility issues.
+
+In summary:
+
+- **AD723 (Antonio Villena adapter)** is better suited for **VGA sources**, resulting in cleaner, softer, and more artifact-free video on CRTs.
+- **CXA2075 (linuxbot3000 adapter)** can offer sharper detail, but **may introduce flicker, color bleed, or instability** if not paired with properly conditioned RGBS.
+
+➡️ For VGA output to CRT: **AD723 is often the better real-world choice**.
+---
+These are useful when converting 15kHz RGBHV or RGBS into **legacy display formats** such as Composite or S-Video, for use with older consumer CRTs, VHS capture devices, or TVs without SCART/component inputs.
+
 
 
