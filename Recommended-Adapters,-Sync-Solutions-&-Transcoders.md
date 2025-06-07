@@ -1,6 +1,37 @@
 # 🔌 Recommended Adapters, Sync Solutions & Transcoders
  
 There are many VGA-to-SCART adapters and sync solutions available, each with their own pros and cons. This page outlines various popular devices, with commentary based on testing and community feedback (primarily from the GroovyArcade and Batocera CRT communities).
+---
+---
+<details>
+<summary><strong>📚 Table of Contents (click to expand)<strong></summary>
+
+- [🧠 Types of VGA to SCART Solutions](#️-types-of-vga-to-scart-solutions)
+  - [1. VGA to SCART Cable (Passive)](#1-vga-to-scart-cable-passive)
+  - [💬 Notes on Low-Quality Prebuilt Cables](#-notes-on-low-quality-prebuilt-cables)
+  - [2. Sync Combiner / SCART Adapter (Active)](#2-sync-combiner--scart-adapter-active)
+  - [3. 🔄 Transcoders](#3--transcoders)
+
+- [⚙️ Summary of Scart Devices](#️-summary-of-scart-devices)
+
+- [🔄 Transcoders (RGB → Component, S-Video, Composite)](#-transcoders-rgb--component-s-video-composite)
+  - [🎯 Component (YPbPr) Transcoders](#-component-ypbpr-transcoders)
+  - [📺 Composite / S-Video Transcoders](#-composite--s-video-transcoders)
+
+- [📝 Encoder Chip Comparison](#-encoder-chip-comparison)
+
+- [❌ Known Issues with Certain Adapters](#️-known-issues-with-certain-adapters)
+  - [🧱 Tim Worthington’s Sync Blocking Behavior](#-tim-worthingtons-sync-blocking-behavior)
+  - [⚡ Sync Filtering Problems with Microcontroller-Based Devices](#-sync-filtering-problems-with-microcontroller-based-devices)
+
+- [🧠 Recommended: VideoAMP](#-recommended-videoamp)
+
+- [✅ Conclusion](#-conclusion)
+  - [🏆 Recommended SCART Devices (in order of robustness)](#-recommended-scart-devices-in-order-of-robustness)
+  - [🏆 Recommended Component (YPbPr) Transcoders](#-recommended-component-ypbpr-transcoders)
+  - [🏆 Recommended Composite / S-Video Transcoders](#-recommended-composite--s-video-transcoders)
+
+</details>
 
 ---
 
