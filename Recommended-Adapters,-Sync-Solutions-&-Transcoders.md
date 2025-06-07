@@ -182,22 +182,70 @@ More info:
 
 ---
 
+---
+
 ## ✅ Conclusion
 
-When choosing an adapter, combiner, or transcoder:
+When choosing an adapter, sync combiner, or transcoder:
 
-- 🧠 Avoid **sync-blocking designs** unless you fully understand your CRT’s behavior
-- 🛡️ Always choose devices with **proper shielding** and **solid grounding**
-- 🔌 Look for adapters that supply **blanking voltage** on SCART pin 16 when needed
-- ⚠️ Be cautious of cheap cables with poor shielding or noisy sync lines
+- 🧠 Avoid **sync-blocking designs** unless you fully understand your CRT’s behavior  
+- 🛡️ Always choose devices with **proper shielding** and **solid grounding**  
+- 🔌 Look for adapters that supply **blanking voltage** on SCART pin 16 when needed  
+- ⚠️ Be cautious of cheap cables with poor shielding or noisy sync lines  
 
-### 🏆 Recommended Devices (in order of robustness):
+---
+
+### 🏆 Recommended SCART Devices (in order of robustness):
 
 1. **VideoAMP** — Full-featured sync-safe amplifier with audio routing and EDID passthrough  
 2. **sirMagb’s F-15** — Reliable, improved version of the Scart Vader with better sync handling  
 3. **UMSA (Ultimate SCART Adapter)** — Classic and trusted
-4. **VGA2SCART Sync Converter (Retro Upgrades)** — USB-powered design with good voltage handling
+4. **VGA2SCART Sync Converter (Retro Upgrades)** — USB-powered design with good voltage handling  
 
-Each of these has been tested by the community and offers a **stable signal path** for CRT use with minimal fuss.
+---
+Each of these has been tested by the community and offers a stable signal path for CRT use with minimal fuss.
+---
+### 🏆 Recommended Component (YPbPr) Transcoders
+
+1. **GreenAntz RGB to Component Transcoder**  
+   Offers the **best video quality** in this category, with robust signal handling and accurate colors.  
+   🔗 [Forum thread detailing the latest PCB revisions](https://forum.arcadecontrols.com/index.php/topic,164245.0/all.html)
+
+2. **RGB VGA to YPbPr Component**  
+   by **linuxbot3000** (Available on eBay)  
+   A reliable transcoder with solid community feedback.
+
+3. **Bitfunx RGBS VGA/SCART to YPBPR/YCBCR**  
+   Affordable and accessible SCART/VGA to component transcoder sold via AliExpress and resellers.  
+   Note: Color channel labeling differs slightly (e.g. Green = Pb, Red = Y, Blue = Pr)
+
+---
+
+Each of these options has been tested or vetted by retro gaming communities such as **GroovyArcade**, **Batocera**, and **ArcadeControls**, ensuring reliability for CRT setups.
+
+---
+
+### 🏆 Recommended Composite / S-Video Transcoders
+
+1. **VGA → Composite / S-Video**  
+   by **Antonio Villena**  
+   Uses the **AD723** encoder — widely regarded as producing the **cleanest composite output** among modern adapters.  
+   🔧 Be sure to select the version **with sync combiner** if converting from RGBHV.  
+   🔗 [Product page](https://antoniovillena.com/product/vga-composite-s-video/)
+
+2. **RGB VGA to NTSC S-Video / Composite**  
+   by **linuxbot3000**  
+   Based on the **CXA2075** encoder chip. Offers decent image quality and is widely available via eBay.  
+   🔗 [eBay listing](https://www.ebay.com/itm/174166352619) *(availability may vary)*
+
+3. **RGB to Composite & S-Video Ver2.0**  
+   by **AxunWorks**  
+   Also uses the **CXA2075** (same chip as linuxbot3000’s design), in a more enclosed and polished form factor.  
+   🔗 [AxunWorks product page](https://www.axunworks.com/product-p341706.html)
+
+---
+
+These are useful when converting 15kHz RGBHV or RGBS into **legacy display formats** such as Composite or S-Video, for use with older consumer CRTs, VHS capture devices, or TVs without SCART/component inputs.
+
 
 
