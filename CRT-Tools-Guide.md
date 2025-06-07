@@ -101,8 +101,11 @@ You don’t want **too little** overscan (some games may look cramped or broken)
 
 Use this tool to fine-tune **scaling and centering** in EmulationStation.  
 It's helpful when:
-- The CRT service menu and Grid Tool (#1) can't get it perfect
+- The CRT service menu and Grid Tool (#1) can't get it perfect  
 - CRT Geometry Adjustments (#2) still leave the image slightly off
+
+> 🎯 You can also get a **visual explanation of how each value affects the screen** by referring to the dedicated reference page:  
+> 🔗 [EmulationStation Scaling and Centering – Value Guide](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Emulation-Station-scaling-and-centering)
 
 ***
 
