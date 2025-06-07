@@ -4,15 +4,15 @@ There are many VGA-to-SCART adapters and sync solutions available, each with the
 ---
 ---
 <details>
-<summary><strong>📚 Table of Contents (click to expand)<strong></summary>
+<summary><strong>📚 Table of Contents (click to expand)</strong></summary>
 
-- [🧠 Types of VGA to SCART Solutions](#️-types-of-vga-to-scart-solutions)
+- [🧠 Types of VGA to SCART Solutions](#-types-of-vga-to-scart-solutions)
   - [1. VGA to SCART Cable (Passive)](#1-vga-to-scart-cable-passive)
   - [💬 Notes on Low-Quality Prebuilt Cables](#-notes-on-low-quality-prebuilt-cables)
   - [2. Sync Combiner / SCART Adapter (Active)](#2-sync-combiner--scart-adapter-active)
   - [3. 🔄 Transcoders](#3--transcoders)
 
-- [⚙️ Summary of Scart Devices](#️-summary-of-scart-devices)
+- [⚙️ Summary of Scart Devices](#-summary-of-scart-devices)
 
 - [🔄 Transcoders (RGB → Component, S-Video, Composite)](#-transcoders-rgb--component-s-video-composite)
   - [🎯 Component (YPbPr) Transcoders](#-component-ypbpr-transcoders)
@@ -20,7 +20,7 @@ There are many VGA-to-SCART adapters and sync solutions available, each with the
 
 - [📝 Encoder Chip Comparison](#-encoder-chip-comparison)
 
-- [❌ Known Issues with Certain Adapters](#️-known-issues-with-certain-adapters)
+- [❌ Known Issues with Certain Adapters](#-known-issues-with-certain-adapters)
   - [🧱 Tim Worthington’s Sync Blocking Behavior](#-tim-worthingtons-sync-blocking-behavior)
   - [⚡ Sync Filtering Problems with Microcontroller-Based Devices](#-sync-filtering-problems-with-microcontroller-based-devices)
 
@@ -31,7 +31,10 @@ There are many VGA-to-SCART adapters and sync solutions available, each with the
   - [🏆 Recommended Component (YPbPr) Transcoders](#-recommended-component-ypbpr-transcoders)
   - [🏆 Recommended Composite / S-Video Transcoders](#-recommended-composite--s-video-transcoders)
 
+- [🔍 AD723 vs. CXA2075 – Why the AD723 *Can* Look Better for VGA → Composite/S-Video](#-ad723-vs-cxa2075--why-the-ad723-can-look-better-for-vga--composites-video)
+
 </details>
+
 
 ---
 
