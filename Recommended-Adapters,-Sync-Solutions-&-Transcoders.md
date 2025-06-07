@@ -94,9 +94,10 @@ These are useful when your CRT or capture device only supports one of those inpu
 
 | Device | Signal | Notes |
 |--------|--------|-------|
-| **RGB VGA to YPbPr Component**<br>by linuxbot3000 | VGA → Component | Available via [eBay](https://www.ebay.com/itm/174166352619). Simple and reliable transcoder for 15kHz/31kHz signals. |
 | **GreenAntz RGB to Component Transcoder** | SCART/VGA → Component | Open-source build with active sync filtering. See [ArcadeControls thread](http://forum.arcadecontrols.com/index.php/topic,164245.0.html) and [Facebook post](https://www.facebook.com/groups/444560212348840/permalink/1992573517547494/?mibextid=rS40aB7S9Ucbxw6v). |
+| **RGB VGA to YPbPr Component**<br>by linuxbot3000 | VGA → Component | Available via [eBay](https://www.ebay.com/itm/174166352619). Simple and reliable transcoder for 15kHz/31kHz signals. |
 | **RetroTINK RGB2COMP** | SCART → Component | [Official site](https://www.retrotink.com/product-page/rgb2comp). Premium transcoder with built-in sync and color level handling. |
+| **Bitfunx RGBS VGA/SCART to YPBPR/YCBCR** | SCART/VGA → Component | See [AliExpress listing](https://www.aliexpress.com/item/502689543.html). Known working, but color wiring is non-standard:<br>• Green → Pb<br>• Red → Y<br>• Blue → Pr |
 | **SCART RGBS to YPbPr Transcoder**<br>(AliExpress) | SCART → Component | [AliExpress listing](https://www.aliexpress.com/item/502689543.html). Known working, but color wiring is non-standard:<br>• Green → Pb<br>• Red → Y<br>• Blue → Pr |
 | **Arcade Express SCART to YPbPr Converter** | SCART → Component + S-Video | [Product link](https://www.arcadexpress.com/en/video-converters/615-convertidor-de-video-rgbs-scart-a-ycbcr-ypbpr-.html?mot_tcid=75c33dde-5be2-4fc6-ba75-933c02460a9b). Can also be found by searching AliExpress for “SCART RGBS to YUV YCBCR Video Converter”. |
 
