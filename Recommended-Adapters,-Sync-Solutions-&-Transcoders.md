@@ -183,11 +183,20 @@ More info:
 
 ## ✅ Conclusion
 
-When choosing a converter or transcoder:
-- **Avoid sync-blocking designs** unless you know your TV behavior
-- **Always prefer properly grounded, shielded cables and boards**
-- Look for devices that supply **blanking voltage** on SCART pin 16 (if needed)
+When choosing an adapter, combiner, or transcoder:
 
-The **Retro Upgrades VGA2SCART**, **sirMagb’s F-15**, and **VideoAMP** are currently the most robust options.
+- 🧠 Avoid **sync-blocking designs** unless you fully understand your CRT’s behavior
+- 🛡️ Always choose devices with **proper shielding** and **solid grounding**
+- 🔌 Look for adapters that supply **blanking voltage** on SCART pin 16 when needed
+- ⚠️ Be cautious of cheap cables with poor shielding or noisy sync lines
+
+### 🏆 Recommended Devices (in order of robustness):
+
+1. **VideoAMP** — Full-featured sync-safe amplifier with audio routing and EDID passthrough  
+2. **sirMagb’s F-15** — Reliable, improved version of the Scart Vader with better sync handling  
+3. **UMSA (Ultimate SCART Adapter)** — Classic and trusted
+4. **VGA2SCART Sync Converter (Retro Upgrades)** — USB-powered design with good voltage handling
+
+Each of these has been tested by the community and offers a **stable signal path** for CRT use with minimal fuss.
 
 
