@@ -28,7 +28,7 @@ SwitchRes allows you to apply fine-grained geometry changes to a video mode usin
 -g <h_size>:<h_shift>:<v_shift>
 ```
 
-These parameters simulate:
+These parameters changes:
 
 - **Analog horizontal size (width)**
 - **Horizontal position**
