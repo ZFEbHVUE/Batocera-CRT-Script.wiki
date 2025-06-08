@@ -30,8 +30,8 @@ Enable **in-game resolution switching** for 3DS titles with a button combination
 
 | Resolution | Use Case |
 |------------|----------|
-| `400x240`  | Native 3DS resolution |
-| `320x240`  | CRT-friendly fullscreen resolution |
+| `400x240`  | Matches the **top screen**  |
+| `320x240`  | Matches the **bottom screen**  |
 
 ---
 
