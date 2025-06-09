@@ -237,8 +237,11 @@ When choosing an adapter, sync combiner, or transcoder:
 4. **VGA2SCART Sync Converter (Retro Upgrades)** — USB-powered design with good voltage handling  
 
 ---
+
 Each of these has been tested by the community and offers a stable signal path for CRT use with minimal fuss.
+
 ---
+
 ### 🏆 Recommended Component (YPbPr) Transcoders
 
 1. **GreenAntz RGB to Component Transcoder**  
