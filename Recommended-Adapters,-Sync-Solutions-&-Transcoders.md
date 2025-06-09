@@ -262,6 +262,34 @@ Each of these options has been tested or vetted by retro gaming communities such
 
 ---
 
+### 🟢 GreenAntz RGB to Component Transcoder  
+[ArcadeControls Forum Thread](https://forum.arcadecontrols.com/index.php/topic,164245.0/all.html)  
+
+The **GreenAntz RGB → Component transcoder** is one of the most highly recommended options for converting RGB (SCART or VGA) to YPbPr component video. It offers a clean analog signal path, zero lag, and precise control over video output characteristics.  
+
+#### 🔧 Key Features:
+- Accepts both **RGBS and RGBHV** inputs
+- Built-in **sync combiner** with superior sync-tip filtering
+- Outputs **YPbPr component video** with excellent signal integrity
+- **Adjustable potentiometers** for fine-tuning Pr and Y levels
+- Powered by **USB-C** (convenient for modern setups)
+- Compact, high-quality PCB with clear labeling
+- No digital processing or scaling — **zero input lag**
+
+#### 💡 Why It's Better:
+- Sync integration is cleaner than most BA7230-based units
+- Produces **brighter, clearer images** with more vibrant colors
+- Several users note it's visually indistinguishable from native RGB on 15kHz CRTs
+- Particularly well-suited for use with **consumer CRTs** that only accept component input
+
+#### 🗣️ Community Feedback:
+> “I’d struggle to tell the difference between RGB and YPbPr.”  
+> “GreenAntz sync integration with luma has tighter sync‑tip filtering… image is brighter, clearer and has stronger colours.”
+
+---
+
+➡️ If you need the **best quality RGB → Component output** for CRT use, GreenAntz is a top-tier analog transcoder solution.
+
 ### 🏆 Recommended Composite / S-Video Transcoders
 
 1. **VGA → Composite / S-Video**  
