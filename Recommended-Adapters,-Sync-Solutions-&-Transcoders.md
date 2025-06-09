@@ -1,7 +1,7 @@
 # 🔌 Recommended Adapters, Sync Solutions & Transcoders
  
 There are many VGA-to-SCART adapters and sync solutions available, each with their own pros and cons. This page outlines various popular devices, with commentary based on testing and community feedback (primarily from the GroovyArcade and Batocera CRT communities).
----
+
 ---
 <details>
 <summary><strong>📚 Table of Contents (click to expand)</strong></summary>
@@ -16,6 +16,7 @@ There are many VGA-to-SCART adapters and sync solutions available, each with the
 
 - [🔄 Transcoders (RGB → Component, S-Video, Composite)](#-transcoders-rgb--component-s-video-composite)
   - [🎯 Component (YPbPr) Transcoders](#-component-ypbpr-transcoders)
+    - [🟢 GreenAntz RGB to Component Transcoder](#-greenantz-rgb-to-component-transcoder)
   - [📺 Composite / S-Video Transcoders](#-composite--s-video-transcoders)
 
 - [📝 Encoder Chip Comparison](#-encoder-chip-comparison)
@@ -34,7 +35,6 @@ There are many VGA-to-SCART adapters and sync solutions available, each with the
 - [🔍 AD723 vs. CXA2075 – Why the AD723 *Can* Look Better for VGA → Composite/S-Video](#-ad723-vs-cxa2075--why-the-ad723-can-look-better-for-vga--composites-video)
 
 </details>
-
 
 ---
 
