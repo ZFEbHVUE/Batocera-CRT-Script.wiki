@@ -290,6 +290,28 @@ The **GreenAntz RGB → Component transcoder** is one of the most highly recomme
 
 ➡️ If you need the **best quality RGB → Component output** for CRT use, GreenAntz is a top-tier analog transcoder solution.
 
+---
+
+### 🧠 Developer Insight – GreenAntz vs Bitfunx (from Andrew "Zebidee")
+
+According to Andrew (“Zebidee”), the creator of the GreenAntz RGB to Component Transcoder:
+
+> The Bitfunx unit is a **direct clone** of an older, pre-GreenAntz design that was originally shared as an open-source hobby project on GitHub back in 2018. Bitfunx added a very basic sync circuit — based on the well-known "Tom Engdahl composite sync" design from the 1990s — but otherwise made no meaningful technical improvements.
+
+🛠️ **Key Differences and Issues with Bitfunx:**
+
+- **No voltage regulation:** Bitfunx lacks proper regulation circuitry, which results in **inconsistent signal levels**.
+- **Poor color saturation and "flickeriness":** This is especially noticeable on games with large uniform color areas (*Time Pilot*, *Alex Kidd*, *Wonder Boy*, etc.).
+- **Outdated sync logic:** The composite sync is generated using an older logic IC, which may **not be compatible with some GPUs** (especially those outputting TTL-level sync signals).
+- **Visual artifacts:** While the difference can be subtle, color reproduction on Bitfunx units may appear **washed out** — described as *“butter scraped over too much bread”*. Once noticed, the issue becomes difficult to ignore.
+
+Despite its flaws, the Bitfunx unit remains widely available and budget-friendly, which explains its popularity. However, users who compare it side-by-side with GreenAntz often **notice a significant quality difference** and end up upgrading.
+
+> “Some people DO notice — and they come to me for GreenAntz.”  
+> — Andrew (“Zebidee”)
+
+---
+
 ### 🏆 Recommended Composite / S-Video Transcoders
 
 1. **VGA → Composite / S-Video**  
