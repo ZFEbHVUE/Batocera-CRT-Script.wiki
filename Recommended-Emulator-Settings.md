@@ -64,6 +64,8 @@ To avoid unwanted black borders on Master System:
    - `Quick Menu → Core Options → Overscan → Top+Bottom`
    - `Quick Menu → Overrides → Save Content Directory Overrides`
 
+> *"No such settings for Picodrive & Smsplus"*
+
 ### 🧠 Recommended Core Settings – To display interlaced resolutions correctly on Genesis / Mega Drive :
 
 1. Launch an Genesis / Mega Drive game using the **libretro: genesisplusgx** core.
