@@ -28,6 +28,21 @@ This page explains the optimal emulator configuration for CRT users running Bato
 
 ---
 
+### 🧠 Recommended Core Settings – MSX2 (libretro: bluemsx)
+
+To avoid scaling issues or unwanted black borders on CRTs:
+
+1. Launch an MSX2 game using the **libretro: bluemsx** core.
+2. Open the **Quick Menu** in RetroArch.
+3. Navigate to:
+   - `Quick Menu → Core Options → Crop Overscan → Off`
+4. Then restart the core:
+   - `Quick Menu → Quick Menu → Restart`
+5. Re-check that the overscan setting is still off:
+   - `Quick Menu → Core Options → Crop Overscan → Off`
+6. Finally, save the override to persist across sessions:
+   - `Quick Menu → Overrides → Save Core Overrides`
+
 ## 🐬 GameCube / Wii (Dolphin)
 
 - Use **Standalone Dolphin**, not the Libretro core.
