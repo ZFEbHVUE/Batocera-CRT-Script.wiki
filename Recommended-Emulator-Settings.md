@@ -60,7 +60,7 @@ To avoid unwanted black borders on Master System:
 6. Finally, save the override to persist across sessions:
    - `Quick Menu → Overrides → Save Content Directory Overrides`
 
-**Master System (libretro: picodrive)**
+**Master System (libretro: gearsystem)**
    - `Quick Menu → Core Options → Overscan → Top+Bottom`
    - `Quick Menu → Overrides → Save Content Directory Overrides`
 
