@@ -1,0 +1,100 @@
+# 🎮 Recommended Emulator Settings (CRT)
+
+This page explains the optimal emulator configuration for CRT users running Batocera with the CRT Script. It provides clear recommendations for emulator/core selection, proper use of `Video Mode`, and Switchres API integration.
+
+---
+
+## ✅ General Guidelines
+
+- 9 out of 10 times, **Libretro (RetroArch cores)** should be used because they support the **Switchres API** for automatic modeline switching.
+- Only use **standalone emulators** for:
+  - **PS2** → PCSX2
+  - **GameCube/Wii** → Dolphin
+  - **DOS** → DOSBox
+  - **ScummVM**
+  - **Windows/Steam**
+  - **GroovyMAME** (instead of Libretro MAME if possible)
+
+---
+
+## ⚙️ Libretro (RetroArch) Systems
+
+- Set **Video Mode = AUTO** in Batocera for all Libretro systems. **Never change it.**
+- RetroArch and GroovyMAME use the **Switchres API**, which dynamically selects the best modeline based on the game resolution and monitor profile.
+
+> ❗ Forcing a `Video Mode` before launching RetroArch or GroovyMAME is **unnecessary** and may cause double-switching:  
+> First, from EmulationStation’s current resolution, then again by the emulator via Switchres API.  
+> Let the API handle resolution switching for you.
+
+---
+
+## 🐬 GameCube / Wii (Dolphin)
+
+- Use **Standalone Dolphin**, not the Libretro core.
+- Configure Dolphin settings:
+  - **Video Mode:** `640x480` (or `320x240` as an example resolution, depending on if you're downscaling GameCube/Wii ports of older titles or WiiWare games for CRT output)
+  - **Aspect Ratio:** Stretch to Window
+  - **Renderer:** Vulkan
+  - **VSync:** Enabled
+
+---
+
+## 🎮 PS2 (PCSX2)
+
+- Use **Standalone PCSX2**, not Libretro.
+- Recommended settings:
+  - **Video Mode:** `640x480` (for general use)
+  - Use `320x240` only for PS2 games that support native 240p.
+  - [📜 PS2 240p Game List](https://shmups.system11.org/viewtopic.php?t=55420)
+  - **Aspect Ratio:** Stretch to Window
+  - **Renderer:** Vulkan
+  - **DISPLAY → VSYNC → Enabled**
+
+---
+
+## 🕹️ DOS (DOSBox)
+
+- Use **Standalone DOSBox**, not Libretro.
+- DOS games often use **320x200** stretched to 4:3:
+  - **Game Aspect Ratio:** 4/3 or FULL
+
+📺 **Why do some DOS games use 320x200 but appear 4:3?**  
+➡️ [Watch this explainer](https://youtu.be/YvckyWxHAIw?si=Qd4Hru9hI2VCum6N) by *Displaced Gamers*
+
+---
+
+## 🧩 ScummVM
+
+- Use **Standalone ScummVM** for best compatibility and scaling.
+- RetroArch ScummVM core often has issues with cropping and aspect ratio that don’t persist between sessions.
+- If you must use the core, consider an override:
+  - [📘 switchres.ini override guide](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/switchres.ini-override)
+  - Configs are stored at:  
+    `/userdata/system/configs/retroarch/config/<core_name>`
+
+---
+
+## 🎮 N64
+
+- Libretro cores may not support in-game resolution switching.
+- A standalone emulator can be used if desired.
+  - Set a specific `Video Mode` for best scaling on CRT.
+
+---
+
+## 📦 Windows, Steam & Non-API Emulators
+
+Emulators that don’t support the Switchres API rely on the resolutions listed in your `videomodes.conf`.
+
+- The CRT Script already adds ~40–50 modelines to support these.
+- You can add more if needed.
+- Use `Video Mode` per emulator to force a static resolution:
+  - Example: 640x480 or 320x240 for fullscreen scaling
+
+---
+
+## 📚 External Resources
+
+- [Scaling for Handheld Systems](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Scaling-for-Hanheld-system)
+- [switchres.ini override](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/switchres.ini-override)
+- [Complete CRT Tech Talk Playlist](https://www.youtube.com/playlist?list=PLn5sTGew1WGCMO7Bi-MD7VgFWAoeXbU93)
