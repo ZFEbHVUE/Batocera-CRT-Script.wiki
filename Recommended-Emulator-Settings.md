@@ -1,6 +1,6 @@
 # 🎮 Recommended Emulator Settings
 
-This page explains the optimal emulator configuration for CRT users running Batocera with the CRT Script. It provides clear recommendations for emulator/core selection, proper use of `Video Mode`, and Switchres API integration.
+This page explains the optimal emulator configuration for CRT users running Batocera with the CRT Script. It provides clear recommendations for emulator/core selection, proper use of `VideoMode`, and Switchres API integration.
 
 ---
 
@@ -19,10 +19,10 @@ This page explains the optimal emulator configuration for CRT users running Bato
 
 ## ⚙️ Libretro (RetroArch) Systems
 
-- Set **Video Mode = AUTO** in Batocera for all Libretro systems. **Never change it.**
+- Set **VideoMode = AUTO** in Batocera for all Libretro systems. **Never change it.**
 - RetroArch and GroovyMAME use the **Switchres API**, which dynamically selects the best modeline based on the game resolution and monitor profile.
 
-> ❗ Forcing a `Video Mode` before launching RetroArch or GroovyMAME (MAME) is **unnecessary** and may cause double-switching:  
+> ❗ Forcing a `VideoMode` before launching RetroArch or GroovyMAME (MAME) is **unnecessary** and may cause double-switching:  
 > First, from EmulationStation’s current resolution, then again by the emulator via Switchres API.  
 > Let the API handle resolution switching for you.
 
@@ -83,7 +83,7 @@ To avoid unwanted black borders on Master System:
 
 - Use **Standalone Dolphin**, not the Libretro core.
 - Configure Dolphin settings:
-  - **Video Mode:** `640x480` (or `320x240` as an example resolution, depending on if you're downscaling GameCube/Wii ports of older titles or WiiWare games for CRT output)
+  - **VideoMode:** `640x480` (or `320x240` as an example resolution, depending on if you're downscaling GameCube/Wii ports of older titles or WiiWare games for CRT output)
   - **Aspect Ratio:** Stretch to Window
   - **Renderer:** Vulkan
   - **VSync:** Enabled
@@ -94,7 +94,7 @@ To avoid unwanted black borders on Master System:
 
 - Use **Standalone PCSX2**, not Libretro.
 - Recommended settings:
-  - **Video Mode:** `640x480` (for general use)
+  - **VideoMode:** `640x480` (for general use)
   - Use `320x240` only for PS2 games that support native 240p.
   - [📜 PS2 240p Game List](https://shmups.system11.org/viewtopic.php?t=55420)
   - **Aspect Ratio:** Stretch to Window
@@ -129,7 +129,7 @@ To avoid unwanted black borders on Master System:
 
 - Libretro cores may not support in-game resolution switching.
 - A standalone emulator can be used if desired.
-  - Set a specific `Video Mode` for best scaling on CRT.
+  - Set a specific `VideoMode` for best scaling on CRT.
 
 ---
 
@@ -139,7 +139,7 @@ Emulators that don’t support the Switchres API rely on the resolutions listed 
 
 - The CRT Script already adds ~40–50 modelines to support these.
 - You can add more if needed.
-- Use `Video Mode` per emulator to force a static resolution:
+- Use `VideoMode` per emulator to force a static resolution:
   - Example: 640x480 or 320x240 for fullscreen scaling
 
 ---
