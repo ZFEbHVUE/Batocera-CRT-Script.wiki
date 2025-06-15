@@ -77,7 +77,7 @@ This ensures:
 - Console games (which were designed with overscan in mind) display correctly
 - Arcade games (which often had zero overscan) aren't overly cropped
 
-The ideal position is when the entire red border is hidden off-screen, while the first white grid line remains fully visible. You should also still see roughly half of the red vertical line leading into it — enough to confirm proper alignment without cluttering the visible image. This gives you a safe overscan margin with minimal cropping.
+The ideal position is when the entire red outer border is hidden off-screen, while the first white grid lines are fully visible. You should also still see roughly half of the red lines just before them — both horizontal and vertical. This gives you a precise overscan margin, ensuring proper alignment without losing meaningful content.
 
 📺 **What is overscan?**  
 Overscan is the area **outside the visible screen** on a CRT. Most consoles were designed with it in mind — they used a buffer zone around the image that wouldn't be seen. This is why you're expected to lose a small part of the edges on a CRT.
