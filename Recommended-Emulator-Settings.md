@@ -60,6 +60,19 @@ To avoid unwanted black borders on Master System:
 6. Finally, save the override to persist across sessions:
    - `Quick Menu → Overrides → Save Core Overrides`
 
+### 🧠 Recommended Core Settings – To display interlaced resolutions correctly on Genesis / Mega Drive :
+
+1. Launch an Genesis / Mega Drive game using the **libretro: genesisplusgx** core.
+2. Open the **Quick Menu** in RetroArch.
+3. Navigate to:
+   - `Quick Menu → Core Options → Video → Interlaced Mode 2 Output → Double Field`
+4. Then restart the core:
+   - `Quick Menu → Quick Menu → Restart`
+5. Re-check that the Borders setting is still on:
+   - `Quick Menu → Core Options → Video → Interlaced Mode 2 Output → Double Field`
+6. Finally, save the override to persist across sessions:
+   - `Quick Menu → Overrides → Save Core Overrides`
+
 ## 🐬 GameCube / Wii (Dolphin)
 
 - Use **Standalone Dolphin**, not the Libretro core.
