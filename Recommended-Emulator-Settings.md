@@ -41,7 +41,7 @@ To avoid unwanted black borders on CRTs:
 5. Re-check that the overscan setting is still off:
    - `Quick Menu → Core Options → Crop Overscan → Off`
 6. Finally, save the override to persist across sessions:
-   - `Quick Menu → Overrides → Save Core Overrides`
+   - `Quick Menu → Overrides → Save Content Directory Overrides`
 
 ---
 
@@ -58,7 +58,11 @@ To avoid unwanted black borders on Master System:
 5. Re-check that the Borders setting is still on:
    - `Quick Menu → Core Options → Video → Borders → Top/Bottom`
 6. Finally, save the override to persist across sessions:
-   - `Quick Menu → Overrides → Save Core Overrides`
+   - `Quick Menu → Overrides → Save Content Directory Overrides`
+
+**Master System (libretro: picodrive)**
+   - `Quick Menu → Core Options → Overscan → Top+Bottom`
+   - `Quick Menu → Overrides → Save Content Directory Overrides`
 
 ### 🧠 Recommended Core Settings – To display interlaced resolutions correctly on Genesis / Mega Drive :
 
@@ -71,7 +75,7 @@ To avoid unwanted black borders on Master System:
 5. Re-check that the Borders setting is still on:
    - `Quick Menu → Core Options → Video → Interlaced Mode 2 Output → Double Field`
 6. Finally, save the override to persist across sessions:
-   - `Quick Menu → Overrides → Save Core Overrides`
+   - `Quick Menu → Overrides → Save Content Directory Overrides`
 
 ## 🐬 GameCube / Wii (Dolphin)
 
