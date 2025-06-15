@@ -22,7 +22,7 @@ This page explains the optimal emulator configuration for CRT users running Bato
 - Set **Video Mode = AUTO** in Batocera for all Libretro systems. **Never change it.**
 - RetroArch and GroovyMAME use the **Switchres API**, which dynamically selects the best modeline based on the game resolution and monitor profile.
 
-> ❗ Forcing a `Video Mode` before launching RetroArch or GroovyMAME is **unnecessary** and may cause double-switching:  
+> ❗ Forcing a `Video Mode` before launching RetroArch or GroovyMAME (MAME) is **unnecessary** and may cause double-switching:  
 > First, from EmulationStation’s current resolution, then again by the emulator via Switchres API.  
 > Let the API handle resolution switching for you.
 
