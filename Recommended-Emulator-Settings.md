@@ -1,4 +1,4 @@
-# 🎮 Recommended Emulator Settings (CRT)
+# 🎮 Recommended Emulator Settings
 
 This page explains the optimal emulator configuration for CRT users running Batocera with the CRT Script. It provides clear recommendations for emulator/core selection, proper use of `Video Mode`, and Switchres API integration.
 
