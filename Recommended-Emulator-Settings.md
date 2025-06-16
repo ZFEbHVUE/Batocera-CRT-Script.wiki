@@ -13,14 +13,14 @@ This page explains the optimal emulator configuration for CRT users running Bato
   - **DOS** → DOSBox
   - **ScummVM**
   - **Windows/Steam**
-  - **GroovyMAME** (instead of Libretro MAME if possible)
+  - **GroovyMAME (MAME)** (instead of Libretro MAME if possible)
 
 ---
 
 ## ⚙️ Libretro (RetroArch) Systems
 
 - Set **VideoMode = AUTO** in Batocera for all Libretro systems. **Never change it.**
-- RetroArch and GroovyMAME use the **Switchres API**, which dynamically selects the best modeline based on the game resolution and monitor profile.
+- RetroArch and GroovyMAME (MAME) use the **Switchres API**, which dynamically selects the best modeline based on the game resolution and monitor profile.
 
 > ❗ Forcing a `VideoMode` before launching RetroArch or GroovyMAME (MAME) is **unnecessary** and may cause double-switching:  
 > First, from EmulationStation’s current resolution, then again by the emulator via Switchres API.  
