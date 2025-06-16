@@ -30,7 +30,7 @@ This page explains the optimal emulator configuration for CRT users running Bato
 
 ### 🧠 Recommended Core Settings – MSX2 (libretro: bluemsx)
 
-To avoid unwanted black borders on CRTs:
+To avoid unwanted black borders on MSX2:
 
 1. Launch an MSX2 game using the **libretro: bluemsx** core.
 2. Open the **Quick Menu** in RetroArch.
