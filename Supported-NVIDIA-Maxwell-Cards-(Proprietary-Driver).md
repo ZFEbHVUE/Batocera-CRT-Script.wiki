@@ -31,18 +31,27 @@ These GPUs from the **Maxwell 1.0** and **Maxwell 2.0** family have been tested 
 
 These GPUs are based on the Maxwell 1.0 architecture and confirmed or likely to support 15kHz CRT output via **VGA** or **DVI-I**, depending on the specific model and manufacturer implementation. Check for a physical analog output (blue VGA port or DVI-I with four analog pins).
 
-| GPU Model                | Output Type         | Notes                                     |
-|--------------------------|---------------------|-------------------------------------------|
-| GeForce GTX 745 (OEM)    | DVI-I, HDMI, VGA    | OEM variant with analog outputs           |
-| GeForce GTX 750          | DVI-I, HDMI, VGA    | Many models confirmed with DVI-I & VGA    |
-| GeForce GTX 750 Ti       | DVI-I, HDMI, VGA    | Most variants support analog out          |
-| GeForce GTX 750 Ti Black Edition | DVI-I, HDMI | Check specific board revision             |
-| GeForce GTX 760 Ti OEM   | DVI-I, HDMI         | OEM card based on GM107; supports DVI-I   |
-| GeForce GTX 860M         | VGA (Laptop)        | Depends on laptop; often has VGA out      |
-| GeForce GTX 870M         | VGA (Laptop)        | VGA available on many systems             |
-| GeForce GTX 880M         | VGA (Laptop)        | Found in many Clevo/MSI with VGA out      |
-| Quadro K2200             | DVI-I, DP           | DVI-I present on reference design         |
-| Quadro K2200D            | DVI-I, DVI-D        | Variant with full dual-link DVI support   |
+| GPU Model                        | Output Type         | Notes                                                   |
+|----------------------------------|---------------------|---------------------------------------------------------|
+| GeForce GTX 745 (OEM)           | DVI-I, HDMI, VGA    | OEM variant with analog outputs                         |
+| GeForce GTX 750                 | DVI-I, HDMI, VGA    | Many models confirmed with DVI-I & VGA                  |
+| GeForce GTX 750 Ti              | DVI-I, HDMI, VGA    | Most variants support analog out                        |
+| GeForce GTX 750 Ti Black Edition| DVI-I, HDMI         | Check specific board revision                           |
+| GeForce GTX 760 Ti OEM          | DVI-I, HDMI         | OEM card based on GM107; supports DVI-I                 |
+| GeForce GTX 860M                | VGA (Laptop)        | Depends on laptop; often has VGA out                    |
+| GeForce GTX 870M                | VGA (Laptop)        | VGA available on many systems                           |
+| GeForce GTX 880M                | VGA (Laptop)        | Found in many Clevo/MSI with VGA out                    |
+| GeForce GTX 950A                | VGA (Laptop)        | OEM variant; some units confirmed with VGA              |
+| GeForce GTX 960A                | VGA (Laptop)        | Often found in business laptops with VGA out            |
+| Quadro K2200                    | DVI-I, DP           | DVI-I present on reference design                       |
+| Quadro K2200D                   | DVI-I, DVI-D        | Variant with full dual-link DVI support                 |
+| Quadro K620                     | DVI-I, DP           | DVI-I present on many retail models                     |
+| Quadro K620M                    | VGA (Laptop)        | Found in mobile workstations; check OEM design          |
+| Quadro K2200M                   | VGA (Laptop)        | OEM mobile GPU; VGA on some workstation laptops         |
+| Quadro M500M                    | VGA (Laptop)        | Mobile workstation GPU with VGA output confirmed        |
+| Quadro M600M                    | VGA (Laptop)        | Present in Lenovo/Mobile HP workstations with VGA       |
+| Quadro M1000M                   | VGA (Laptop)        | Check OEM laptop for analog VGA                         |
+| Quadro M2000M                   | VGA (Laptop)        | Mobile workstations with VGA output present             |
 
 🔍 **Excluded (No analog output / headless GPUs):**
 - NVIDIA NVS 810  
@@ -51,6 +60,7 @@ These GPUs are based on the Maxwell 1.0 architecture and confirmed or likely to 
 - NVIDIA GRID M3-3020  
 - NVIDIA GRID M10-8Q  
 - NVIDIA GRID M40  
+
 
 ---
 
@@ -117,9 +127,9 @@ These GPUs are confirmed or likely to work with 15kHz output via **VGA** or **DV
 
 ### 📖 Notes
 
-- Most **GTX desktop cards** include **DVI‑I** ports, providing analog VGA support via a passive adapter. Some smaller or ITX single‑slot models may have **DVI‑D only**, so check your specific PCB layout :contentReference[oaicite:4]{index=4}.
+- Most **GTX desktop cards** include **DVI‑I** ports, providing analog VGA support via a passive adapter. Some smaller or ITX single‑slot models may have **DVI‑D only**, so check your specific PCB layout.
 - **Laptop GPU modules** (e.g., Quadro M3000M) do **not** provide analog outputs on the card itself; they rely on the **laptop’s integrated VGA/DVI** port :contentReference[oaicite:5]{index=5}.
-- According to NVIDIA documentation, any **DVI‑I port carries analog signal** and can be adapted to VGA :contentReference[oaicite:6]{index=6}.
+- According to NVIDIA documentation, any **DVI‑I port carries analog signal** and can be adapted to VGA .
 
 ## 🗨️ Final Thoughts
 
