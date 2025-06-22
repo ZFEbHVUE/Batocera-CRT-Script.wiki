@@ -1,36 +1,44 @@
-Welcome to the Batocera-CRT-Script wiki!
-
-If you would like to contribute to the wiki page then see examples here [Awesome GitHub Wikis](https://github.com/MyHoneyBadger/awesome-github-wiki) 
-
-and make a pull request by uploading files to the folder 
-
-`Batocera-CRT-Script/wiki_page/wiki_page_contributions`
-
-
 ## 📚 Batocera CRT Script – Wiki Table of Contents
 
 ### 🛠️ Setup & Configuration
-- ➡️ [Installation Instructions](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Installation-Instructions)
+- ➡️ [Installation Instructions](https://github.com/ZFEbHVUE/Batocera-CRT-Script/blob/main/README.md)
 - ➡️ [Recommended Emulator Settings](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Emulator-Settings)
-- ➡️ [switchres.ini Override](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/switchres.ini-override)
+- ➡️ [GunCon2 Micro‐Calibrations Guide](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/GunCon2-Micro%E2%80%90Calibrations-Guide)
+- ➡️ [GunCon2 Shader for Retroarch & GroovyMame guide](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/GunCon2-Shader-for-Retroarch-&-GroovyMame-guide)
 
 ### 💻 Hardware Compatibility
-- ➡️ [Supported dGPUs & APUs](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Supported-dGPUs-&-APUs)
+- ➡️ [Supported AMD dGPUs & APUs](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Supported-dGPUs-&-APUs)
 - ➡️ [Supported NVIDIA Maxwell Cards (Proprietary Driver)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Supported-NVIDIA-Maxwell-Cards-%28Proprietary-Driver%29)
 - ➡️ [Recommended Converters and Transcoders](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Converters-and-Transcoders)
+- ➡️ [Analog to digital (DAC)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Analog-to-digital-(DAC))
 
 ### 🎨 Display & CRT Tuning
-- ➡️ [Monitor Profiles Explained](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Monitor-Profiles-Explained)
-
+- ➡️ [Monitor Profiles Explained](https://github.com/ZFEbHVUE/Batocera-CRT-Script#%EF%B8%8F-monitor-profile-overview)
 - ➡️ [CRT Geometry Adjustment Guide](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/CRT-Geometry-Adjustment-Guide)
+- ➡️ [Emulation Station scaling and centering](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Emulation-Station-scaling-and-centering)
+- ➡️ [How to adjust the Geometry manually](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/How-to-adjust-the-Geometry-manually)
 
 ### ⚙️ Advanced Configuration
-
-- ➡️ [GunCon2 Calibration Scripts](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/GunCon2-Calibration-Scripts)
-
-
+- ➡️ [switchres.ini Override](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/switchres.ini-override)
+- ➡️ [Adding resolutions in videomodes.conf](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Adding-resolutions-in-videomodes.conf)
+- ➡️ [Geometry Adjustments for videomodes.conf](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Geometry-Adjustments-for-videomodes.conf)
+- ➡️ [How to Disable Mode Switching for AMD APUs & dGPUs using a DAC](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/How-to-Disable-Mode-Switching-for-AMD-APUs-&-dGPUs-using-a-DAC)
+- ➡️ [In‐Game resolution switching for Wine (Windows) or Steam](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/In%E2%80%90Game-resolution-switching-for-Wine-(Windows)-or-Steam)
+- ➡️ [3DS Resolution Switching](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/3DS-Resolution-Switching)
 
 ### 🧪 Troubleshooting & Extras
-- ➡️ [Switchres Tips & Tricks](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Switchres-Tips-&-Tricks)
-- ➡️ [Debugging EDID & Modeline Issues](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Debugging-EDID-&-Modeline-Issues)
+- ➡️ []()
 
+
+---
+
+## ✍️ Want to Contribute?
+
+If you'd like to help improve or expand this Wiki, check out some examples of great formatting and structure here:  
+➡️ [Awesome GitHub Wikis](https://github.com/MyHoneyBadger/awesome-github-wiki)
+
+You can contribute by preparing your changes and uploading them to:
+
+`Batocera-CRT-Script/wiki_page/wiki_page_contributions`
+
+Pull requests are welcome!
