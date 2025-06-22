@@ -5,6 +5,7 @@
 - ➡️ [Recommended Emulator Settings](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Emulator-Settings)
 - ➡️ [GunCon2 Micro‐Calibrations Guide](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/GunCon2-Micro%E2%80%90Calibrations-Guide)
 - ➡️ [GunCon2 Shader for Retroarch & GroovyMame guide](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/GunCon2-Shader-for-Retroarch-&-GroovyMame-guide)
+- ➡️ [Scaling for Hanheld system](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Scaling-for-Hanheld-system)
 
 ### 💻 Hardware Compatibility
 - ➡️ [Supported AMD dGPUs & APUs](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Supported-dGPUs-&-APUs)
@@ -27,8 +28,8 @@
 - ➡️ [3DS Resolution Switching](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/3DS-Resolution-Switching)
 
 ### 🧪 Troubleshooting & Extras
+- ➡️ [VNC remote access](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/VNC-remote-access)
 - ➡️ []()
-
 
 ---
 
