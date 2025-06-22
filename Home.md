@@ -9,7 +9,7 @@
 ### 💻 Hardware Compatibility
 - ➡️ [Supported AMD dGPUs & APUs](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Supported-dGPUs-&-APUs)
 - ➡️ [Supported NVIDIA Maxwell Cards (Proprietary Driver)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Supported-NVIDIA-Maxwell-Cards-%28Proprietary-Driver%29)
-- ➡️ [Recommended Converters and Transcoders](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Converters-and-Transcoders)
+- ➡️ [Recommended Adapters, Sync Solutions & Transcoders](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders)
 - ➡️ [Analog to digital (DAC)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Analog-to-digital-(DAC))
 
 ### 🎨 Display & CRT Tuning
