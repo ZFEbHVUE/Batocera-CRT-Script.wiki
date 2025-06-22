@@ -14,7 +14,7 @@
 
 ### 🎨 Display & CRT Tuning
 - ➡️ [Monitor Profiles Explained](https://github.com/ZFEbHVUE/Batocera-CRT-Script#%EF%B8%8F-monitor-profile-overview)
-- ➡️ [CRT Geometry Adjustment Guide](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/CRT-Geometry-Adjustment-Guide)
+- ➡️ [CRT Tools Guide](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/CRT-Tools-Guide)
 - ➡️ [Emulation Station scaling and centering](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Emulation-Station-scaling-and-centering)
 - ➡️ [How to adjust the Geometry manually](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/How-to-adjust-the-Geometry-manually)
 
