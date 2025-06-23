@@ -14,6 +14,7 @@
 - ➡️ [Analog to digital (DAC)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Analog-to-digital-(DAC))
 
 ### 🎨 Display & CRT Tuning
+- ➡️ [Glossary: CRT Signals & Hardware Explained](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Glossary:-CRT-Signals-&-Hardware-Explained)
 - ➡️ [Monitor Profiles Explained](https://github.com/ZFEbHVUE/Batocera-CRT-Script#%EF%B8%8F-monitor-profile-overview)
 - ➡️ [CRT Tools Guide](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/CRT-Tools-Guide)
 - ➡️ [Emulation Station scaling and centering](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Emulation-Station-scaling-and-centering)
