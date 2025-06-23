@@ -12,7 +12,7 @@ This page documents known good-quality **DisplayPort to VGA DACs** suitable for 
 
 ---
 
-## 🟢 DisplayPort to VGA DAC – CableDeconn (RTD2168)
+## 🟢 DisplayPort to VGA DAC – CableDeconn (RTD2168/2166)
 
 One of the most reliable DACs for CRT use is the **CableDeconn DisplayPort to VGA adapter**, which uses the **Realtek RTD2168/2166** chip — originally an audio DAC repurposed for video.
 
