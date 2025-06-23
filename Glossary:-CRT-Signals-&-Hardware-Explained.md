@@ -15,6 +15,7 @@ A powered device that digitally processes video to convert between signal types 
 ### 🧱 **SCART**
 European 21-pin connector that carries RGB, composite, or component signals.  
 👉 Ideal for RGB setups.
+- ➡️ [Scart Wikipedia](https://en.wikipedia.org/wiki/SCART)
 
 ---
 
@@ -28,36 +29,42 @@ Typically used to carry **RGB** (Red, Green, Blue) signals — often in **3–5 
 🧠 **Note:** Some monitors **do not support separate Horizontal and Vertical sync (RGBHV)** and instead require **composite sync (RGBS)** on the sync input.  
 In these cases, a **sync combiner** may be needed to merge H+V sync into a single C-Sync line.
 
-➡️ For details on sync methods and adapters, see:  
-[Recommended Adapters, Sync Solutions & Transcoders](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders)
+For details on sync methods and adapters, see:  
+- ➡️ [Recommended Adapters, Sync Solutions & Transcoders](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders)
+- ➡️ [BNC connector Wikipedia](https://en.wikipedia.org/wiki/BNC_connector)
 
 ---
 
 ### 🎨 **Component Video (YPbPr)**
 Three-cable analog video format often color-coded red, green, and blue. Not to be confused with RGB. Used in consoles like the PS2 and DVD players.
+- ➡️ [Component video Wikipedia](https://en.wikipedia.org/wiki/Component_video)
 
 ---
 
 ### 🟢 **YPbPr**
 Analog component format where Y = luma, Pb = blue minus luma, and Pr = red minus luma. Common in TVs but not directly compatible with RGB equipment.
+- ➡️ [YPbPr Wikipedia](https://en.wikipedia.org/wiki/YPbPr)
 
 ---
 
 ### 🎞️ **S-Video**
 Analog format that separates luma (brightness) and chroma (color) into two lines for improved quality over composite.  
 👉 Still low quality compared to RGB.
+- ➡️ [S-Video Wikipedia](https://en.wikipedia.org/wiki/S-Video)
 
 ---
 
 ### 📼 **Composite Video**
 Sends color and brightness (luma/chroma) down a single yellow RCA cable.  
 👉 Low image quality; widely used in retro hardware.
+- ➡️ [Composite video Wikipedia](https://en.wikipedia.org/wiki/Composite_video)
 
 ---
 
 ### 📡 **RF Modulator**
 Converts video signals to RF (TV antenna) signals, used on very old CRTs with only coaxial input.  
 👉 Found in old VCRs and early gaming consoles.
+- ➡️ [RF modulator Wikipedia](https://en.wikipedia.org/wiki/RF_modulator)
 
 ---
 
@@ -70,6 +77,7 @@ Modern digital output found on most current GPUs.
 
 ⚠️ **Note:** This only works with compatible AMD hardware.  
 It does **not** work with **NVIDIA GPUs** or **HDMI-only systems**.
+- ➡️ [DisplayPort Wikipedia](https://en.wikipedia.org/wiki/DisplayPort)
 
 ---
 
@@ -90,7 +98,9 @@ DVI-I supports both digital and analog signals. Look for the four extra analog p
 👉 Ideal for **passive VGA adapters** and CRT output.
 
 This port can be used with **VGA-to-SCART cables and sync combiners**, just like a VGA port.  
-➡️ [Recommended VGA to SCART Adapters](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders#-types-of-vga-to-scart-solutions)
+- ➡️ [Recommended VGA to SCART Adapters](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders#-types-of-vga-to-scart-solutions)
+- ➡️ [Digital Visual Interface Wikipedia](https://en.wikipedia.org/wiki/Digital_Visual_Interface)
+
 
 ---
 
@@ -114,7 +124,8 @@ The **VGA port** (also known as **DSUB-15** or **DE-15**) is a 15-pin analog con
 - Or via **sync combiners** to convert VGA into **RGBS for SCART** input
 
 For more info, see:  
-➡️ [Types of VGA to SCART Solutions](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders#-types-of-vga-to-scart-solutions)
+- ➡️ [Types of VGA to SCART Solutions](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders#-types-of-vga-to-scart-solutions)
+- ➡️ [VGA connector Wikipedia](https://en.wikipedia.org/wiki/VGA_connector)
 
 ---
 
@@ -123,7 +134,7 @@ A specific analog signal format designed for PC CRTs. Uses EDID and outputs RGBH
 👉 **Not directly compatible** with SCART or YPbPr without a **transcoder** or a **sync combiner** to merge sync signals.
 
 🔗 For SCART setups, VGA is typically converted to **RGBS** using a **sync combiner** circuit. See:
-➡️ [Types of VGA to SCART Solutions](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders#-types-of-vga-to-scart-solutions)
+- ➡️ [Types of VGA to SCART Solutions](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders#-types-of-vga-to-scart-solutions)
 
 ---
 
