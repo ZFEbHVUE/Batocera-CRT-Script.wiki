@@ -1,0 +1,151 @@
+# 📖 Glossary: CRT Signals & Hardware Explained
+
+Understanding analog video signals, port types, and terminology is essential when working with CRTs and the Batocera CRT Script. This section defines commonly misunderstood or ambiguous terms used throughout the guide.
+
+Feel free to return to this page at any time for reference.
+
+---
+
+### 🔌 **Active Converter**
+A powered device that digitally processes video to convert between signal types (e.g., HDMI to VGA). These can introduce input lag and visual artifacts and are **not recommended** for CRT setups.  
+👉 Typically box-shaped and sometimes USB-powered.
+
+---
+
+### 🧱 **SCART**
+European 21-pin connector that carries RGB, composite, or component signals.  
+👉 Ideal for RGB setups.
+
+---
+
+### 📺 **BNC Cables**
+
+Professional-grade coaxial cables used with broadcast monitors such as **Sony PVM/BVM** units.  
+Typically used to carry **RGB** (Red, Green, Blue) signals — often in **3–5 cable sets** depending on sync requirements.
+
+👉 Requires a **passive VGA-to-BNC adapter** to connect from PC video outputs.
+
+🧠 **Note:** Some monitors **do not support separate Horizontal and Vertical sync (RGBHV)** and instead require **composite sync (RGBS)** on the sync input.  
+In these cases, a **sync combiner** may be needed to merge H+V sync into a single C-Sync line.
+
+➡️ For details on sync methods and adapters, see:  
+[Recommended Adapters, Sync Solutions & Transcoders](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders)
+
+---
+
+### 🎨 **Component Video (YPbPr)**
+Three-cable analog video format often color-coded red, green, and blue. Not to be confused with RGB. Used in consoles like the PS2 and DVD players.
+
+---
+
+### 🟢 **YPbPr**
+Analog component format where Y = luma, Pb = blue minus luma, and Pr = red minus luma. Common in TVs but not directly compatible with RGB equipment.
+
+---
+
+### 🎞️ **S-Video**
+Analog format that separates luma (brightness) and chroma (color) into two lines for improved quality over composite.  
+👉 Still low quality compared to RGB.
+
+---
+
+### 📼 **Composite Video**
+Sends color and brightness (luma/chroma) down a single yellow RCA cable.  
+👉 Low image quality; widely used in retro hardware.
+
+---
+
+### 📡 **RF Modulator**
+Converts video signals to RF (TV antenna) signals, used on very old CRTs with only coaxial input.  
+👉 Found in old VCRs and early gaming consoles.
+
+---
+
+### 🧃 **DisplayPort**
+
+Modern digital output found on most current GPUs.  
+**Cannot output analog natively**, but can be used with a DAC (DisplayPort to VGA adapter) for CRT use on **supported AMD GPUs and APUs**.
+
+🔌 The **recommended DAC** is the [CableDeconn DP to VGA adapter](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Analog-to-digital-(DAC)), which uses a **Realtek RTD2168/2166** chip to deliver clean, lag-free analog output.
+
+⚠️ **Note:** This only works with compatible AMD hardware.  
+It does **not** work with **NVIDIA GPUs** or **HDMI-only systems**.
+
+---
+
+### 🧯 **Passive Adapters**
+Simple cable or plug adapters that do not convert or process the signal.  
+👉 Analog-to-analog or digital-to-digital only — no conversion.
+
+---
+
+### 🧰 **Transcoder**
+Converts one analog format (e.g., RGB) into another (e.g., YPbPr or S-Video) **without digital processing**.  
+👉 Usually external and powered, but **not active converters**.
+
+---
+
+### 🔠 **DVI-I Port**
+DVI-I supports both digital and analog signals. Look for the four extra analog pins around the flat blade.  
+👉 Ideal for **passive VGA adapters** and CRT output.
+
+This port can be used with **VGA-to-SCART cables and sync combiners**, just like a VGA port.  
+➡️ [Recommended VGA to SCART Adapters](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders#-types-of-vga-to-scart-solutions)
+
+---
+
+### 🔵 **VGA Port / DSUB-15**
+
+The **VGA port** (also known as **DSUB-15** or **DE-15**) is a 15-pin analog connector commonly found on older PCs, CRT monitors, and projectors.
+
+👉 **Do not confuse the VGA port (physical connector)** with the **VGA signal (format)**.
+
+- The **VGA signal** refers specifically to an **analog RGBHV** signal (separate Red, Green, Blue, Horizontal Sync, and Vertical Sync).
+- The **DSUB-15 connector**, however, is just a port — it can be wired to carry other analog signals such as:
+  - **RGBS** (used in arcade and SCART devices)
+  - **RGsB** (sync-on-green)
+  - **YPbPr** (component video on some devices)
+- This means not all devices with a VGA/DSUB-15 port output a true VGA signal.
+
+🧠 **Example:** Some consoles or scalers use a DSUB-15 output, but internally they output **RGBS**, not VGA — which requires different handling (e.g., a sync combiner or transcoder).
+
+✅ **In Batocera CRT setups**, we typically use the VGA port to output:
+- **RGBHV (VGA signal)** directly to PC CRT monitors
+- Or via **sync combiners** to convert VGA into **RGBS for SCART** input
+
+For more info, see:  
+➡️ [Types of VGA to SCART Solutions](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders#-types-of-vga-to-scart-solutions)
+
+---
+
+### 🧩 **VGA Signal**
+A specific analog signal format designed for PC CRTs. Uses EDID and outputs RGBHV (separate horizontal and vertical sync).  
+👉 **Not directly compatible** with SCART or YPbPr without a **transcoder** or a **sync combiner** to merge sync signals.
+
+🔗 For SCART setups, VGA is typically converted to **RGBS** using a **sync combiner** circuit. See:
+➡️ [Types of VGA to SCART Solutions](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders#-types-of-vga-to-scart-solutions)
+
+---
+
+### 🔺 **RGB Video Signal**
+Analog signal with independent Red, Green, and Blue channels. Requires proper sync (RGBS or RGBHV).  
+👉 Not the same as VGA or YPbPr.
+
+---
+
+### 🕳️ **Horizontal Scan Rate**
+Measured in kHz — how fast each horizontal line is drawn. Typical 15kHz CRTs draw lines ~15,734 times per second.
+
+---
+
+### 🔄 **Vertical Refresh Rate**
+Measured in Hz. This is how many times per second the full screen is redrawn (typically 50Hz PAL or 60Hz NTSC).
+
+---
+
+### 🧠 **EDID (Extended Display Identification Data)**
+Metadata sent from a display to a GPU, detailing supported resolutions. Analog CRTs from before 1994 typically lack EDID.
+
+### ✅ Related Wiki Pages
+- ➡️ [Analog to Digital (DAC)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Analog-to-digital-(DAC))  
+- ➡️ [Recommended Converters and Transcoders](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapt)
