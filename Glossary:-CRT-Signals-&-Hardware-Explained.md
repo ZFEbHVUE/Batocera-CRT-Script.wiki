@@ -7,8 +7,20 @@ Feel free to return to this page at any time for reference.
 ---
 
 ### 🔌 **Active Converter**
-A powered device that digitally processes video to convert between signal types (e.g., HDMI to VGA). These can introduce input lag and visual artifacts and are **not recommended** for CRT setups.  
-👉 Typically box-shaped and sometimes USB-powered.
+A device that **digitally processes and converts video signals** from one format to another (e.g., HDMI to VGA, DisplayPort to Composite) using internal chips and frame buffers. These are usually **inexpensive box-shaped adapters** found on Amazon, eBay, or AliExpress, and often introduce:
+- ❌ Input lag
+- ❌ Scaling artifacts
+- ❌ Loss of resolution control
+- ❌ Incompatibility with 15kHz CRT signals
+
+⚠️ **Do not confuse these** with other devices used in proper CRT setups:
+
+- ✅ **Passive VGA to SCART cables** – Simply reroute analog RGB signals; no signal processing involved.  
+- ✅ **Sync Combiners (Active SCART Adapters)** – Merge separate sync signals (H+V) into composite sync (CSYNC) for SCART, while preserving analog integrity.  
+- ✅ **Transcoders** – Convert between analog signal types (e.g., RGBS to YPbPr or S-Video) without introducing lag.  
+- ✅ **Video Amps** – Boost and clean analog signals (like RGB), not digital converters; essential for long cable runs or weak outputs.
+
+👉 If it **digitally alters** the signal format (HDMI/DP to VGA, etc.), it’s likely an *active converter* and not suitable for CRT use.
 
 ---
 
