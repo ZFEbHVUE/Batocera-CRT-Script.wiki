@@ -1,3 +1,11 @@
+## 🔌 What is a DAC?
+
+A **DAC** (Digital-to-Analog Converter) is a device that converts **digital video signals** (such as those from DisplayPort) into **analog signals** suitable for CRT displays. These are often used to connect modern GPUs that no longer feature native analog outputs to CRTs via **VGA**, **SCART**, **component**, **RGBS** [et cetera](https://dictionary.cambridge.org/dictionary/english/et-cetera).
+
+One commonly recommended DAC is the **CableDeconn DP to VGA adapter**, known to work reliably with AMD GPUs and APUs.
+
+---
+
 # 🧠 Recommended DACs for CRT Output
 
 This page documents known good-quality **DisplayPort to VGA DACs** suitable for CRT usage with Batocera.
