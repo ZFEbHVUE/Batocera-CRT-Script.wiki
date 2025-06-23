@@ -1,31 +1,65 @@
-# Recommended DACs  
+# 🧠 Recommended DACs for CRT Output
 
-## DisplayPort to VGA DAC  
-
-- **CableDeconn DP to VGA adapter** is one of the best options.  
-- It uses a repurposed Realtek RTD 2168 audio chip for its conversion.  
-- Exactly what comes in goes out.  
-- The signal does not go through any strange video processing, and there is no lag at all.  
-- Since it's using DisplayPort, there is no limit in dotclock (i.e., low resolutions).  
-- **Caveat:** The resolution switching is not as fast as native analog output via DVI-I or VGA.  
-
-![Cabledeconn DP2VGA](https://github.com/ZFEbHVUE/Batocera-CRT-Script/blob/main/wiki_page/Cabledeconn.jpg)  
-
-![Cabledeconn DP2VGA PCB](https://github.com/ZFEbHVUE/Batocera-CRT-Script/blob/main/wiki_page/Cabledeconn_PCB.jpg)  
+This page documents known good-quality **DisplayPort to VGA DACs** suitable for CRT usage with Batocera.
 
 ---
 
-## Fix for the Flimsy VGA Connection on the DAC  
+## 🟢 DisplayPort to VGA DAC – CableDeconn (RTD2168)
 
-To fix the flimsy VGA connection on the DAC, you will need:  
+One of the most reliable DACs for CRT use is the **CableDeconn DisplayPort to VGA adapter**, which uses the **Realtek RTD2168/2166** chip — originally an audio DAC repurposed for video.
+
+### ✅ Key Features
+
+- **Realtek RTD2168/2166-based**: Provides clean, lag-free VGA output
+- **Bit-perfect output**: The video signal is passed through without processing
+- **Zero input lag**: No frame buffering or upscaling
+- **Dot clock unlocked**: Works with low resolutions (e.g., 240p)
+- **DisplayPort only**: Must be connected to a DisplayPort output — not HDMI
+- **Compatible with AMD APUs/dGPUs**: Works with supported modern AMD devices
+
+⚠️ **Note:** Resolution switching is slightly slower than native VGA or DVI-I analog output.
+
+![Cabledeconn DP2VGA](https://github.com/ZFEbHVUE/Batocera-CRT-Script/blob/main/wiki_page/Cabledeconn.jpg)  
+![Cabledeconn DP2VGA PCB](https://github.com/ZFEbHVUE/Batocera-CRT-Script/blob/main/wiki_page/Cabledeconn_PCB.jpg)
+
+---
+
+## ❓ When to Use (or NOT Use) This DAC
+
+This DAC is **only intended for use with supported AMD systems that lack native analog outputs.**
+
+### ✅ Use this DAC if:
+- You are using a **supported AMD APU or dGPU** with **DisplayPort output**
+- Your hardware is listed here:  
+  ➡️ [Supported dGPUs & APUs](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Supported-dGPUs-&-APUs)
+
+### ❌ Do NOT use this DAC if:
+- ❌ You are using **NVIDIA GPUs** (including Maxwell 1.0/2.0) — analog output via DisplayPort is **not supported** in Linux
+  ➡️ [Supported NVIDIA Maxwell Cards (Proprietary Driver)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Supported-NVIDIA-Maxwell-Cards-(Proprietary-Driver))
+- ❌ You are using an **unsupported AMD GPU** or **only have HDMI outputs**
+- ❌ You assume passive DisplayPort-to-VGA adapters will work — they won't
+
+For more background, see:  
+➡️ [Analog to Digital (DAC)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Analog-to-digital-(DAC))
+
+---
+
+## 🛠️ Fixing the Flimsy VGA Connection on This DAC
+
+Some CableDeconn DACs have a loose VGA port. To secure the connection, you'll need:
 
 - **VGA Gender Changer (Male to Female)**  
-  ![DB9/DB15 MINI Gender](https://github.com/ZFEbHVUE/Batocera-CRT-Script/blob/main/wiki_page/DB9_DB15_MINI_Gender.png)  
+  ![DB9/DB15 MINI Gender](https://github.com/ZFEbHVUE/Batocera-CRT-Script/blob/main/wiki_page/DB9_DB15_MINI_Gender.png)
 
 - **4-40 Hex Screws (10mm or 12mm)**  
-  ![4-40 Hex Screw](https://github.com/ZFEbHVUE/Batocera-CRT-Script/blob/main/wiki_page/4-40_Hex_Screw.png)  
+  ![4-40 Hex Screw](https://github.com/ZFEbHVUE/Batocera-CRT-Script/blob/main/wiki_page/4-40_Hex_Screw.png)
 
-### Notes:  
-- The absolute maximum thread length is **12mm**, but it is recommended to use **10mm** to be safe.  
+> 🔧 **Recommendation**: Use 10mm screws to avoid bottoming out the threads.  
+> 12mm is the absolute maximum.
 
-![DP2VGA with DB9/DB15 MINI Gender Changer](https://github.com/ZFEbHVUE/Batocera-CRT-Script/blob/main/wiki_page/DP2VGA_DB9_DB15_MINI.png)  
+![DP2VGA with DB9/DB15 MINI Gender Changer](https://github.com/ZFEbHVUE/Batocera-CRT-Script/blob/main/wiki_page/DP2VGA_DB9_DB15_MINI.png)
+
+---
+
+📌 For more CRT hardware recommendations, visit the full wiki index:  
+➡️ [Batocera-CRT-Script Wiki](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki)
