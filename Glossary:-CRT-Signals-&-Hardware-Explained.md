@@ -148,4 +148,4 @@ Metadata sent from a display to a GPU, detailing supported resolutions. Analog C
 
 ### ✅ Related Wiki Pages
 - ➡️ [Analog to Digital (DAC)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Analog-to-digital-(DAC))  
-- ➡️ [Recommended Converters and Transcoders](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapt)
+- ➡️ [Recommended Adapters, Sync Solutions & Transcoders](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders)
