@@ -7,7 +7,7 @@ Feel free to return to this page at any time for reference.
 ---
 
 ### 🔌 **Active Converter**
-A device that **digitally processes and converts video signals** from one format to another (e.g., HDMI to VGA, DisplayPort to Composite) using internal chips and frame buffers. These are usually **inexpensive box-shaped adapters** found on Amazon, eBay, or AliExpress, and often introduce:
+A device that **digitally processes and converts video signals** from one format to another (e.g., HDMI to VGA, HDMI to Composite, HDMI to Scart) using internal chips and frame buffers. These are usually **inexpensive box-shaped adapters** found on Amazon, eBay, or AliExpress, and often introduce:
 - ❌ Input lag
 - ❌ Scaling artifacts
 - ❌ Loss of resolution control
