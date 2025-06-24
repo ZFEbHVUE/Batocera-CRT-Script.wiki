@@ -182,7 +182,7 @@ This port can be used with **VGA-to-SCART cables and sync combiners**, just like
 
 ---
 
-### 🔵 **VGA Port / DSUB-15**
+### 🔵 **VGA Port / DSUB-15 / HD-15**
 
 The **VGA port** (also known as **DSUB-15** or **DE-15**) is a 15-pin analog connector commonly found on older PCs, CRT monitors, and projectors.
 
