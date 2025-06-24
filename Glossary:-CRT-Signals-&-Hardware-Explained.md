@@ -24,9 +24,11 @@ A device that **digitally processes and converts video signals** from one format
 
 ---
 
-### 🧱 **SCART**
-European 21-pin connector that carries RGB, composite, or component signals.  
-👉 Ideal for RGB setups.
+### 🎮 **SCART**
+A 21-pin analog connector popular in Europe and Japan.  
+Supports **RGB (RGBS)**, **composite**, and optionally **S-video** signals depending on device wiring.  
+👉 Ideal for RGB setups on consumer CRTs.  
+⚠️ Some TVs may accept **component (YPbPr)** signals via SCART input, but this is **non-standard** and not widely supported.
 - ➡️ [Scart Wikipedia](https://en.wikipedia.org/wiki/SCART)
 
 ---
