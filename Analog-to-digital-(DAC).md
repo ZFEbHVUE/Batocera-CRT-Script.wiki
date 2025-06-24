@@ -27,8 +27,8 @@ One of the most reliable DACs for CRT use is the **CableDeconn DisplayPort to VG
 
 ⚠️ **Note:** Resolution switching is slightly slower than native VGA or DVI-I analog output.
 
-![Cabledeconn DP2VGA](https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Cabledeconn.jpg)  
-![Cabledeconn DP2VGA PCB](https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Cabledeconn_PCB_big.png)
+<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Cabledeconn.jpg" width="200"/>
+<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Cabledeconn_PCB_big.png" width="200"/>
 
 ---
 
