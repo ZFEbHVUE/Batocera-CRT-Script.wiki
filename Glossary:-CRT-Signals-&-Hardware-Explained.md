@@ -13,6 +13,17 @@ A device that **digitally processes and converts video signals** from one format
 - ❌ Loss of resolution control
 - ❌ Incompatibility with 15kHz CRT signals
 
+🧠 **Passthrough vs Scalers:**
+- ✅ *Active converters with **resolution passthrough*** can work in some cases.
+- ❌ *Converters with built-in **scalers**, resolution buttons, or fixed output resolutions* should be avoided.
+
+🧠 **Important Note:**
+Even if some active converters advertise "resolution passthrough" or lack obvious scaling features, they should still be avoided. These devices often:
+- Misreport supported resolutions
+- Add hidden processing or buffers
+- Lack compatibility with low resolutions (e.g., 240p/480i)
+- Undermine Batocera’s direct control over output timing
+
 ⚠️ **Do not confuse these** with other devices used in proper CRT setups:
 
 - ✅ **Passive VGA to SCART cables** – Simply reroute analog RGB signals; no signal processing involved.  
@@ -21,6 +32,9 @@ A device that **digitally processes and converts video signals** from one format
 - ✅ **Video Amps** – Boost and clean analog signals (like RGB), not digital converters; essential for long cable runs or weak outputs.
 
 👉 If it **digitally alters** the signal format (HDMI/DP to VGA, etc.), it’s likely an *active converter* and not suitable for CRT use.
+
+⚠️ Only use adapters and cables listed in the official wiki:
+➡️ [Recommended Adapters, Sync Solutions & Transcoders](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders)
 
 ---
 
