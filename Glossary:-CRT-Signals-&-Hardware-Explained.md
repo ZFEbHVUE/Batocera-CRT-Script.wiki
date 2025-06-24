@@ -98,6 +98,8 @@ For details on sync methods and adapters, see:
 ### 🎨 **Component Video (YPbPr)**
 Three-cable analog video format often color-coded red, green, and blue. Not to be confused with RGB. Used in consoles like the PS2 and DVD players.
 - ➡️ [Component video Wikipedia](https://en.wikipedia.org/wiki/Component_video)
+<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Component-cables.png" width="200"/>
+<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Component-pinnout.png" width="200"/>
 
 ---
 
@@ -111,6 +113,8 @@ Analog component format where Y = luma, Pb = blue minus luma, and Pr = red minus
 Analog format that separates luma (brightness) and chroma (color) into two lines for improved quality over composite.  
 👉 Still low quality compared to RGB.
 - ➡️ [S-Video Wikipedia](https://en.wikipedia.org/wiki/S-Video)
+<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/S-Video_Cable.png" width="200"/>
+<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/S-Video_pinnout.png" width="200"/>
 
 ---
 
