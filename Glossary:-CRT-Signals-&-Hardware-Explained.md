@@ -130,6 +130,7 @@ Sends color and brightness (luma/chroma) down a single yellow RCA cable.
 Converts video signals to RF (TV antenna) signals, used on very old CRTs with only coaxial input.  
 👉 Found in old VCRs and early gaming consoles.
 - ➡️ [RF modulator Wikipedia](https://en.wikipedia.org/wiki/RF_modulator)
+<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/RF_Plug.png" width="200"/>
 
 ---
 
@@ -143,6 +144,7 @@ Modern digital output found on most current GPUs.
 ⚠️ **Note:** This only works with compatible AMD hardware.  
 It does **not** work with **NVIDIA GPUs** or **HDMI-only systems**.
 - ➡️ [DisplayPort Wikipedia](https://en.wikipedia.org/wiki/DisplayPort)
+<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/DisplayPort_Cable.png" width="200"/>
 
 ---
 
