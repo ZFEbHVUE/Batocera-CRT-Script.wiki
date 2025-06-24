@@ -57,15 +57,15 @@ For more background, see:
 Some CableDeconn DACs have a loose VGA port. To secure the connection, you'll need:
 
 - **VGA Gender Changer (Male to Female)**  
-  ![DB9/DB15 MINI Gender](https://github.com/ZFEbHVUE/Batocera-CRT-Script/blob/main/wiki_page/DB9_DB15_MINI_Gender.png)
+  ![DB9/DB15 MINI Gender](https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/DB9_DB15_MINI_Gender.png)
 
 - **4-40 Hex Screws (10mm or 12mm)**  
-  ![4-40 Hex Screw](https://github.com/ZFEbHVUE/Batocera-CRT-Script/blob/main/wiki_page/4-40_Hex_Screw.png)
+  ![4-40 Hex Screw](https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/4-40_Hex_Screw.png)
 
 > 🔧 **Recommendation**: Use 10mm screws to avoid bottoming out the threads.  
 > 12mm is the absolute maximum.
 
-![DP2VGA with DB9/DB15 MINI Gender Changer](https://github.com/ZFEbHVUE/Batocera-CRT-Script/blob/main/wiki_page/DP2VGA_DB9_DB15_MINI.png)
+![DP2VGA with DB9/DB15 MINI Gender Changer](https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/DP2VGA_DB9_DB15_MINI.png)
 
 ---
 
