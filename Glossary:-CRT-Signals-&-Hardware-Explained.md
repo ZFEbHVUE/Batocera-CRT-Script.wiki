@@ -110,7 +110,7 @@ Analog component format where Y = luma, Pb = blue minus luma, and Pr = red minus
 
 ### 🎞️ **S-Video**
 Analog format that separates luma (brightness) and chroma (color) into two lines for improved quality over composite.  
-👉 Still low quality compared to RGB.
+👉 Quality sits between composite and RGB, offering a decent compromise when RGB isn’t available..
 - ➡️ [S-Video Wikipedia](https://en.wikipedia.org/wiki/S-Video)
 <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/S-Video_Cable.png" width="200"/>
 <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/S-Video_pinnout.png" width="200"/>
