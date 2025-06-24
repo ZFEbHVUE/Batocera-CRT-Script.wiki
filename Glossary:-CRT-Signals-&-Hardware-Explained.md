@@ -39,11 +39,42 @@ Even if some active converters advertise "resolution passthrough" or lack obviou
 ---
 
 ### 🎮 **SCART**
-A 21-pin analog connector popular in Europe and Japan.  
-Supports **RGB (RGBS)**, **composite**, and optionally **S-video** signals depending on device wiring.  
-👉 Ideal for RGB setups on consumer CRTs.  
+A 21-pin analog connector widely used in **Europe** and **Japan**, but with key differences.
+
+Supports:
+- ✅ **RGBS** (RGB + Sync)
+- ✅ **Composite video/audio**
+- ⚠️ **S-video** and **component (YPbPr)** in some custom cases (non-standard)
 ⚠️ Some TVs may accept **component (YPbPr)** signals via SCART input, but this is **non-standard** and not widely supported.
-- ➡️ [Scart Wikipedia](https://en.wikipedia.org/wiki/SCART)
+
+👉 Commonly used for connecting retro consoles and computers to consumer CRT TVs using **RGB video**.
+👉 Ideal for RGB setups on consumer CRTs.
+
+---
+
+#### 🌍 **European SCART**
+- Pinout is standardized for **RGBS**
+- Sync typically carried on the **composite pin**
+- Most compatible with sync combiners and passive SCART cables
+- Often labeled **"AV"** or **"EXT"** on TVs
+
+#### 🇯🇵 **Japanese SCART (JP-21)**
+- Physically identical connector, **different pinout**
+- Incompatible with Euro SCART wiring — **never use directly**
+- Requires proper adapter to avoid damage or no signal
+- Commonly found on Japanese TVs and Framemeister
+
+---
+
+⚠️ **Warning:** Mixing Euro SCART and JP-21 cables or devices without proper adapters can cause signal issues or even damage ports.
+
+🔗 Related:
+- ➡️ [SCART on Wikipedia](https://en.wikipedia.org/wiki/SCART)
+- ➡️ [Recommended SCART Adapters](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders#-types-of-vga-to-scart-solutions)
+
+
+<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/SCART_transparent.png" width="200"/>
+<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/SCART_Connector_Pinout_Color.png" width="200"/>
 
 ---
 
