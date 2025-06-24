@@ -167,7 +167,8 @@ Measured in Hz. This is how many times per second the full screen is redrawn (ty
 ---
 
 ### 🧠 **EDID (Extended Display Identification Data)**
-Metadata sent from a display to a GPU, detailing supported resolutions. Analog CRTs from before 1994 typically lack EDID.
+Metadata sent from a display to a GPU, detailing supported resolutions. 
+Analog CRT monitors manufactured **before 1994** typically lack EDID support, as the standard was only introduced that year by VESA. Displays from that era must be configured manually, since they cannot communicate their capabilities to the GPU automatically.
 
 ### ✅ Related Wiki Pages
 - ➡️ [Analog to Digital (DAC)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Analog-to-digital-(DAC))  
