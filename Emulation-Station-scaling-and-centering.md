@@ -27,7 +27,7 @@ batocera-es-swissknife --restart
 
 # Offset → Position  
 
-<img src="https://github.com/ZFEbHVUE/Batocera-CRT-Script/blob/main/wiki_page/offset_crt.png" width="50%" height="50%">  
+<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/offset_crt.png" width="50%" height="50%">  
 
 ### Adjusting the Offset  
 
@@ -48,7 +48,7 @@ These values move the canvas by `[x]` pixels to the right (horizontal) and `[y]`
 
 # Scaling → Size  
 
-<img src="https://github.com/ZFEbHVUE/Batocera-CRT-Script/blob/main/wiki_page/scaling_crt.png" width="50%" height="50%">  
+<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/scaling_crt.png" width="50%" height="50%">  
 
 ### Adjusting the Scaling  
 
