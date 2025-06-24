@@ -226,6 +226,18 @@ SCART expects a **composite sync voltage of ~0.3V to 1V**.
 
 ---
 
+⚠️ **SCART Blanking Voltage Warning**
+
+> Extron interfaces do **not** supply the **+1V to +3V blanking voltage** on **SCART pin 16**, required for enabling RGB mode on consumer TVs.
+
+This means:
+
+- ❌ Most **consumer CRT TVs** will not switch into RGB mode without external voltage on pin 16  
+- ✅ RGB may still work if you use an **auto-switching SCART device** like a **gscartsw**, which injects blanking automatically  
+- ✅ Not an issue if you're connecting to **professional monitors (PVM/BVM)**, which don’t use SCART blanking logic
+
+---
+
 ## 🧠 Recommended: VideoAMP
 
 If you're looking for an all-in-one solution with advanced filtering, switching, and audio support — the **VideoAMP** is unmatched.
