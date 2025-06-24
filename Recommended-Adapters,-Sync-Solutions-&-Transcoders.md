@@ -25,6 +25,7 @@ There are many VGA-to-SCART adapters and sync solutions available, each with the
   - [🧱 Tim Worthington’s Sync Blocking Behavior](#-tim-worthingtons-sync-blocking-behavior)
   - [⚡ Sync Filtering Problems with Microcontroller-Based Devices](#-sync-filtering-problems-with-microcontroller-based-devices)
 
+- [🧠 Commercial Sync Combiners (e.g., Extron Interfaces)](#-commercial-sync-combiners-eg-extron-interfaces)
 - [🧠 Recommended: VideoAMP](#-recommended-videoamp)
 
 - [✅ Conclusion](#-conclusion)
@@ -195,6 +196,36 @@ Unfortunately:
 
 ---
 
+### 🧠 Commercial Sync Combiners (e.g., Extron Interfaces)
+
+Some retro CRT enthusiasts use **Extron RGB Interfaces** or similar professional gear to convert **RGBHV (VGA)** to **RGBS (SCART-compatible)**.
+
+These devices are originally designed for **professional AV** and **presentation systems**, and can serve as **sync combiners**, **signal buffers**, and **level shifters**.
+
+---
+
+🛠️ **Example Models**
+
+- **Extron RGB 109xi** – Compact VGA/RGB interface with buffered sync  
+- **Extron RGB 203Rxi** – With adjustable horizontal & vertical sync outputs  
+- **Extron RGB 190** – Commonly used in retro setups; sync combine supported  
+- **Extron RGB 580xi** – Rack-mountable with advanced signal processing  
+
+---
+
+⚠️ **Important: Sync Voltage Safety**
+
+Most Extron devices output **TTL-level sync (~5V)**, which is **too high for consumer SCART TVs**.  
+SCART expects a **composite sync voltage of ~0.3V to 1V**.
+
+✅ **To safely use these devices with SCART:**
+
+- Insert a **470Ω inline resistor** on the sync line (usually **pin 20** on the SCART connector).
+- Optionally, use a **voltage divider circuit** or **dedicated sync attenuator**.
+- 💡 Many Extron units include **DIP switches** to configure sync output and disable unused channels — refer to your unit's manual.
+
+---
+
 ## 🧠 Recommended: VideoAMP
 
 If you're looking for an all-in-one solution with advanced filtering, switching, and audio support — the **VideoAMP** is unmatched.
@@ -213,8 +244,6 @@ If you're looking for an all-in-one solution with advanced filtering, switching,
 More info:  
 📎 https://www.arcade-projects.com/threads/vga-video-amplifier-board-for-arcade-monitor-with-sync-filter.24936/#post-375822  
 📎 https://www.gamoover.net/Forums/index.php?topic=44224.0
-
----
 
 ---
 
