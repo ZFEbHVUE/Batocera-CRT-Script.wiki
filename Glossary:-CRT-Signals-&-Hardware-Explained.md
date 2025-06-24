@@ -72,7 +72,6 @@ Supports:
 - ➡️ [SCART on Wikipedia](https://en.wikipedia.org/wiki/SCART)
 - ➡️ [Recommended SCART Adapters](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders#-types-of-vga-to-scart-solutions)
 
-
 <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/SCART_transparent.png" width="200"/>
 <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/SCART_Connector_Pinout_Color.png" width="200"/>
 
@@ -122,6 +121,8 @@ Analog format that separates luma (brightness) and chroma (color) into two lines
 Sends color and brightness (luma/chroma) down a single yellow RCA cable.  
 👉 Low image quality; widely used in retro hardware.
 - ➡️ [Composite video Wikipedia](https://en.wikipedia.org/wiki/Composite_video)
+<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Composite_Connection.png" width="200"/>
+
 
 ---
 
