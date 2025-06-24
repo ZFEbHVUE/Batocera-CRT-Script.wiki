@@ -158,6 +158,8 @@ Simple cable or plug adapters that do not convert or process the signal.
 Converts one analog format (e.g., RGB) into another (e.g., YPbPr or S-Video) **without digital processing**.  
 👉 Usually external and powered, but **not active converters**.
 
+For details on Recommended Transcoders, see:  
+- ➡️ [Recommended Transcoders](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders#-transcoders-rgb--component-s-video-composite)
 ---
 
 ### 🔠 **DVI-I Port**
@@ -198,10 +200,17 @@ The **VGA port** (also known as **DSUB-15** or **DE-15**) is a 15-pin analog con
 ✅ **In Batocera CRT setups**, we typically use the VGA port to output:
 - **RGBHV (VGA signal)** directly to PC CRT monitors
 - Or via **sync combiners** to convert VGA into **RGBS for SCART** input
+- Or via **VGA-to-BNC adapters** for use with PVM/BVM monitors (add a **sync combiner** if your monitor doesn't accept separate sync)
+- Or into **transcoders** to convert VGA into:
+  - **Component (YPbPr)**
+  - **S-Video**
+  - **Composite**, which can then be fed into an **RF modulator** (e.g. VCR or standalone unit) for use with RF-only TVs
 
 For more info, see:  
 - ➡️ [Types of VGA to SCART Solutions](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders#-types-of-vga-to-scart-solutions)
 - ➡️ [VGA connector Wikipedia](https://en.wikipedia.org/wiki/VGA_connector)
+<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/VGA_Cable.png" width="200"/>
+<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/VGA_pinout.png" width="200"/>
 
 ---
 
