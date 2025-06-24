@@ -26,10 +26,10 @@ This guide covers the built-in CRT Tools available from the **Main Menu in Emula
 ## 🧭 CRT Tools in EmulationStation
 
 **Main Menu View**  
-<img src="https://github.com/ZFEbHVUE/Batocera-CRT-Script/blob/main/wiki_page/Emulationstation_CRT_TOOLS.png" width="400"/>
+<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Emulationstation_CRT_TOOLS.png" width="400"/>
 
 **Tools Overview**  
-<img src="https://github.com/ZFEbHVUE/Batocera-CRT-Script/blob/main/wiki_page/Emulationstation_CRT_TOOLS_2.png" width="400"/>
+<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Emulationstation_CRT_TOOLS_2.png" width="400"/>
 
 ***
 
@@ -63,11 +63,11 @@ Your goal is to push the **red border** into the overscan area of your CRT.
 
 **🔹 Before adjustment (default grid):**  
 This is what it may look like before alignment:  
-<img src="https://github.com/ZFEbHVUE/Batocera-CRT-Script/blob/main/wiki_page/Grid_640x480_default.png" width="400"/>
+<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Grid_640x480_default.png" width="400"/>
 
 **✅ After adjustment (ideal):**  
 This is how it should look once properly adjusted:  
-<img src="https://github.com/ZFEbHVUE/Batocera-CRT-Script/blob/main/wiki_page/Grid_640x480_adjusted.png" width="400"/>
+<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Grid_640x480_adjusted.png" width="400"/>
 
 📝 Proper adjustment is all about achieving **balanced overscan**.
 
