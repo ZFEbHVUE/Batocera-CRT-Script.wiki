@@ -91,6 +91,7 @@ In these cases, a **sync combiner** may be needed to merge H+V sync into a singl
 For details on sync methods and adapters, see:  
 - ➡️ [Recommended Adapters, Sync Solutions & Transcoders](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders)
 - ➡️ [BNC connector Wikipedia](https://en.wikipedia.org/wiki/BNC_connector)
+<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/VGA-5BNC.png" width="200"/>
 
 ---
 
