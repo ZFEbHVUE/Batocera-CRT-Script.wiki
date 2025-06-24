@@ -129,6 +129,15 @@ This port can be used with **VGA-to-SCART cables and sync combiners**, just like
 - ➡️ [Recommended VGA to SCART Adapters](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders#-types-of-vga-to-scart-solutions)
 - ➡️ [Digital Visual Interface Wikipedia](https://en.wikipedia.org/wiki/Digital_Visual_Interface)
 
+#### ✅ DVI-I (Analog + Digital)
+<sub>Compatible with CRT output via passive VGA adapters</sub>  
+<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/DVI_ANALOG.png" width="200"/>
+
+---
+
+#### ❌ DVI-D (Digital Only)
+<sub>❗ **Not compatible with CRT output** — no analog signal present</sub>  
+<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/DVI_DIGITAL.png" width="200"/>
 
 ---
 
