@@ -31,6 +31,7 @@ Feel free to return to this page at any time for reference.
 - [🔄 Vertical Refresh Rate](#-vertical-refresh-rate)
 - [🧠 EDID (Extended Display Identification Data)](#-edid-extended-display-identification-data)
 - [🔇 Ground Loop Noise Isolator](#-ground-loop-noise-isolator)
+- [🧲 Ferrite Cores (Ferrite Beads)(#-
 - [✅ Related Wiki Pages](#-related-wiki-pages)
 
 </details>
@@ -309,6 +310,32 @@ Used when your cable terminates in **2x RCA**.
 ---
 
 💡 **Tip:** If you hear hum or buzzing through your CRT, amplifier, or speakers, adding one of these in-line with your audio cable will usually solve it — no impact on your video signal.
+
+---
+
+### 🧲 **Ferrite Cores (Ferrite Beads)**
+
+A **ferrite core**, often seen as a clip-on cylinder on power or signal cables, is a passive electronic component used to **suppress high-frequency electromagnetic interference (EMI)** and radio frequency interference (RFI).
+
+**How it works:**  
+- Ferrite cores act as a filter by adding a small amount of inductance to the cable, blocking unwanted high-frequency noise while allowing the desired low-frequency signals (like DC power or analog video) to pass through unaffected.  
+- They help reduce interference **both emitted by the cable** (which might radiate noise into nearby devices) and **picked up by the cable** (which might inject noise into your equipment).
+
+**Where you’ll find them:**  
+- Commonly clipped onto **power cables**, **USB cables**, **video cables** (like VGA or DVI-I), and **audio cables**.  
+- Especially important in setups with sensitive analog signals — like CRT displays — where EMI can cause visible screen artifacts, audio hum, or signal dropouts.
+
+---
+
+💡 **Tip:** 
+If you’re experiencing strange video noise or buzzing audio, adding or repositioning ferrite cores on your cables can sometimes help reduce the issue.
+
+---
+
+🛠️ **Example Type:**
+
+**🔌 Clip-On Ferrite Core**  
+<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Ferrite Core.png" width="200"/> 
 
 
 
