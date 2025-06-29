@@ -248,6 +248,39 @@ Analog CRT monitors manufactured **before 1994** typically lack EDID support, as
 
 ---
 
+### 🔇 **Ground Loop Noise Isolator**
+
+A **ground loop noise isolator** helps eliminate annoying hum or buzz caused by electrical ground loops when connecting your PC’s audio output to other analog devices — common in CRT setups.
+
+These devices contain a small isolation transformer that breaks the direct electrical ground while passing the audio signal cleanly. They only affect audio, **not video**.
+
+✅ **Typical use cases:**
+- Connecting a PC’s **3.5mm headphone/line-out jack** → **VGA to SCART cable** audio input
+- Connecting a PC’s **3.5mm headphone/line-out jack** → **VideoAMP** audio input
+- Connecting a PC’s **3.5mm headphone/line-out jack** → **UMSA (Ultimate SCART Adapter)** 2x RCA input
+- Connecting a PC’s **3.5mm headphone/line-out jack** → **arcade cabinet amplifier**
+- Connecting a PC’s **3.5mm headphone/line-out jack** → **external shielded speakers**
+- Or any other adapter, sync solution, or transcoder listed here:  
+  ➡️ [Recommended Adapters, Sync Solutions & Transcoders](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders)
+
+---
+
+🛠️ **Example Types:**
+
+**🔌 3.5mm AUX In-Line Isolator**  
+<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Ground Loop Noice Isolator 3.5mm AUX.png" width="200"/> 
+Used when you run **3.5mm male-to-male** cables between devices.
+
+**🔌 RCA In-Line Isolator**  
+<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Ground Loop Noice Isolator RCA.png" width="200"/>
+Used when your cable terminates in **2x RCA** for SCART or amps.
+
+---
+
+💡 **Tip:** If you hear hum or buzzing through your CRT, amplifier, or speakers, adding one of these in-line with your audio cable will usually solve it — no impact on your video signal.
+
+
+
 ### ✅ Related Wiki Pages
 - ➡️ [Analog to Digital (DAC)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Analog-to-digital-(DAC))  
 - ➡️ [Recommended Adapters, Sync Solutions & Transcoders](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders)
