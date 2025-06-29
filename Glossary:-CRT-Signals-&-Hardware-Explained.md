@@ -304,7 +304,7 @@ Used when you run **3.5mm male-to-male** cables between devices.
 
 **🔌 RCA In-Line Isolator**  
 <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Ground Loop Noice Isolator RCA.png" width="200"/>
-Used when your cable terminates in **2x RCA** for SCART or amps.
+Used when your cable terminates in **2x RCA**.
 
 ---
 
