@@ -5,6 +5,37 @@ Understanding analog video signals, port types, and terminology is essential whe
 Feel free to return to this page at any time for reference.
 
 ---
+<details>
+<summary>📚 <strong>Table of Contents (click to expand)</strong></summary>
+
+- [🔌 Active Converter](#-active-converter)
+- [🎮 SCART](#-scart)
+  - [🌍 European SCART](#-european-scart)
+  - [🇯🇵 Japanese SCART (JP-21)](#-japanese-scart-jp-21)
+- [📺 BNC Cables](#-bnc-cables)
+- [🎨 Component Video (YPbPr)](#-component-video-ypbpr)
+- [🟢 YPbPr](#-ypbpr)
+- [🎞️ S-Video](#-s-video)
+- [📼 Composite Video](#-composite-video)
+- [📡 RF Modulator](#-rf-modulator)
+- [🧃 DisplayPort](#-displayport)
+- [🧯 Passive Adapters](#-passive-adapters)
+- [🧰 Transcoder](#-transcoder)
+- [🔠 DVI-I Port](#-dvi-i-port)
+  - [✅ DVI-I (Analog + Digital)](#-dvi-i-analog--digital)
+  - [❌ DVI-D (Digital Only)](#-dvi-d-digital-only)
+- [🔵 VGA Port / DSUB-15 / HD-15](#-vga-port--dsub-15--hd-15)
+- [🧩 VGA Signal](#-vga-signal)
+- [🔺 RGB Video Signal](#-rgb-video-signal)
+- [🕳️ Horizontal Scan Rate](#-horizontal-scan-rate)
+- [🔄 Vertical Refresh Rate](#-vertical-refresh-rate)
+- [🧠 EDID (Extended Display Identification Data)](#-edid-extended-display-identification-data)
+- [🔇 Ground Loop Noise Isolator](#-ground-loop-noise-isolator)
+- [✅ Related Wiki Pages](#-related-wiki-pages)
+
+</details>
+
+---
 
 ### 🔌 **Active Converter**
 A device that **digitally processes and converts video signals** from one format to another (e.g., HDMI to VGA, HDMI to Composite, HDMI to Scart) using internal chips and frame buffers. These are usually **inexpensive box-shaped adapters** found on Amazon, eBay, or AliExpress, and often introduce:
