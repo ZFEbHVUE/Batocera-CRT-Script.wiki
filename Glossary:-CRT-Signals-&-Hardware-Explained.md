@@ -31,7 +31,7 @@ Feel free to return to this page at any time for reference.
 - [🔄 Vertical Refresh Rate](#-vertical-refresh-rate)
 - [🧠 EDID (Extended Display Identification Data)](#-edid-extended-display-identification-data)
 - [🔇 Ground Loop Noise Isolator](#-ground-loop-noise-isolator)
-- [🧲 Ferrite Cores (Ferrite Beads)(#-ferrite-cores-ferrite-beads)
+- [🧲 Ferrite Cores (Ferrite Beads)](#-ferrite-cores-ferrite-beads)
 - [✅ Related Wiki Pages](#-related-wiki-pages)
 
 </details>
