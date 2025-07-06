@@ -33,6 +33,20 @@
 | FirePro W8100/W9100  | Hawaii   | GCN 2.0 | DCE 8.x         | ⚠️ Partial?         | ❌ Unsupported     | ✅ Exclude     |
 | FirePro S9000+       | Sea Isl. | GCN 2.0 | DCE 8.x         | ⚠️ Partial?         | ❌ Unsupported     | ✅ Exclude     |
 
+They are technically supported, **but only with the older `radeon` driver**, which does allow interlaced output. However, using the `radeon` driver means you will **lose newer features** like Vulkan support.
+
+**Important:**  
+Batocera automatically forces all dGPUs that support the `amdgpu` driver to use it at boot. This behavior comes from the [*islands.list*](https://github.com/batocera-linux/batocera.linux/blob/85319abfcfc2798fc2fd0186c1b5e5009cdf05c3/package/batocera/gpu/batocera-amd/islands.list#L2) and the [`S05amd-check`](https://github.com/batocera-linux/batocera.linux/blob/85319abfcfc2798fc2fd0186c1b5e5009cdf05c3/package/batocera/gpu/batocera-amd/S05amd-check#L4) script during boot.
+
+To force Batocera to use the `radeon` driver instead (necessary for interlaced output with these Sea Islands GPUs), **you must disable this check** in your `boot/batocera-boot.conf`:
+
+
+```
+## Use the amdgpu Mesa driver over the radeon driver if supported.
+## Set to false to disable this if needed.
+amdgpu=false
+```
+
 ---
 
 ## ✅ **Confirmed Interlace Support**  
