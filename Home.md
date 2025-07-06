@@ -4,6 +4,7 @@
 - ⚠️ [Warning: Unsupported Scan Rates & CRT Hardware Safety](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/%E2%9A%A0%EF%B8%8F-Warning:-Unsupported-Scan-Rates-&-CRT-Hardware-Safety)
 - ➡️ [Installation Instructions](https://github.com/ZFEbHVUE/Batocera-CRT-Script/blob/main/README.md)
 - ➡️ [Recommended Emulator Settings](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Emulator-Settings)
+- ➡️ [GunCon2 Calibration Guide](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/GunCon2-Calibration-Guide)
 - ➡️ [GunCon2 Micro‐Calibrations Guide](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/GunCon2-Micro%E2%80%90Calibrations-Guide)
 - ➡️ [GunCon2 Shader for Retroarch & GroovyMame guide](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/GunCon2-Shader-for-Retroarch-&-GroovyMame-guide)
 - ➡️ [Scaling for Hanheld system](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Scaling-for-Hanheld-system)
