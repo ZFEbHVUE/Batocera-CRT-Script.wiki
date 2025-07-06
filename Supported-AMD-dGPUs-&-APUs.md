@@ -47,6 +47,7 @@
 - Radeon HD 7950/7970 / 7990  
 - Radeon R7 240/250/250X  
 - Radeon R7 265  
+- Radeon R7 360
 - Radeon R7 370
 - Radeon R9 270/270X  
 - Radeon R9 280/280X  
