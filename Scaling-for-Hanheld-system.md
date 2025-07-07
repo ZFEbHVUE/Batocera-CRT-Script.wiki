@@ -1,5 +1,50 @@
 # Scaling for Handheld System
 
+
+## ✅ Why we use `pixel_aa_xform` or `box_filter_aa_xform` for handhelds
+
+For handheld systems, we do **not** upscale the native resolution to fill the whole screen.  
+Instead, we display the original handheld image inside a larger CRT mode (typically 320×240) while keeping the native pixels intact.
+
+### 🔹 Typical handheld native resolutions:
+- **Game Boy Advance:** 240×160
+- **Game Boy Color:** 160×144
+- **Game Gear:** 160×144 (but see note below)
+
+We use `pixel_aa_xform` or `box_filter_aa_xform` **with the `_xform` transform pass only**, to:
+- Force **integer scaling** when needed.
+- Lock the **correct aspect ratio**.
+- Position the native image inside the CRT canvas *without unwanted stretching*.
+- **No smoothing or filtering** is applied — only the transform part is used.
+
+---
+
+### 📌 **Special case: Game Gear**
+
+Game Gear is unique:
+- Internally renders at **160×144**.
+- Original hardware stretches this horizontally to 4:3 on the Game Gear LCD.
+- So the *internal aspect* is closer to **10:9**, but the *final output* is displayed stretched.
+
+The `_xform` shaders were specifically created (by **fishcu** on request) to handle this:
+- They apply the necessary horizontal stretch to match the original hardware’s output.
+- This would be tedious to replicate manually in RetroArch and often needs compromise.
+
+---
+
+### ✅ Manual method (not recommended)
+
+You *can* do this by manually adjusting integer scale, aspect ratio, and core overscan options —  
+but this is much more work and can break the Game Gear stretch or handheld positioning.
+
+See: [📄 Example — Game Boy Advance without shader (not recommended)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Scaling-for-Hanheld-system#example-gameboy-advance---without-using-a-shader-not-recommended)
+
+---
+
+**In short:**  
+The `_xform` shaders keep the handheld image **pixel-perfect**, correctly positioned and scaled, with minimum hassle — especially for special cases like Game Gear.
+
+
 ## Example GameBoy Advance using a Shader
 
 1. Start a game from Emulation Station
