@@ -204,3 +204,25 @@ This is not a quirk of emulators — it’s **exactly how the original hardware 
 - 📄 [NESDev discussion](https://forums.nesdev.org/viewtopic.php?t=12082)
 - 📄 [SameBoy SGB code](https://github.com/LIJI32/SameBoy/blob/master/Core/sgb.c)
 - 📄 [BizHawk Docs](https://tasvideos.org/Bizhawk/GB)
+
+
+### ⚡ Super Game Boy — Clock Speed & Stutter
+
+The original **Super Game Boy** (SGB) did not just stretch the Game Boy’s native 160×144 image —  
+it also ran the Game Boy hardware at the wrong speed.
+
+The SGB used the SNES’s master clock, which didn’t match the Game Boy’s exact 4.194 MHz clock.  
+As a result, all games ran about **2.4% too fast**, making both gameplay and music slightly higher pitched.
+
+Nintendo fixed this with the **Super Game Boy 2**, which added an extra crystal oscillator for correct timing.  
+However, the stretched aspect ratio remained, and there is still a **tiny bit of video stutter** because of how the SNES syncs the Game Boy’s output to the TV.
+
+🔗 [nocash Pandocs](https://problemkaputt.de/pandocs.htm#supergameboy)  
+🔗 [Byuu’s dev notes](https://web.archive.org/web/20180720035500/https://board.byuu.org/viewtopic.php?t=2487)
+
+✅ When you use **Scaling for Hanheld system** it does none of this:
+- The Game Boy core runs at the true clock speed.
+- The resolution is pixel-perfect, unstretched.
+- The output matches the CRT’s refresh for smooth scrolling.
+
+**Result:** True-to-original handheld playback — no speedup, no stretch, no unnecessary stutter.
