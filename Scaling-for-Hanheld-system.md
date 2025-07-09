@@ -12,8 +12,8 @@
 7. 🕹️ [Example: Game Gear Using a Shader](#example-game-gear-using-a-shader)  
 8. 🎮 [Overlays in RetroArch Using a Shader](#overlays-in-retroarch-using-a-shader)  
 9. ⚙️ [Example: GameBoy Advance Without Using a Shader (Not Recommended)](#example-gameboy-advance---without-using-a-shader-not-recommended)  
-10. ℹ️ [Super Game Boy - Not Pixel Perfect](#super-game-boy--not-pixel-perfect)
-11. ⚡ [Super Game Boy - Clock Speed & Stutter](#super-game-boy--clock-speed--stutter)
+10. ℹ️ [Super Game Boy - Not Pixel Perfect](#super-game-boy---not-pixel-perfect)
+11. ⚡ [Super Game Boy - Clock Speed & Stutter](#super-game-boy---clock-speed--stutter)
 12. ✅ [When you use Scaling for Handheld System](#-when-you-use-scaling-for-handheld-system)
 
 
