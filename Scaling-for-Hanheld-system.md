@@ -223,9 +223,11 @@ you’ll reproduce the same quirks:
 - The **aspect ratio stretch**  
 - The **original clock speed error** (if the emulator replicates real hardware faithfully)  
 - The **possible micro stutter** due to how the SNES PPU handles Game Boy frames
+---
 
-🔗 [nocash Pandocs](https://problemkaputt.de/pandocs.htm#supergameboy)  
-🔗 [Byuu’s dev notes](https://web.archive.org/web/20180720035500/https://board.byuu.org/viewtopic.php?t=2487)
+- 📄 [nocash Pandocs](https://problemkaputt.de/pandocs.htm#supergameboy)  
+- 📄 [Byuu’s dev notes](https://web.archive.org/web/20180720035500/https://board.byuu.org/viewtopic.php?t=2487)
+
 ---
 
 ✅ **When you use *Scaling for Handheld System*, it does none of this:**
