@@ -1,3 +1,24 @@
+# ✅ GitHub Anchor Test
+
+## 📑 Table of Contents
+
+1. [Super Game Boy - Not Pixel Perfect](#super-game-boy--not-pixel-perfect)
+2. [Super Game Boy - Clock Speed & Stutter](#super-game-boy--clock-speed--stutter)
+
+---
+
+### ℹ️ Super Game Boy - Not Pixel Perfect
+
+This is the **Not Pixel Perfect** test section.
+
+---
+
+### ⚡ Super Game Boy - Clock Speed & Stutter
+
+This is the **Clock Speed & Stutter** test section.
+
+
+
 # 🔍 Scaling for Handheld Systems
 
 <details>
