@@ -217,12 +217,24 @@ As a result, all games ran about **2.4% too fast**, making both gameplay and mus
 Nintendo fixed this with the **Super Game Boy 2**, which added an extra crystal oscillator for correct timing.  
 However, the stretched aspect ratio remained, and there is still a **tiny bit of video stutter** because of how the SNES syncs the Game Boy’s output to the TV.
 
+**Important:**  
+If you run Super Game Boy emulation today — for example, using **Mesen-S**, **bsnes**, or any SNES core in SGB mode —  
+you’ll reproduce the same quirks:  
+- The **aspect ratio stretch**  
+- The **original clock speed error** (if the emulator replicates real hardware faithfully)  
+- The **possible micro stutter** due to how the SNES PPU handles Game Boy frames
+
 🔗 [nocash Pandocs](https://problemkaputt.de/pandocs.htm#supergameboy)  
 🔗 [Byuu’s dev notes](https://web.archive.org/web/20180720035500/https://board.byuu.org/viewtopic.php?t=2487)
+---
 
-✅ When you use **Scaling for Hanheld system** it does none of this:
-- The Game Boy core runs at the true clock speed.
-- The resolution is pixel-perfect, unstretched.
-- The output matches the CRT’s refresh for smooth scrolling.
+✅ **When you use *Scaling for Handheld System*, it does none of this:**
+- The Game Boy core runs at the **true clock speed**.
+- The resolution is **pixel-perfect**, unstretched.
+- The output matches the CRT’s refresh for **smooth scrolling**.
 
-**Result:** True-to-original handheld playback — no speedup, no stretch, no unnecessary stutter.
+**Result:** You get *true-to-original handheld playback* — no speedup, no stretch, no unnecessary stutter.
+
+
+
+
