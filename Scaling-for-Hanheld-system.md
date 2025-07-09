@@ -1,6 +1,6 @@
 # 🔍 Scaling for Handheld Systems
 
-- [✅ Why We Use `pixel_aa_xform` or `box_filter_aa_xform`](#️-why-we-use-pixel_aa_xform-or-box_filter_aa_xform-for-handhelds)
+- [✅ Why We Use `pixel_aa_xform` or `box_filter_aa_xform`](#️#-why-we-use-pixel_aa_xform-or-box_filter_aa_xform)
 - [📐 Typical Handheld Native Resolutions](#-typical-handheld-native-resolutions)
 - [🧩 Why the `_xform` Shaders Matter](#️-why-the-_xform-shaders-matter)
 - [📌 Special Case: Game Gear](#️-special-case-game-gear)
