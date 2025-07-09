@@ -1,16 +1,16 @@
 # 🔍 Scaling for Handheld Systems
 
-- [✅ Why We Use `pixel_aa_xform` or `box_filter_aa_xform`](#️#-why-we-use-pixel_aa_xform-or-box_filter_aa_xform)
+- [✅ Why We Use `pixel_aa_xform` or `box_filter_aa_xform`](#-why-we-use-pixel_aa_xform-or-box_filter_aa_xform)
 - [📐 Typical Handheld Native Resolutions](#-typical-handheld-native-resolutions)
-- [🧩 Why the `_xform` Shaders Matter](#️-why-the-_xform-shaders-matter)
-- [📌 Special Case: Game Gear](#️-special-case-game-gear)
-- [⚡ Manual Method (Not Recommended)](#️-manual-method-not-recommended)
-- [🟢 Example — GameBoy Advance Using a Shader](#️-example-gameboy-advance-using-a-shader)
-- [🟢 Example — Game Gear Using a Shader](#️-example-game-gear-using-a-shader)
-- [🟣 Overlays in RetroArch Using a Shader](#️-overlays-in-retroarch-using-a-shader)
-- [🟠 Example — GameBoy Advance Without Using a Shader](#️-example-gameboy-advance---without-using-a-shader-not-recommended)
-- [ℹ️ Super Game Boy — Not Pixel Perfect](#️-ℹ️-super-game-boy--not-pixel-perfect)
-- [⚡ Super Game Boy — Clock Speed & Stutter](#️-⚡-super-game-boy--clock-speed--stutter)
+- [🧩 Why the `_xform` Shaders Matter](-why-the-_xform-shaders-matter)
+- [📌 Special Case: Game Gear](-special-case-game-gear)
+- [⚡ Manual Method (Not Recommended)](-manual-method-not-recommended)
+- [🟢 Example — GameBoy Advance Using a Shader](-example-gameboy-advance-using-a-shader)
+- [🟢 Example — Game Gear Using a Shader](-example-game-gear-using-a-shader)
+- [🟣 Overlays in RetroArch Using a Shader](-overlays-in-retroarch-using-a-shader)
+- [🟠 Example — GameBoy Advance Without Using a Shader](-example-gameboy-advance---without-using-a-shader-not-recommended)
+- [ℹ️ Super Game Boy — Not Pixel Perfect](-super-game-boy--not-pixel-perfect)
+- [⚡ Super Game Boy — Clock Speed & Stutter](-super-game-boy--clock-speed--stutter)
 
 ---
 
