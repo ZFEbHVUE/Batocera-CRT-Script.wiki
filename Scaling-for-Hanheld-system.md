@@ -1,16 +1,21 @@
 # 🔍 Scaling for Handheld Systems
 
-- [✅ Why We Use `pixel_aa_xform` or `box_filter_aa_xform`](#-why-we-use-pixel_aa_xform-or-box_filter_aa_xform)
-- [📐 Typical Handheld Native Resolutions](#-typical-handheld-native-resolutions)
-- [🧩 Why the `_xform` Shaders Matter](-why-the-_xform-shaders-matter)
-- [📌 Special Case: Game Gear](-special-case-game-gear)
-- [⚡ Manual Method (Not Recommended)](-manual-method-not-recommended)
-- [🟢 Example — GameBoy Advance Using a Shader](-example-gameboy-advance-using-a-shader)
-- [🟢 Example — Game Gear Using a Shader](-example-game-gear-using-a-shader)
-- [🟣 Overlays in RetroArch Using a Shader](-overlays-in-retroarch-using-a-shader)
-- [🟠 Example — GameBoy Advance Without Using a Shader](-example-gameboy-advance---without-using-a-shader-not-recommended)
-- [ℹ️ Super Game Boy — Not Pixel Perfect](-super-game-boy--not-pixel-perfect)
-- [⚡ Super Game Boy — Clock Speed & Stutter](-super-game-boy--clock-speed--stutter)
+<details>
+<summary>📑 Table of Contents</summary>
+
+1. ✅ [Why We Use `pixel_aa_xform` or `box_filter_aa_xform`](#-why-we-use-pixel_aa_xform-or-box_filter_aa_xform)  
+2. 📐 [Typical Handheld Native Resolutions](#-typical-handheld-native-resolutions)  
+3. 🧩 [Why the `_xform` Shaders Matter](#-why-the-_xform-shaders-matter)  
+4. 📌 [Special Case: Game Gear](#-special-case-game-gear)  
+5. ⚡ [Alternative: Manual Setup (Not Recommended)](#-alternative-manual-setup-not-recommended)  
+6. 🕹️ [Example: GameBoy Advance Using a Shader](#example-gameboy-advance-using-a-shader)  
+7. 🕹️ [Example: Game Gear Using a Shader](#example-game-gear-using-a-shader)  
+8. 🎮 [Overlays in RetroArch Using a Shader](#overlays-in-retroarch-using-a-shader)  
+9. ⚙️ [Example: GameBoy Advance Without Using a Shader (Not Recommended)](#example-gameboy-advance---without-using-a-shader-not-recommended)  
+10. ℹ️ [Super Game Boy — Not Pixel Perfect](#️-super-game-boy--not-pixel-perfect)  
+11. ⚡ [Super Game Boy — Clock Speed & Stutter](#️-super-game-boy--clock-speed--stutter)  
+
+</details>
 
 ---
 
