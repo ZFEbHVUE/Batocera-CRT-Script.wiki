@@ -1,15 +1,35 @@
-# Scaling for Handheld System
+# 🔍 Scaling for Handheld Systems
 
+**Table of Contents**
+- [✅ Why We Use `pixel_aa_xform` or `box_filter_aa_xform`](#-why-we-use-pixel_aa_xform-or-box_filter_aa_xform)
+- [📐 Typical Handheld Native Resolutions](#-typical-handheld-native-resolutions)
+- [🧩 Why the `_xform` Shaders Matter](#-why-the-_xform-shaders-matter)
+- [📌 Special Case: Game Gear](#-special-case-game-gear)
+- [⚡ Alternative: Manual Setup (Not Recommended)](#-alternative-manual-setup-not-recommended)
+- [🟢 Example — Game Boy Advance Using a Shader](#-example--game-boy-advance-using-a-shader)
+- [🟢 Example — Game Gear Using a Shader](#-example--game-gear-using-a-shader)
+- [🟣 Using Overlays with Handhelds](#-using-overlays-with-handhelds)
+- [🟠 Example — Game Boy Advance Without a Shader (Manual)](#-example--game-boy-advance-without-a-shader-manual)
+- [⚡ Super Game Boy Notes](#-super-game-boy-notes)
 
-## ✅ Why we use `pixel_aa_xform` or `box_filter_aa_xform` for handhelds
+---
+
+## ✅ Why We Use `pixel_aa_xform` or `box_filter_aa_xform`
 
 For handheld systems, we do **not** upscale the native resolution to fill the whole screen.  
 Instead, we display the original handheld image inside a larger CRT mode (typically 320×240) while keeping the native pixels intact.
 
-### 🔹 Typical handheld native resolutions:
+---
+
+## 📐 Typical Handheld Native Resolutions
+
 - **Game Boy Advance:** 240×160
 - **Game Boy Color:** 160×144
 - **Game Gear:** 160×144 (but see note below)
+
+---
+
+## 🧩 Why the `_xform` Shaders Matter
 
 We use `pixel_aa_xform` or `box_filter_aa_xform` **with the `_xform` transform pass only**, to:
 - Force **integer scaling** when needed.
@@ -17,27 +37,28 @@ We use `pixel_aa_xform` or `box_filter_aa_xform` **with the `_xform` transform p
 - Position the native image inside the CRT canvas *without unwanted stretching*.
 - **No smoothing or filtering** is applied — only the transform part is used.
 
+These shaders were created by **fishcu** to solve tricky cases like **Game Gear** stretching without manual aspect hacks.
+
 ---
 
-### 📌 **Special case: Game Gear**
+## 📌 Special Case: Game Gear
 
 Game Gear is unique:
 - Internally renders at **160×144**.
 - Original hardware stretches this horizontally to 4:3 on the Game Gear LCD.
 - So the *internal aspect* is closer to **10:9**, but the *final output* is displayed stretched.
 
-The `_xform` shaders were specifically created (by **fishcu** on request) to handle this:
-- They apply the necessary horizontal stretch to match the original hardware’s output.
-- This would be tedious to replicate manually in RetroArch and often needs compromise.
+The `_xform` shaders handle this for you automatically.  
+Manual aspect correction in RetroArch is tedious and easily breaks.
 
 ---
 
-### ✅ Manual method (not recommended)
+## ⚡ Alternative: Manual Setup (Not Recommended)
 
-You *can* do this by manually adjusting integer scale, aspect ratio, and core overscan options —  
-but this is much more work and can break the Game Gear stretch or handheld positioning.
+You *can* do this manually by adjusting integer scale, aspect ratio, and overscan —  
+but it’s more work and easily breaks the Game Gear stretch or handheld positioning.
 
-See: [📄 Example — Game Boy Advance without shader (not recommended)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Scaling-for-Hanheld-system#example-gameboy-advance---without-using-a-shader-not-recommended)
+[📄 See manual example](#-example--game-boy-advance-without-a-shader-manual)
 
 ---
 
