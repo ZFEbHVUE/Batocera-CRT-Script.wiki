@@ -1,24 +1,3 @@
-# ✅ GitHub Anchor Test
-
-## 📑 Table of Contents
-
-1. [Super Game Boy - Not Pixel Perfect](#super-game-boy--not-pixel-perfect)
-2. [Super Game Boy - Clock Speed & Stutter](#super-game-boy--clock-speed--stutter)
-
----
-
-### ℹ️ Super Game Boy - Not Pixel Perfect
-
-This is the **Not Pixel Perfect** test section.
-
----
-
-### ⚡ Super Game Boy - Clock Speed & Stutter
-
-This is the **Clock Speed & Stutter** test section.
-
-
-
 # 🔍 Scaling for Handheld Systems
 
 <details>
@@ -33,8 +12,8 @@ This is the **Clock Speed & Stutter** test section.
 7. 🕹️ [Example: Game Gear Using a Shader](#example-game-gear-using-a-shader)  
 8. 🎮 [Overlays in RetroArch Using a Shader](#overlays-in-retroarch-using-a-shader)  
 9. ⚙️ [Example: GameBoy Advance Without Using a Shader (Not Recommended)](#example-gameboy-advance---without-using-a-shader-not-recommended)  
-10. ℹ️ [Super Game Boy - Not Pixel Perfect](#super-game-boy--not-pixel-perfect)
-11. ⚡ [Super Game Boy - Clock Speed & Stutter](#super-game-boy--clock-speed--stutter)
+10. ℹ️ [Super Game Boy - Not Pixel Perfect](#super-game-boy---not-pixel-perfect)
+11. ⚡ [Super Game Boy - Clock Speed & Stutter](#super-game-boy---clock-speed--stutter)
 12. ✅ [When you use Scaling for Handheld System](#-when-you-use-scaling-for-handheld-system)
 
 
@@ -241,7 +220,7 @@ Copy the borders folder to `/userdata/system/configs/retroarch/overlays/`
 
 
 
-### ℹ️ Super Game Boy - Not Pixel Perfect
+### Super Game Boy - Not Pixel Perfect
 
 The original **Super Game Boy** (SGB) and **Super Game Boy 2** display Game Boy games with an **incorrect aspect ratio**.  
 The Game Boy’s true native resolution is **160×144**, but the SGB scales this image up to ~180×160 to fit the SNES’s 256×224 output mode.  
@@ -255,7 +234,7 @@ This is not a quirk of emulators — it’s **exactly how the original hardware 
 - 📄 [BizHawk Docs](https://tasvideos.org/Bizhawk/GB)
 
 
-### ⚡ Super Game Boy - Clock Speed & Stutter
+### Super Game Boy - Clock Speed & Stutter
 
 The original **Super Game Boy** (SGB) did not just stretch the Game Boy’s native 160×144 image —  
 it also ran the Game Boy hardware at the wrong speed.
