@@ -220,7 +220,7 @@ Copy the borders folder to `/userdata/system/configs/retroarch/overlays/`
 
 
 
-### ℹ️ Super Game Boy — Not Pixel Perfect
+### ℹ️ Super Game Boy - Not Pixel Perfect
 
 The original **Super Game Boy** (SGB) and **Super Game Boy 2** display Game Boy games with an **incorrect aspect ratio**.  
 The Game Boy’s true native resolution is **160×144**, but the SGB scales this image up to ~180×160 to fit the SNES’s 256×224 output mode.  
@@ -234,7 +234,7 @@ This is not a quirk of emulators — it’s **exactly how the original hardware 
 - 📄 [BizHawk Docs](https://tasvideos.org/Bizhawk/GB)
 
 
-### ⚡ Super Game Boy — Clock Speed & Stutter
+### ⚡ Super Game Boy - Clock Speed & Stutter
 
 The original **Super Game Boy** (SGB) did not just stretch the Game Boy’s native 160×144 image —  
 it also ran the Game Boy hardware at the wrong speed.
