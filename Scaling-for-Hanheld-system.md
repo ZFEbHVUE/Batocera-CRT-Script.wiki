@@ -63,7 +63,7 @@ Manual aspect correction in RetroArch is tedious and easily breaks.
 You *can* do this manually by adjusting integer scale, aspect ratio, and overscan —  
 but it’s more work and easily breaks the Game Gear stretch or handheld positioning.
 
-[📄 See manual example](#-example--game-boy-advance-without-a-shader-manual)
+[📄 See manual example](#example-gameboy-advance---without-using-a-shader-not-recommended)
 
 ---
 
