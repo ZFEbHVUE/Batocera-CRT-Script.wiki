@@ -43,6 +43,14 @@ Take your time — a good calibration gives you better accuracy in games.
 
 ---
 
+### ✅ Finishing the Calibration
+
+- After you complete all four targets, **press the A or B button on the GunCon2** to **exit the calibration tool** and **save your settings**.
+- 🔌 **Important:** After calibrating, **disconnect and reconnect the GunCon2’s USB cable** to ensure the new calibration data is applied correctly.
+
+---
+
+
 ## ✅ When to Calibrate
 
 You only need to run this calibration **once per display setup**, unless you:
