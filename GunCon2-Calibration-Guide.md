@@ -25,7 +25,7 @@ To begin:
 - **Aim** the GunCon2 at your screen.
 - **Press the trigger** once to start.
  
-<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/guncon2_start_calibration.png" width="400"/>
+<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/guncon2_start_calibration.png1" width="400"/>
 
 ---
 
@@ -37,7 +37,7 @@ After pulling the trigger, a circle will appear on the screen with a **cross** i
 - Pull the trigger for each target **one by one**.
 - Try to align your GunCon2’s crosshair **as precisely as possible** with the target.
 
-<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/guncon2_calibration.png" width="400"/>
+<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/guncon2_calibration.png1" width="400"/>
 
 Take your time — a good calibration gives you better accuracy in games.
 
