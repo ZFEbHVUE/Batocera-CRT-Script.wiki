@@ -33,7 +33,6 @@
 ### 🧪 Troubleshooting & Extras
 - ➡️ [VNC remote access](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/VNC-remote-access)
 - ➡️ [Multimedia Keys](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Multimedia-Keys)
-- ➡️ []()
 
 ---
 
