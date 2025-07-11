@@ -30,7 +30,7 @@ This guide explains the **key difference** between factory SCART TVs and RGB-mod
 
 ### ✅ Factory SCART TV (Europe)
 
-```plaintext
+```text
 [ PC / GPU RGBHV ]
         |
   [ Sync Combiner ]
@@ -40,16 +40,17 @@ This guide explains the **key difference** between factory SCART TVs and RGB-mod
   --------------------------
   | SCART pin 20 → CSYNC
   | SCART pin 16 → 1–3 V blanking → Jungle IC RGB mode
+  | SCART pin 8  → 12 V aspect (optional)
   | SCART pins 15/11/7 → RGB lines
-```plaintext
+```
 
-➡️ Needs: Sync combiner and blanking voltage on pin 16.
+➡️ **Needs:** Sync combiner and blanking voltage on pin 16.
 
 ---
 
-✅ RGB-Modded CRT (RGB MUX)
+### ✅ RGB-Modded CRT (RGB MUX)
 
-```plaintext
+```text
 [ PC / GPU RGBHV ]
         |
   [ Sync Combiner ]
@@ -62,67 +63,65 @@ This guide explains the **key difference** between factory SCART TVs and RGB-mod
   | SCART pins 15/11/7 → RGB lines
   |
   +--> [MUX board]
-        |--> Jungle IC RGB pins
-        |--> Jungle IC blanking pin: forced +5 V internally OR uses SCART pin 16
-```plaintext
-➡️ Needs:
+         |--> Jungle IC RGB pins
+         |--> Jungle IC blanking pin:
+                forced +5 V internally OR uses SCART pin 16
+```
 
-    If blanking is hard-wired → only sync combiner needed.
+➡️ **Needs:**  
+- If blanking is **hard-wired** → only sync combiner needed.  
+- If blanking relies on **pin 16** → must use adapter that outputs 1–3 V on pin 16.
 
-    If blanking relies on pin 16 → must use adapter that outputs 1–3 V on pin 16.
+---
+**RGB MUX Chart**
+
+<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/rgbmux_chart.png" width="600"/>
+
+
+🗂️ **Diagram:** Left = Factory SCART TV • Right = RGB-MUX modded CRT
 
 ---
 
-<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/rgbmux_chart.png" width="400"/>
-Here’s a simple side-by-side PNG diagram showing:
-
-    Left: Factory SCART TV
-
-    Right: RGB-modded composite-only CRT with MUX board
-
-🛠️ How to Check Your Mod
+## 🛠️ How to Check Your Mod
 
 ✅ Does your RGB mod diagram:
+- Show SCART pin 16 connected to the jungle blanking pin?
+- Or is blanking forced high inside with a resistor or switch?
 
-    Show SCART pin 16 connected to the jungle blanking pin?
+---
 
-    Or is blanking forced high via a resistor or switch?
+## ✅ Which Adapter Do I Need?
 
-<html><body>
-<!--StartFragment--><html><head></head><body>
-Scenario | Recommended Adapter | Combines Sync | Provides Blanking
--- | -- | -- | --
-Factory SCART TV | UMSA or Retro Upgrades VGA2SCART | ✅ | ✅
-RGB-Modded CRT with forced blanking | HD15-2-SCART | ✅ | ❌
-RGB-Modded CRT relying on pin 16 | UMSA or VGA2SCART | ✅ | ✅
+| Scenario | Recommended Adapter | Combines Sync | Provides Blanking |
+|-------------------------|----------------------------|----------------|-----------------|
+| **Factory SCART TV** | [VideoAMP](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders#-recommended-videoamp), [ArcadeForges - UMSA](https://arcadeforge.net/UMSA:::15.html), or [Retro Upgrades - VGA2SCART](https://www.retroupgrades.co.uk/product/vga2scart/) | ✅ | ✅ |
+| **RGB-Modded CRT with forced blanking** | [HD15-2-SCART](https://rondoproducts.com/products/rondo-products-hd15-2-scart) | ✅ | ❌ |
+| **RGB-Modded CRT relying on pin 16** | [ArcadeForges - UMSA](https://arcadeforge.net/UMSA:::15.html), or [Retro Upgrades - VGA2SCART](https://www.retroupgrades.co.uk/product/vga2scart/) | ✅ | ✅ |
 
-</body></html><!--EndFragment-->
-</body>
-</html>| Scenario                            | Recommended Adapter                                                                                                     | Combines Sync | Provides Blanking |
-| ----------------------------------- | ----------------------------------------------------------------------------------------------------------------------- | ------------- | ----------------- |
-| Factory SCART TV                    | [[UMSA](https://arcadeforge.net/UMSA/)](https://arcadeforge.net/UMSA/) or [[Retro Upgrades VGA2SCART](https://www.retroupgrades.co.uk/product/vga2scart/)](https://www.retroupgrades.co.uk/product/vga2scart/) | ✅             | ✅                 |
-| RGB-Modded CRT with forced blanking | [[HD15-2-SCART](https://rondoproducts.com/products/rondo-products-hd15-2-scart)](https://rondoproducts.com/products/rondo-products-hd15-2-scart)                                          | ✅             | ❌                 |
-| RGB-Modded CRT relying on pin 16    | UMSA or VGA2SCART                                                                                                       | ✅             | ✅                 |
+**ℹ️ For factory SCART TVs, recommended options are listed in order:**  
+1️⃣ [VideoAMP](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders#-recommended-videoamp) — ideal first choice  
+2️⃣ **UMSA (Ultimate SCART Adapter)** from Arcade Forge  
+3️⃣ **VGA2SCART Sync Converter** from Retro Upgrades
 
+---
 
-📚 Proven Sources
+## 📚 Proven Sources
 
 This guide is based on practical modding references:
 
-    🔗 [CRTDatabase: RGB MUX Modding](https://crtdatabase.com/modding/rgb-via-mux)
+- 🔗 [CRTDatabase: RGB MUX Modding](https://crtdatabase.com/modding/rgb-via-mux)
+- 🔗 [Sector Guide: RGB MUX Boards & Theory](https://sector.sunthar.com/guides/crt-rgb-mod/)
+- 🔗 [Recommended Adapters, Sync Solutions & Transcoders](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders)
 
-    🔗 [Sector Guide: RGB MUX Boards & Theory](https://sector.sunthar.com/guides/crt-rgb-mod/)
+---
 
-    🔗 [Recommended Adapters, Sync Solutions & Transcoders](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders)
+## 🧩 Key Takeaways
 
-🧩 Key Takeaways
+✅ For factory SCART TVs — always supply **sync + blanking**.  
+✅ For RGB-modded CRTs — if blanking is forced internally, a simple **sync combiner** is fine.  
+✅ If your mod uses SCART pin 16 for blanking — your adapter must output **1–3 V on pin 16!**
 
-✅ For factory SCART TVs — always supply sync + blanking.
-✅ For RGB-modded CRTs — if blanking is forced internally, simple sync combiner only is fine.
-✅ If your mod uses SCART pin 16 for blanking — your adapter must output 1–3 V on pin 16!
-🎯 Related
-
-    👉 [Recommended Adapters, Sync Solutions & Transcoders](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders)
+---
 
 ## ❓ FAQ
 
@@ -133,10 +132,10 @@ Check if your MUX board relies on SCART pin 16 for blanking. If your adapter doe
 Yes — VGA output is **RGBHV** (separate H+V sync), but SCART RGB expects **CSYNC**. A combiner merges H+V into CSYNC.
 
 ### Can I add blanking voltage myself?
-Yes — you can run a small 1–3 V source (often from USB 5 V through a resistor) to SCART pin 16, or hard-wire blanking inside the TV mod.
+Yes — you can run a small 1–3 V source (e.g. USB 5 V with a resistor) to SCART pin 16, or force blanking internally in your mod.
 
 ### What if my mod always forces RGB mode?
-Perfect — then you don’t need the adapter to supply blanking at all. A simple sync combiner like the HD15-2-SCART is fine.
+Perfect — then you don’t need the adapter to supply blanking at all. A simple sync combiner like the **HD15-2-SCART** works great.
 
 ---
 
