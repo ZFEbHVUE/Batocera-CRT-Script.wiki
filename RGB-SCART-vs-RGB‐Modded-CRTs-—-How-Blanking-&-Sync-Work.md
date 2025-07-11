@@ -41,12 +41,15 @@ This guide explains the **key difference** between factory SCART TVs and RGB-mod
   | SCART pin 20 → CSYNC
   | SCART pin 16 → 1–3 V blanking → Jungle IC RGB mode
   | SCART pins 15/11/7 → RGB lines
-
+```plaintext
 
 ➡️ Needs: Sync combiner and blanking voltage on pin 16.
 
+---
+
 ✅ RGB-Modded CRT (RGB MUX)
 
+```plaintext
 [ PC / GPU RGBHV ]
         |
   [ Sync Combiner ]
@@ -61,13 +64,14 @@ This guide explains the **key difference** between factory SCART TVs and RGB-mod
   +--> [MUX board]
         |--> Jungle IC RGB pins
         |--> Jungle IC blanking pin: forced +5 V internally OR uses SCART pin 16
-
+```plaintext
 ➡️ Needs:
 
     If blanking is hard-wired → only sync combiner needed.
 
     If blanking relies on pin 16 → must use adapter that outputs 1–3 V on pin 16.
 
+---
 
 <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/rgbmux_chart.png" width="400"/>
 Here’s a simple side-by-side PNG diagram showing:
