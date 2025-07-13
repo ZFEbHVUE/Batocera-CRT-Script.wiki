@@ -105,6 +105,76 @@ This guide explains the **key difference** between factory SCART TVs and RGB-mod
 
 ---
 
+## 🧪 Real-World Testing: Does Your VGA Output Blanking Voltage?
+
+Some VGA to SCART adapters rely on **pin 9 of the VGA connector** to provide the 1–3 V blanking signal to **SCART pin 16**. But not all GPUs or adapters output voltage on pin 9. Here's what testing revealed:
+
+---
+
+### ✅ DVI-I to VGA (Native Radeon Output)
+
+Using a **DVI-I to VGA adapter** on a **Radeon R7 250**, pin 9 successfully outputs 4.93 V — suitable for blanking:
+
+![VGA pin 9 shows 4.93V from Radeon R7 250 via DVI-I to VGA adapter](https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/voltage_on_vga_pin9_radeonr7.jpg)
+
+- ✅ **Confirmed working:** Good choice if you're using an adapter that routes pin 9 to SCART pin 16 (e.g. Mike Chi's VGA2SCART or Retro Upgrades model)
+
+---
+
+### ❌ HDMI to VGA DAC — No Voltage on Pin 9
+
+Two separate HDMI DACs tested showed **0.00 V** on pin 9:
+
+**Test 1:**
+![No voltage on pin 9 using DAC 1](https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/DVI-D-HDMI-DAC-to-VGA_1.jpg)
+
+**Test 2:**
+![No voltage on pin 9 using DAC 2](https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/DVI-D-HDMI-DAC-to-VGA_2.jpg)
+
+- ⚠️ **Blanking will not work** unless you inject voltage manually or use an adapter like UMSA or VideoAMP that handles it externally.
+- 💡 If you're using a DAC, consider a [SCART Sense Injector from ZedLabz](https://www.zedlabz.com/products/scart-sense-injector-usb-c-powered-for-pal-crt-televisions-tv-adapter-retroverse) or equivalent.
+
+---
+
+### 📦 Adapter Wiring: Mike Chi VGA2SCART vs HD15-2-SCART
+
+#### 🟢 Mike Chi’s VGA2SCART v2.0
+
+![Mike Chi's VGA2SCART Wiring](https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Mike%20Chis%20VGA2Scart.png)
+
+- ✅ Passive sync combiner  
+- ✅ Connects VGA pin 9 to SCART pin 16  
+- ✅ Good for SCART TVs or mods that rely on pin 16 for blanking
+
+#### 🔴 HD15-2-SCART
+
+- ❌ Does **not** connect VGA pin 9 to SCART pin 16  
+- ✅ Combines sync, but **no blanking voltage**  
+- ⚠️ Works well only with mods that **force RGB mode internally**
+
+> “HD15-2-Scart doesn’t provide blanking but if the source does on pin 9 and the user has a fully wired VGA cable then they might be ok... but apparently it does NOT connect VGA 9 to SCART 16” — *MarcoRetro*
+
+---
+
+### 🧵 Reddit Confirmation
+
+> “I just opened mine up and can see that USB and VGA pin 9 are routed to a jumper to blanking... HD15-2-SCART on the other hand doesn’t route anything to SCART pin 16. No blanking for that one.” — [r/crtgaming user](https://www.reddit.com/r/crtgaming)
+
+---
+
+### 🧠 Summary: Adapter vs Blanking Behavior
+
+| Adapter                  | Blanking (Pin 9 → Pin 16) | Sync Combiner | Notes                                 |
+|--------------------------|---------------------------|----------------|----------------------------------------|
+| **VGA2SCART (Mike Chi)** | ✅ Yes                     | ✅ Passive     | Works with SCART TVs and some RGB mods |
+| **HD15-2-SCART**         | ❌ No                      | ✅ Passive     | Fine for mods that force blanking      |
+| **HDMI DACs**            | ❌ No output on pin 9      | Varies         | Needs UMSA, VideoAMP, or sense injector|
+
+📌 This section validates why certain adapters only work under specific conditions and offers measurable evidence using a multimeter. Real-world testing shows that **not all "VGA" outputs are equal** — and **DACs often drop pin 9 voltage entirely**.
+
+
+---
+
 ## 📚 Proven Sources
 
 This guide is based on practical modding references:
