@@ -115,8 +115,6 @@ Some VGA to SCART adapters rely on **pin 9 of the VGA connector** to provide the
 
 Using a **DVI-I to VGA adapter** on a **Radeon R7 250**, pin 9 successfully outputs 4.93 V — suitable for blanking:
 
-![VGA pin 9 shows 4.93V from Radeon R7 250 via DVI-I to VGA adapter](https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/voltage_on_vga_pin9_radeonr7.jpg)
-
 - ✅ **Confirmed working:** Good choice if you're using an adapter that routes pin 9 to SCART pin 16 (e.g. Mike Chi's VGA2SCART or Retro Upgrades model)
 
 ---
@@ -124,12 +122,6 @@ Using a **DVI-I to VGA adapter** on a **Radeon R7 250**, pin 9 successfully outp
 ### ❌ HDMI to VGA DAC — No Voltage on Pin 9
 
 Two separate HDMI DACs tested showed **0.00 V** on pin 9:
-
-**Test 1:**
-![No voltage on pin 9 using DAC 1](https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/DVI-D-HDMI-DAC-to-VGA_1.jpg)
-
-**Test 2:**
-![No voltage on pin 9 using DAC 2](https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/DVI-D-HDMI-DAC-to-VGA_2.jpg)
 
 - ⚠️ **Blanking will not work** unless you inject voltage manually or use an adapter like UMSA or VideoAMP that handles it externally.
 - 💡 If you're using a DAC, consider a [SCART Sense Injector from ZedLabz](https://www.zedlabz.com/products/scart-sense-injector-usb-c-powered-for-pal-crt-televisions-tv-adapter-retroverse) or equivalent.
