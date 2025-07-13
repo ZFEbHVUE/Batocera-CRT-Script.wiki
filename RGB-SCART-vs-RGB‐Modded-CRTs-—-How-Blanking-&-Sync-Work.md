@@ -132,8 +132,6 @@ Two separate HDMI DACs tested showed **0.00 V** on pin 9:
 
 #### 🟢 Mike Chi’s VGA2SCART v2.0
 
-![Mike Chi's VGA2SCART Wiring](https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Mike%20Chis%20VGA2Scart.png)
-
 - ✅ Passive sync combiner  
 - ✅ Connects VGA pin 9 to SCART pin 16  
 - ✅ Good for SCART TVs or mods that rely on pin 16 for blanking
@@ -150,7 +148,7 @@ Two separate HDMI DACs tested showed **0.00 V** on pin 9:
 
 ### 🧵 Reddit Confirmation
 
-> “I just opened mine up and can see that USB and VGA pin 9 are routed to a jumper to blanking... HD15-2-SCART on the other hand doesn’t route anything to SCART pin 16. No blanking for that one.” — [r/crtgaming user](https://www.reddit.com/r/crtgaming)
+> “I just opened mine up and can see that USB and VGA pin 9 are routed to a jumper to blanking... HD15-2-SCART on the other hand doesn’t route anything to SCART pin 16. No blanking for that one.” — [r/crtgaming user](https://www.reddit.com/r/crtgaming/s/I2xuH8WYjV)
 
 ---
 
