@@ -2,6 +2,28 @@
 
 ---
 
+### ⚠️ What About Older Cards like the HD 5450?
+
+You might notice some older AMD cards (like the **HD 5450**, HD 6450, etc.) are not listed here.
+
+That’s because this list only includes cards using the **modern `amdgpu` driver**, which supports **Vulkan** and receives ongoing kernel support.
+
+💡 **But don’t worry!**  
+Older AMD GPUs still work fine with 15kHz CRT output using the **legacy `radeon` driver** — which is still available and compatible.
+
+✅ These older GPUs still support:
+- **Interlaced video modes**
+- **CRT output**
+- **OpenGL-based rendering only**
+
+❌ These GPUs **do not support the Vulkan API**, so they can’t benefit from modern Vulkan-based emulators or features like **DXVK** — a translation layer used by Proton and Wine to run many Direct3D games.  
+This means some newer games or emulators relying on Vulkan won't work or will have reduced performance.
+
+
+➡️ We chose not to list them here to avoid confusion, but they are **not obsolete** — just better suited for lightweight CRT setups where OpenGL is sufficient.
+
+---
+
 ## ❌ Excluded dGPUs – Sea Islands (GCN 2.x / DCE 8.x)
 
 > These GPUs are based on the Sea Islands architecture (GCN 2.x) and **do not support interlaced video output** under the `amdgpu` driver, despite the hardware being GCN-class. Interlace modes fail to activate or are not exposed at all.
