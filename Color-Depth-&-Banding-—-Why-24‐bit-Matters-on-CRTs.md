@@ -1,6 +1,6 @@
 # **Work in progress!!**
 
-# 🖼️ DAC Color Depth & Banding — Why 24-bit Matters on CRTs
+# 🖼️ Color Depth & Banding — Why 24-bit Matters on CRTs
 
 ## 🎯 Overview
 
