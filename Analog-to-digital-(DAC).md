@@ -45,10 +45,30 @@ This DAC is **only intended for use with supported AMD systems that lack native 
 - ❌ You are using **NVIDIA GPUs** (including Maxwell 1.0/2.0) — analog output via DisplayPort is **not supported** in Linux
   ➡️ [Supported NVIDIA Maxwell Cards (Proprietary Driver)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Supported-NVIDIA-Maxwell-Cards-(Proprietary-Driver))
 - ❌ You are using an **unsupported AMD GPU** or **only have HDMI outputs**
-- ❌ You assume passive DisplayPort-to-VGA adapters will work — they won't
+- ❌ You assume passive DisplayPort-to-VGA adapters will work with Nvidia — they won't
 
 For more background, see:  
 ➡️ [Analog to Digital (DAC)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Analog-to-digital-(DAC))
+
+---
+
+## ❌ Unsupported CableDeconn Models
+
+Not all CableDeconn DACs are compatible with CRT output. The following models **should be avoided**:
+
+### ❌ CableDeconn DP to VGA with 3.5mm Audio Out  
+This version adds an audio DAC internally, which interferes with proper analog video output.  
+<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Cabledeconn_audio_out.png" width="200"/>
+
+---
+
+### ❌ CableDeconn 4K DP to VGA  
+This model uses a different chipset optimized for high-resolution displays. It **does not support low dot clocks** (e.g., 240p) required for CRT output.  
+<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Cabledeconn_4K.png" width="200"/>
+
+---
+
+📌 If in doubt, only buy the **known good RTD2166/2168 version** — ideally the **non-4K, audio-less** model shown earlier in this guide.
 
 ---
 
