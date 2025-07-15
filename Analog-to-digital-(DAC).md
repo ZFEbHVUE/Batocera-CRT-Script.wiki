@@ -24,6 +24,9 @@ One of the most reliable DACs for CRT use is the **CableDeconn DisplayPort to VG
 - **Dot clock unlocked**: Works with low resolutions (e.g., 240p)
 - **DisplayPort only**: Must be connected to a DisplayPort output — not HDMI
 - **Compatible with AMD APUs/dGPUs**: Works with supported modern AMD devices
+- **Triple 8-bit DAC (24-bit color)**: Supports pixel clocks from as low as ~8 MHz up to 210 MHz
+- **Fully supports 15 kHz CRT timings**: Accurate sync, correct IRE levels, and analog fidelity confirmed by datasheet  
+  > 📄 *[RTD2166 datasheet](https://www.scribd.com/document/781491176/Realtek-Semicon-RTD2166-CG-C2891522)* confirms proper analog behavior and low-frequency timing support
 
 ⚠️ **Note:** Resolution switching is slightly slower than native VGA or DVI-I analog output.
 
