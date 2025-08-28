@@ -171,7 +171,7 @@ amdgpu=false
 - Radeon RX 7600 / 7700 XT / 7800 XT / 7900 XT / 7900 XTX  
 - Radeon Pro W7500 / W7600 / W7800 / W7900
 
-✅ Latest RDNA3 dGPUs support interlace via HDMI/DP
+✅ Latest RDNA3 dGPUs support interlace via DP
 
 ---
 
