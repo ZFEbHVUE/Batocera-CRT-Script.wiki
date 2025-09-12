@@ -43,6 +43,11 @@ This means some newer games or emulators relying on Vulkan won't work or will ha
 
 > 🛑 Note: These GPUs use **DCE 8.0/8.1** display engines which are known to lack interlace support via `amdgpu`, even though they are sometimes loadable using overrides or specific kernel options.
 
+**How to enable interlace on these GPUs:** Load the legacy `radeon` driver instead of `amdgpu`.
+
+[Sea Islands (GCN 2.x DCE 8.x): Interlace Unsupported on amdgpu — Use radeon](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Sea-Islands-(GCN-2.x---DCE-8.x):-Interlace-Unsupported-on-%60amdgpu%60-%E2%80%94-Use-%60radeon%60)
+
+
 
 ---
 
