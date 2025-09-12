@@ -26,21 +26,23 @@ This means some newer games or emulators relying on Vulkan won't work or will ha
 
 ## ❌ Excluded dGPUs – Sea Islands (GCN 2.x / DCE 8.x)
 
-> These GPUs are based on the Sea Islands architecture (GCN 2.x) and **do not support interlaced video output** under the `amdgpu` driver, despite the hardware being GCN-class. Interlace modes fail to activate or are not exposed at all.
+> These GPUs are based on the Sea Islands architecture (GCN 2.x) and **do not support interlaced video output** under the `amdgpu` driver, despite the hardware being GCN-class. Interlace modes fail to activate and is not exposed at all.
 
 ### Known Unsupported Chips and Products:
 
-- **Bonaire** – Radeon HD 7790, R7 260, R7 260X  
-- **Hawaii** – Radeon R9 290, 290X, 295X2, R9 390, 390X  
-- **Mullins / Kabini / Kaveri** (APU-class, listed above)  
-- **FirePro (Sea Islands variants)**:  
-  - FirePro W8100  
-  - FirePro W9100  
-  - FirePro S9000  
-  - FirePro S9150  
-  - FirePro S9170
+- **Bonaire** – Radeon **HD 7790**, **R7 260**, **R7 260X**, **R7 360 (Tobago/Bonaire Pro)**, **R9 360 (OEM)**, **HD 8770 (OEM)**
+- **Hawaii** – Radeon **R9 290**, **290X**, **295X2**, **R9 390**, **390X**
+- **Mullins / Kabini / Kaveri / Godavari / Beema** (APU-class, listed above)
+- **FirePro (Sea Islands variants)**:
+  - **FirePro W5100** (Bonaire)
+  - **FirePro W8100** (Hawaii)
+  - **FirePro W9100** (Hawaii)
+  - **FirePro S9100** (Hawaii)
+  - **FirePro S9150** (Hawaii)
+  - **FirePro S9170** (Hawaii)
 
-> 🛑 Note: These GPUs use **DCE 8.x** display engines which are known to lack interlace support via `amdgpu`, even though they are sometimes loadable using overrides or specific kernel options.
+> 🛑 Note: These GPUs use **DCE 8.0/8.1** display engines which are known to lack interlace support via `amdgpu`, even though they are sometimes loadable using overrides or specific kernel options.
+
 
 ---
 
