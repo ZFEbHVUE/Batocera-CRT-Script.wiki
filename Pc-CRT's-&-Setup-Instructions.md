@@ -7,6 +7,25 @@
 > 2) Let the Monitor EDID expose the modes the Monitor supports.   
 > 3) Set a few global Batocera/Switchres options.
 
+<details>
+<summary>📑 Table of Contents (click to expand)</summary>
+
+- [🖥️ Batocera CRT Script — PC CRT Displays (31 kHz VGA)](#-batocera-crt-script--pc-crt-displays-31-khz-vga)
+  - [✅ What this page covers](#-what-this-page-covers)
+  - [🧠 Key points (PC CRT vs TV/Arcade CRT)](#-key-points-pc-crt-vs-tvarcade-crt)
+  - [🔌 Connections & GPU notes](#-connections--gpu-notes)
+  - [🚀 Quick setup (PC CRT, progressive-only)](#-quick-setup-pc-crt-progressive-only)
+    - [1) Edit `batocera.conf`](#1-edit-batoceraconf)
+    - [Why these matter (PC CRT context)](#why-these-matter-pc-crt-context)
+    - [2) Set Switchres to a PC 31 kHz profile](#2-set-switchres-to-a-pc-31-khz-profile)
+    - [📊 Common VESA & PC Monitor Profiles](#-common-vesa--pc-monitor-profiles)
+    - [3) Let EDID handle resolution support](#3-let-edid-handle-resolution-support)
+  - [🔧 R9 380 / R9 380X analog output](#-r9-380--r9-380x-analog-output)
+  - [❓ FAQ](#-faq)
+
+</details>
+
+
 ---
 
 ## ✅ What this page covers
