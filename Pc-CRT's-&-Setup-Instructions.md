@@ -15,7 +15,7 @@
 - **Progressive-only** operation (no 15 kHz / no interlace).
 - Minimal **`batocera.conf`** tweaks for RetroArch/MAME on a PC CRT.
 - A small **`/etc/switchres.ini`** adjustment (progressive VGA profile).
-- A note about **R9 380/380X** analog output (placeholder steps below).
+- A note about **R9 380/380X** analog output.
 
 ---
 
@@ -32,8 +32,9 @@
 - Use **VGA** (DE-15) or **DVI-I** output directly from your GPU, if available.  
 - For more modern dGPUs and APUs without native analog, you can use a **CableDeconn DP→VGA adapter** based on the **Realtek RTD2166/2168 DAC**.  
   - 📖 See [Analog-to-digital (DAC)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Analog-to-digital-(DAC)) for details.  
-- AMD GCN 1.x that still exposes analog (e.g., **R9 380/380X**) will need a **boot param tweak** in **`syslinux.cfg`** to re-enable analog.  
-  - 📌 **We’ll add the exact lines in the R9 380/380X section below** (work-in-progress).
+- For AMD GCN 1.x cards (such as the **R9 380 / 380X**), analog output is disabled by default in modern kernels.  
+  - To restore VGA functionality, you must add a boot parameter in `syslinux.cfg`.  
+  - 📖 See the full instructions here: [🔧 R9 380 / R9 380X — Re-enabling analog output](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Pc-CRT%27s-%26-Setup-Instructions#-r9-380--r9-380x--re-enabling-analog-output)
 
 
 ---
