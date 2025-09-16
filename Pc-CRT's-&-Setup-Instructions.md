@@ -34,7 +34,8 @@
   - 📖 See [Analog-to-digital (DAC)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Analog-to-digital-(DAC)) for details.  
 - For AMD GCN 1.x cards (such as the **R9 380 / 380X**), analog output is disabled by default in modern kernels.  
   - To restore VGA functionality, you must add a boot parameter in `syslinux.cfg`.  
-  - 📖 See the full instructions here: [🔧 R9 380 / R9 380X — Re-enabling analog output](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Pc-CRT%27s-%26-Setup-Instructions#-r9-380--r9-380x--re-enabling-analog-output)
+  - 📖 See the full instructions here: [🔧 R9 380 / R9 380X — Re-enabling analog output](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Pc-CRT%27s-%26-Setup-Instructions#-r9-380--r9-380x-analog-output)
+
 
 
 ---
