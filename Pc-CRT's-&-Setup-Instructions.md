@@ -322,7 +322,7 @@ reboot
 
 ## ❓ FAQ
 
-**Q: Can I force 240p/480i (15 kHz) on this PC CRT?**  
+**Q: Can I force 240p/480i (15 kHz) on a PC CRT?**  
 A: No. PC CRTs like these start at ~31 kHz and won’t sync to 15 kHz interlaced or progressive.
 
 ---
