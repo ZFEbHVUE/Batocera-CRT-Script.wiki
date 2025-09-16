@@ -3,6 +3,7 @@
 ### 🛠️ Setup & Configuration
 - ⚠️ [Warning: Unsupported Scan Rates & CRT Hardware Safety](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/%E2%9A%A0%EF%B8%8F-Warning:-Unsupported-Scan-Rates-&-CRT-Hardware-Safety)
 - ➡️ [Installation Instructions](https://github.com/ZFEbHVUE/Batocera-CRT-Script/blob/main/README.md)
+- ➡️ [PC CRT's & Setup Instructions](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Pc-CRT's-&-Setup-Instructions)
 - ➡️ [Recommended Emulator Settings](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Emulator-Settings)
 - ➡️ [GunCon2 Calibration Guide](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/GunCon2-Calibration-Guide)
 - ➡️ [GunCon2 Micro‐Calibrations Guide](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/GunCon2-Micro%E2%80%90Calibrations-Guide)
