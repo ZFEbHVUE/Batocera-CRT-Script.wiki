@@ -171,7 +171,7 @@ Converts video signals to RF (TV antenna) signals, used on very old CRTs with on
 Modern digital output found on most current GPUs.  
 **Cannot output analog natively**, but can be used with a DAC (DisplayPort to VGA adapter) for CRT use on **supported AMD GPUs and APUs**.
 
-🔌 The **recommended DAC** is the [CableDeconn DP to VGA adapter](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Analog-to-digital-(DAC)), which uses a **Realtek RTD2168/2166** chip to deliver clean, lag-free analog output.
+🔌 The **recommended DAC** is the [CableDeconn DP to VGA adapter]((https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Digital-to-Analog-(DAC))), which uses a **Realtek RTD2168/2166** chip to deliver clean, lag-free analog output.
 
 ⚠️ **Note:** This only works with compatible AMD hardware.  
 It does **not** work with **NVIDIA GPUs** or **HDMI-only systems**.
