@@ -79,7 +79,7 @@ amdgpu=false
 
 ## ❌ Unsupported / Not recommended
 
-## 🛑 Polaris – *GCN 4.x / Arctic Islands*
+🛑 Polaris – *GCN 4.x / Arctic Islands*
 
 - Radeon RX 460 / 470 / 480  
 - Radeon RX 550 / 560 / 570 / 580 / 590  
@@ -89,10 +89,11 @@ amdgpu=false
 - Radeon Pro WX 3100 / 3200 / 4100 / 5100 / 7100  
 - Embedded Radeon E9174 / E9260 / E9550 / E9560 / E9170
 
-- 480i modes trigger audio stutter and visible slowdowns in several cores and in Kodi video playback.
-- Some users report exactly 50% slowdowns on certain platforms (for example Naomi boot countdown runs twice as long).
-
+**Status:** Not supported for reliable **15 kHz output** (both **240p** and **480i**). Marked as *not recommended* until driver behavior improves. **31 kHz 480p** generally appears OK.
 Marked as not recommended until driver behavior improves.
+
+**Likely cause**
+- Timing issues in the `amdgpu` scan-out path on Polaris for 15 kHz modes (potential Mesa/DRM interactions). Still under investigation.
 
 ---
 
