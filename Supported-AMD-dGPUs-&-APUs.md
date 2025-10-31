@@ -75,6 +75,24 @@ To force Batocera to use the `radeon` driver instead (necessary for interlaced o
 ## Set to false to disable this if needed.
 amdgpu=false
 ```
+---
+
+## ❌ Unsupported / Not recommended
+
+## 🛑 Polaris – *GCN 4.x / Arctic Islands*
+
+- Radeon RX 460 / 470 / 480  
+- Radeon RX 550 / 560 / 570 / 580 / 590  
+- Radeon RX 540 / 550X / 540X  
+- Radeon 530 / 535 / 520 (Polaris variant)  
+- FirePro S9170
+- Radeon Pro WX 3100 / 3200 / 4100 / 5100 / 7100  
+- Embedded Radeon E9174 / E9260 / E9550 / E9560 / E9170
+
+- 480i modes trigger audio stutter and visible slowdowns in several cores and in Kodi video playback.
+- Some users report exactly 50% slowdowns on certain platforms (for example Naomi boot countdown runs twice as long).
+
+Marked as not recommended until driver behavior improves.
 
 ---
 
@@ -122,19 +140,6 @@ amdgpu=false
 
 ---
 
-## 🟢 Polaris – *GCN 4.x / Arctic Islands*
-
-- Radeon RX 460 / 470 / 480  
-- Radeon RX 550 / 560 / 570 / 580 / 590  
-- Radeon RX 540 / 550X / 540X  
-- Radeon 530 / 535 / 520 (Polaris variant)  
-- FirePro S9170
-- Radeon Pro WX 3100 / 3200 / 4100 / 5100 / 7100  
-- Embedded Radeon E9174 / E9260 / E9550 / E9560 / E9170
-
-✅ Full interlace support across all Polaris dGPUs
-
----
 
 ## 🔴 Vega – *GCN 5.x*
 
