@@ -77,23 +77,33 @@ amdgpu=false
 ```
 ---
 
-## ❌ Unsupported / Not recommended
+## ❓ Needs verification / Questionable
 
-🛑 Polaris – *GCN 4.x / Arctic Islands*
+### Polaris – *GCN 4.x / Arctic Islands*
 
-- Radeon RX 460 / 470 / 480  
-- Radeon RX 550 / 560 / 570 / 580 / 590  
-- Radeon RX 540 / 550X / 540X  
-- Radeon 530 / 535 / 520 (Polaris variant)  
-- FirePro S9170
-- Radeon Pro WX 3100 / 3200 / 4100 / 5100 / 7100  
-- Embedded Radeon E9174 / E9260 / E9550 / E9560 / E9170
+- Radeon **RX 460 / 470 / 480**
+- Radeon **RX 550 / 560 / 570 / 580 / 590**
+- Radeon **RX 540 / 550X / 540X**
+- Radeon **530 / 535 / 520** (Polaris variant)
+- **FirePro S9170**
+- Radeon Pro **WX 3100 / 3200 / 4100 / 5100 / 7100**
+- Embedded **E9174 / E9260 / E9550 / E9560 / E9170**
 
-**Status:** Not supported for reliable **15 kHz output** (both **240p** and **480i**). Marked as *not recommended* until driver behavior improves. **31 kHz 480p** generally appears OK.
-Marked as not recommended until driver behavior improves.
+**Status:** Mixed reports for reliable **15 kHz** output (**240p** and **480i**). We don’t have enough confirmations to call it “unsupported.”  
+**31 kHz (480p)** is generally reported OK.
 
-**Likely cause**
-- Timing issues in the `amdgpu` scan-out path on Polaris for 15 kHz modes (potential Mesa/DRM interactions). Still under investigation.
+**Why this label?** Per community feedback, a single failing case isn’t sufficient to mark the whole family as unsupported; labeling it *needs verification* encourages owners to test and report.
+
+**Hypothesis (unconfirmed):** Possible timing quirks in the `amdgpu` scan-out path on Polaris at 15 kHz (DRM/Mesa interaction). Still under investigation.
+
+**How you can help verify**
+1. Test **240p** and **480i** with your normal setup (SwitchRes/batocera-resolution). Also test **480p** as a control.
+2. If 15 kHz fails, capture and share:
+   - `Xorg.0.log`, `dmesg | grep -i amdgpu`, `xrandr --verbose`
+   - Your `switchres.ini` and the exact mode(s) attempted.
+3. Include GPU model, Batocera version, kernel & Mesa versions, DAC/adapter model, and cable path.
+
+> Previously listed under “Unsupported / Not recommended”; revised to “Needs verification / Questionable” to encourage broader testing.
 
 ---
 
