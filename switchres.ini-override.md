@@ -1,3 +1,38 @@
+## Switchres.ini override order
+
+Switchres reads configuration files in this order, from most specific to least specific:
+
+1) **Per-core override**
+   `/userdata/system/configs/retroarch/config/<core_name>/<core_name>.switchres.ini`
+
+2) **Global RetroArch override**
+   `/userdata/system/configs/retroarch/switchres.ini`
+
+3) **System default**
+   `/etc/switchres.ini`
+
+### How it works
+
+- If a `switchres.ini` exists in  
+  `/userdata/system/configs/retroarch/config/<core_name>/`  
+  that file is used.
+
+- If there is no per-core file, but there is a global file in  
+  `/userdata/system/configs/retroarch/`  
+  the global file is used.
+
+- If neither override exists, the default file in  
+  `/etc/switchres.ini`  
+  is used.
+
+### Notes
+
+- A global override in `/userdata/system/configs/retroarch/` applies to all cores.
+- A per-core override in `/userdata/system/configs/retroarch/config/<core_name>/` always takes priority over the global override and the system default.
+- Replace `<core_name>` with the actual core folder name (for example `VBA-M`, `PCSX-ReARMed`, `Genesis Plus GX`).
+
+---
+
 # Forcing a `switchres.ini` Core Override in RetroArch
 
 Follow these steps to apply a `switchres.ini` override for a specific core in RetroArch:
