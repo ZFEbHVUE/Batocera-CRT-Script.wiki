@@ -138,3 +138,23 @@ Expected snippets:
 <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/SteamDeck_DAC_2.JPG" width="200"/>
 <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/SteamDeck_DAC_3.JPG" width="200"/>
 
+
+<!-- YouTube with thumbnail (clickable) -->
+<a href="https://www.youtube.com/watch?v=Xw7yK32Cqzw" target="_blank">
+  <img src="https://img.youtube.com/vi/Xw7yK32Cqzw/maxresdefault.jpg" width="360" alt="Steam Deck CRT demo (YouTube)">
+</a>
+
+
+
+<!-- YouTube with thumbnail (clickable) -->
+<a href="https://www.youtube.com/watch?v=RfWe9zPikfU" target="_blank">
+  <img src="https://img.youtube.com/vi/RfWe9zPikfU/maxresdefault.jpg" width="360" alt="Steam Deck CRT demo (YouTube)">
+</a>
+
+
+<!-- YouTube with thumbnail (clickable) -->
+<a href="https://www.youtube.com/watch?v=tI33k4pKSoQ" target="_blank">
+  <img src="https://img.youtube.com/vi/tI33k4pKSoQ/maxresdefault.jpg" width="360" alt="Steam Deck CRT demo (YouTube)">
+</a>
+
+
