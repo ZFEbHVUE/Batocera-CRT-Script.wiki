@@ -16,6 +16,8 @@
 - ➡️ [Supported NVIDIA Maxwell Cards (Proprietary Driver)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Supported-NVIDIA-Maxwell-Cards-%28Proprietary-Driver%29)
 - ➡️ [Recommended Adapters, Sync Solutions & Transcoders](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders)
 - ➡️ [Digital to Analog (DAC)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Digital-to-Analog-(DAC))
+- ➡️ [Steam Deck](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Steam-Deck)
+
 
 ### 🎨 Display & CRT Tuning
 - ➡️ [Glossary: CRT Signals & Hardware Explained](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Glossary:-CRT-Signals-&-Hardware-Explained)
