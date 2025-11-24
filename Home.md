@@ -8,7 +8,7 @@
 - ➡️ [GunCon2 Calibration Guide](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/GunCon2-Calibration-Guide)
 - ➡️ [GunCon2 Micro‐Calibrations Guide](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/GunCon2-Micro%E2%80%90Calibrations-Guide)
 - ➡️ [GunCon2 Shader for Retroarch & GroovyMame guide](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/GunCon2-Shader-for-Retroarch-&-GroovyMame-guide)
-- ➡️ [Scaling for Hanheld system](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Scaling-for-Hanheld-system)
+- ➡️ [Scaling for Handheld system](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Scaling-for-Hanheld-system)
 
 ### 💻 Hardware Compatibility
 - ➡️ [Supported AMD dGPUs & APUs](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Supported-AMD-dGPUs-&-APUs)
