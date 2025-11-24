@@ -1,3 +1,5 @@
+# ⚠️ **Warning: Work in progress!!**
+
 # Steam Deck
 A quick, field-tested guide to running **Batocera-CRT-Script** on the **Steam Deck** and outputting analog video to a CRT.
 
