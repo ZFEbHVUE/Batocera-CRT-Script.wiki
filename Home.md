@@ -34,6 +34,7 @@
 - ➡️ [How to Disable Mode Switching for AMD APUs & dGPUs using a DAC](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/How-to-Disable-Mode-Switching-for-AMD-APUs-&-dGPUs-using-a-DAC)
 - ➡️ [In‐Game resolution switching for Wine (Windows) or Steam](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/In%E2%80%90Game-resolution-switching-for-Wine-(Windows)-or-Steam)
 - ➡️ [3DS Resolution Switching](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/3DS-Resolution-Switching)
+- ➡️ [PSX Resolution Upscaling & Downsampling](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/PSX-Resolution-Upscaling-&-Downsampling)
 
 ### 🧪 Troubleshooting & Extras
 - ➡️ [VNC remote access](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/VNC-remote-access)
