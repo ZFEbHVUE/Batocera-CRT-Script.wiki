@@ -94,13 +94,6 @@ The `_xform` shaders keep the handheld image **pixel-perfect**, correctly positi
    - `user_mode auto`  
    Change it to:  
    - `user_mode 320x240`
-   - You can also use super resolutions if you want a little bit crisper image.
-     - 320*8 = 2560
-   - `user_mode 2560x240`
-   Also change this:  
-   - `dotclock_min 0`  
-   To this:  
-   - `dotclock_min 25.0`
 12. Save the file.  
 13. Start the GBA game again from Emulation Station  
 14. Go into the Quick Menu with [HOTKEY] + South button or Shift+F1  
