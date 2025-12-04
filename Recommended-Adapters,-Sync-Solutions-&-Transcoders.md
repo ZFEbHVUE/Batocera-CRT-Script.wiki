@@ -9,6 +9,7 @@ There are many VGA-to-SCART adapters and sync solutions available, each with the
 - [🧠 Types of VGA to SCART Solutions](#-types-of-vga-to-scart-solutions)
   - [1. VGA to SCART Cable (Passive)](#1-vga-to-scart-cable-passive)
   - [💬 Notes on Low-Quality Prebuilt Cables](#-notes-on-low-quality-prebuilt-cables)
+  - [❌ MiSTer VGA to SCART Cables (MiSTer-only, not PC)](#-mister-vga-to-scart-cables-mister-only-not-pc)
   - [2. Sync Combiner / SCART Adapter (Active)](#2-sync-combiner--scart-adapter-active)
   - [3. 🔄 Transcoders](#3--transcoders)
 
@@ -69,6 +70,17 @@ However, despite appearing feature-rich, many are:
 - Prone to **interference and noise** (both visual and audible)
 
 ⚠️ These cables can work, but are often not recommended for high-quality CRT setups.
+
+---
+
+### ❌ MiSTer VGA to SCART Cables (MiSTer-only, not PC)
+
+MiSTer “VGA to SCART” cables are wired specifically for the **MiSTer analogue I/O board**, not for a PC GPU.
+
+- MiSTer can drive **3.3–5 V on specific VGA pins** (e.g. pin 9) to feed SCART pins 8/16 for AV + RGB switching. A PC follows the standard VGA pinout: pin 9 is only a weak EDID supply, and the DDC pins are **not** meant to be used for blanking or switching.
+- These cables expect **TTL composite sync on a single pin** from MiSTer, while a PC outputs separate **H/V sync**. With a PC, sync and blanking voltages end up on the wrong SCART pins, so you usually get **no picture or very unstable sync**, and in the worst case you’re stressing the GPU’s DDC/sync lines.
+
+👉 Treat MiSTer SCART cables as **MiSTer-only harnesses**. For PC + Batocera-CRT-Script, use **PC-standard VGA→SCART cables, VideoAMP, HD15-2-SCART**, or other devices listed on this page.
 
 ---
 
