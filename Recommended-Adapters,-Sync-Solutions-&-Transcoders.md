@@ -82,6 +82,48 @@ MiSTer “VGA to SCART” cables are wired specifically for the **MiSTer analogu
 
 👉 Treat MiSTer SCART cables as **MiSTer-only harnesses**. For PC + Batocera-CRT-Script, use **PC-standard VGA→SCART cables, VideoAMP, HD15-2-SCART**, or other devices listed on this page.
 
+<details>
+<summary>📄 Click for more technical details (MiSTer vs PC VGA pinout)</summary>
+
+On the **MiSTer analogue I/O board**, the DE-15 “VGA” connector is a *multi-purpose analog port*, not a strict PC VGA output:
+
+- **Pin 9** can supply **3.3–5 V** continuously to power adapters and drive SCART pins 8 (AV select) and 16 (RGB blanking).
+- **Pin 13** typically carries **TTL-level composite sync** (H+V combined in MiSTer’s video pipeline).
+- Some MiSTer-specific cables repurpose other pins or tie grounds in ways that assume MiSTer’s exact behaviour.
+
+A **typical MiSTer VGA → SCART cable** often does something like:
+
+- VGA **pins 1/2/3 → SCART 15/11/7** (R/G/B)
+- VGA **pin 13 (TTL CSync) → SCART 20** (sync), sometimes through a resistor (≈470 Ω) to bring the level down
+- VGA **pin 9 (5 V) → SCART 8 and 16**, with resistors to hit the right voltage ranges:
+  - ~12 V on SCART **pin 8** (select AV / widescreen)
+  - ~1–3 V on SCART **pin 16** (force RGB mode)
+
+By contrast, a **PC GPU’s VGA output** is designed around the VESA standard:
+
+- **Pin 13** = H-Sync (or composite sync in some cases)  
+- **Pin 14** = V-Sync  
+- **Pin 9** = weak **+5 V for EDID only** (not for driving loads like SCART 8/16)  
+- **Pins 12 & 15** = DDC/ID data/clock  
+- Sync outputs are designed to drive a **monitor input**, not to be re-routed through resistive ladders and SCART logic.
+
+If you plug a MiSTer-only cable into a PC:
+
+- The cable may try to use **PC pin 9 (EDID 5 V)** as if it were a robust 5 V rail for SCART switching → this can be **under-powered or out of spec**.
+- The SCART blanking/switching voltages can be missing or unstable, causing:
+  - TV staying on **composite/TV mode**
+  - Wrong aspect ratio
+  - Occasional black screen or input hopping
+- Depending on the exact wiring, **DDC or V-Sync pins can be misused** (e.g. feeding pulses where the cable expects DC), which may create flicker, tearing, or very flaky sync.
+
+None of this is catastrophic in most cases, but it’s **outside what PC GPUs and DDC lines are designed for**.  
+That’s why the safe rule is:
+
+> 🔒 **MiSTer SCART cables are for MiSTer only.**  
+> Use dedicated **PC VGA → SCART** hardware (cables, VideoAMP, HD15-2-SCART, etc.) when driving a CRT from a PC.
+
+</details>
+
 ---
 
 ### 2. Sync Combiner / SCART Adapter (Active)
