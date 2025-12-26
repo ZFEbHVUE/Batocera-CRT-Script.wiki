@@ -103,6 +103,37 @@ To avoid unwanted black borders on Master System:
 
 ---
 
+## 🎮 PSP (PPSSPP)
+
+- Use **Standalone PPSSPP**, not Libretro.
+- Recommended settings:
+- **ADVANCED SYSTEM OPTIONS**
+  - **EMULATOR: PPSSPP**
+  - **VideoMode:** `480x240`
+  - **RENDERING  →** 
+  - **GRAPHICS API: VULCAN/OPENGL** (Vulcan recommended) 
+  - **RENDERING RESOLUTION: 1X-10X**  
+  - **VSYNC: ENABLE**
+  - **PERFORMANCE  →** 
+  - **RENDER DUPLICATE FRAMES TO 60 HZ: ON** 
+---
+  - From with-in PPSSPP press Hotkey+A
+  - Navigate to **Display layout & effects**
+
+  - **Preferences: →**
+  - **Full Screen with Aspect Ratio 4:3**
+  - **Integer Scale Factor: ON** 
+
+  - **Correct Aspect Ratio 16:9**
+  - **Aspect Ratio: 1.30**
+  - **Integer Scale Factor: ON**
+---
+> ❗ Note: Sadly Integer Scale Factor is not saved on exit and has to be done everytime.
+> Will look into a fix for v43.
+
+
+---
+
 ## 🕹️ DOS (DOSBox)
 
 - Use **Standalone DOSBox**, not Libretro.
