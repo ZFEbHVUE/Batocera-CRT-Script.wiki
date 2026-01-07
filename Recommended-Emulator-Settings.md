@@ -66,6 +66,8 @@ To avoid unwanted black borders on Master System:
 
 > *"No such settings for Picodrive & Smsplus"*
 
+---
+
 ### 🧠 Recommended Core Settings – To display interlaced resolutions correctly on Genesis / Mega Drive :
 
 1. Launch an Genesis / Mega Drive game using the **libretro: genesisplusgx** core.
@@ -78,6 +80,23 @@ To avoid unwanted black borders on Master System:
    - `Quick Menu → Core Options → Video → Interlaced Mode 2 Output → Double Field`
 6. Finally, save the override to persist across sessions:
    - `Quick Menu → Overrides → Save Content Directory Overrides`
+
+---
+
+### 🧠 Recommended Core Settings – SWANSTATION (libretro: swanstation)
+Make sure you set the following for that core:
+
+QUICK MENU → Core Options → Display settings
+Crop mode: All Borders
+
+1. Navigate to:
+   - `Quick Menu → Core Options → Display settings → Crop mode: All Borders
+   2. Then restart the core:
+   - `Quick Menu → Quick Menu → Restart`
+3. Re-check that the overscan setting is still off:
+   - `Quick Menu → Core Options → Crop Overscan → Off`
+4. Finally, save the override to persist across sessions:
+   - `Quick Menu → Overrides → Save Content Directory Overrides`   
 
 ## 🐬 GameCube / Wii (Dolphin)
 
