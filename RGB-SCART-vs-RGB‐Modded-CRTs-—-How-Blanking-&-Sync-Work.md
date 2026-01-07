@@ -96,7 +96,7 @@ This guide explains the **key difference** between factory SCART TVs and RGB-mod
 |-------------------------|----------------------------|----------------|-----------------|
 | **Factory SCART TV** | [VideoAMP](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders#-recommended-videoamp), [ArcadeForges - UMSA](https://arcadeforge.net/UMSA:::15.html), or [Retro Upgrades - VGA2SCART](https://www.retroupgrades.co.uk/product/vga2scart/) | ✅ | ✅ |
 | **RGB-Modded CRT with forced blanking** | [HD15-2-SCART](https://rondoproducts.com/products/rondo-products-hd15-2-scart) | ✅ | ❌ |
-| **RGB-Modded CRT relying on pin 16** | [ArcadeForges - UMSA](https://arcadeforge.net/UMSA:::15.html), or [Retro Upgrades - VGA2SCART](https://www.retroupgrades.co.uk/product/vga2scart/) | ✅ | ✅ |
+| **RGB-Modded CRT relying on pin 16** | [VideoAMP](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders#-recommended-videoamp), [ArcadeForges - UMSA](https://arcadeforge.net/UMSA:::15.html), or [Retro Upgrades - VGA2SCART](https://www.retroupgrades.co.uk/product/vga2scart/) | ✅ | ✅ |
 
 **ℹ️ For factory SCART TVs, recommended options are listed in order:**  
 1️⃣ [VideoAMP](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders#-recommended-videoamp) — ideal first choice  
