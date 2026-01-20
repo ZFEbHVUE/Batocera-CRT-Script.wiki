@@ -36,28 +36,6 @@ One of the most reliable DACs for CRT use is the **CableDeconn DisplayPort to VG
 
 ---
 
-## 🟢 USB-C to VGA DAC – StarTech CDP2VGA3MBNL (RTD2166)
-
-If your device only has **USB-C/Thunderbolt 3** with **DP Alt Mode**, the **StarTech CDP2VGA3MBNL (3 m cable)** is a solid option. This specific 3 m model is known to use the **Realtek RTD2166/2168** (same family used in known-good CableDeconn (RTD2168/2166) DAC), which is compatible with **15 kHz** CRT timings.
-
-- **Model:** StarTech **CDP2VGA3MBNL** (3 m / 9.8 ft integrated cable)
-- **Chipset:** Realtek **RTD2166/2168** (confirmed for the 3 m version)
-- **Use case:** Laptops/mini-PCs with **USB-C (DP Alt Mode)** output, routed to VGA/SCART/component chains
-- **Important:** **Only the 3 m CDP2VGA3MBNL** is confirmed with RTD2166/2168. **Shorter StarTech variants may use different chipsets** that are not suitable for low dot-clock CRT modes.
-
-<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/39edcde1276732f019dedd52ed5e3b4670ad759a/wiki_page/startech.com_-_cdp2vga3mbnl.jpg" width="250"/>
-
-**When to use it**
-- ✅ Your device supports **DP Alt Mode** over USB-C
-- ✅ You need a **portable** CRT-safe DAC for Batocera
-- ✅ You plan to feed a transcoder/sync device (e.g., SCART chain) from **VGA out**
-
-**Caveats**
-- ❌ Do **not** assume other StarTech USB-C→VGA lengths/part numbers work the same
-- ❌ Not a solution for NVIDIA proprietary-driver paths that lack analog over DP
-- ❗ Always verify your USB-C port supports **DP Alt Mode**
-
----
 
 ## ❓ When to Use (or NOT Use) This DAC
 
