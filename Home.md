@@ -29,6 +29,7 @@
 
 ### ⚙️ Advanced Configuration
 - ➡️ [switchres.ini Override](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/switchres.ini-override)
+- ➡️ [How Mode Switching Works (Switchres, RetroArch, GroovyMAME)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/How-Mode-Switching-Works-(Switchres,-RetroArch,-GroovyMAME))
 - ➡️ [Adding resolutions in videomodes.conf](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Adding-resolutions-in-videomodes.conf)
 - ➡️ [Geometry Adjustments for videomodes.conf](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Geometry-Adjustments-for-videomodes.conf)
 - ➡️ [How to Disable Mode Switching for AMD APUs & dGPUs using a DAC](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/How-to-Disable-Mode-Switching-for-AMD-APUs-&-dGPUs-using-a-DAC)
