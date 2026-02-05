@@ -1,4 +1,4 @@
-# 🔍 Scaling for Handheld Systems
+# 🔍 Scaling for Handheld Systems (manual setup)
 
 <details>
 <summary>📑 Table of Contents</summary>
