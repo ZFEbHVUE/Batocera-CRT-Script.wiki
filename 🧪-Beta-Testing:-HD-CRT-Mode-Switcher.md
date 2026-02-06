@@ -16,7 +16,7 @@
 
 ## ⚠️ **IMPORTANT: Fresh Install Recommended** ⚠️
 
-**It is highly recommended to test the HD/CRT Mode Switcher on a fresh install of Batocera v42.**
+**It is highly recommended to test the HD/CRT Mode Switcher on a standalone fresh install of Batocera v42.**
 
 Download Batocera v42: [https://batocera.org/download](https://batocera.org/download)
 
@@ -25,6 +25,8 @@ Testing on a fresh installation helps ensure:
 - Accurate reproduction of any issues
 - Easier troubleshooting if problems occur
 - Better isolation of Mode Switcher-specific behavior
+
+**If you have more than 1 hard drive with Batocera in your PC, boot partitions may clash causing your video output to not work as expected. Especially if you have an M.2 installed and trying to test Mode Switcher with a separate SATA drive. Rule of thumb is to only have a single drive installed.**
 
 ---
 
