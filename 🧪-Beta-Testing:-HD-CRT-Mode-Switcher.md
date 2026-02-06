@@ -1,3 +1,7 @@
+**⚠️ WARNING:** Work in progress while we are in Beta Testing phase. Check out the current [Pull Request](https://github.com/ZFEbHVUE/Batocera-CRT-Script/pull/390) for more details.
+
+---
+
 <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/hd_crt_switcher_image.png" />
 
 ## ⚠️ **CRITICAL DISCLAIMER** ⚠️
