@@ -1,5 +1,3 @@
-# 🧪 Beta Testing: HD/CRT Mode Switcher
-
 <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/hd_crt_switcher_image.png" />
 
 ## ⚠️ **CRITICAL DISCLAIMER** ⚠️
