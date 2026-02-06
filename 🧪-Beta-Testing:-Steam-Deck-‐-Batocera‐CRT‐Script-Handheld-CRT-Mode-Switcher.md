@@ -1,6 +1,4 @@
-**⚠️ WARNING:** Work in progress while we are in Beta Testing phase.
-
----
+## **⚠️ WARNING:** Work in progress while we are in Beta Testing phase. Check out the current [Pull Request](https://github.com/ZFEbHVUE/Batocera-CRT-Script/pull/390) for more details.
 
 A quick guide to running **Batocera-CRT-Script** on the **Steam Deck** and outputting analog video to a CRT. This guide covers hardware & software requirements, installation instructions and how to manage switching between portable handheld mode (using the Steam Deck's built-in screen) and CRT mode (outputting to an external CRT monitor).
 
