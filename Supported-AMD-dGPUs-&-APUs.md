@@ -194,7 +194,19 @@ amdgpu=false
 - Radeon RX 7600 / 7700 XT / 7800 XT / 7900 XT / 7900 XTX  
 - Radeon Pro W7500 / W7600 / W7800 / W7900
 
-✅ Latest RDNA3 dGPUs support interlace via DP
+✅ All RDNA3 dGPUs confirmed with interlace support
+
+---
+
+## 🟣 RDNA 4 / Navi 4x, (DCN 4.0.x-era)
+
+- Radeon RX 9060
+- Radeon RX 9060 XT
+- Radeon RX 9070 GRE
+- Radeon RX 9070
+- Radeon RX 9070 XT
+
+✅ Latest RDNA 4 dGPUs support interlace via DP
 
 ---
 
