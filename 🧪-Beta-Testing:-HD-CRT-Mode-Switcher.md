@@ -401,7 +401,9 @@ The system will automatically reboot. After reboot, you should see your display 
 
 <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/crt-tools-carousel-mode.jpg" />
 
-1. Navigate to EmulationStation's CRT tools menu
+To enable Game Carousel theme settings go to `MAIN MENU > USER INTERFACE SETTINGS > THEME CONFIGURATION > GAMELIST VIEW STYLE` and choose `GAMECAROUSEL`
+
+1. In CRT Mode Navigate to EmulationStation's CRT tools menu
 2. Verify that CRT tools now have artwork in Game Carousel theme:
    - **Marquee/Logo Art**: Custom logo images (`-logo.png`) displayed as marquee artwork for each tool
    - **Thumbnails**: Small preview images (`-thumb.png`) for quick visual identification
