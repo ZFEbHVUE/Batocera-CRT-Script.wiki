@@ -37,7 +37,7 @@ USB-C to DisplayPort adapters use **DisplayPort Alternate Mode (DP Alt Mode)** t
   - microSD card reader
   - SD card reader
 
-⚠️ **Docks with dual video outputs have been unsuccessful** (such as [M.2 Steam Deck Dock](https://www.amazon.com/dp/B0C2342FBB)). The official [Steam Deck Docking Station](https://store.steampowered.com/steamdeckdock) has NOT been tested yet. **Purchase at your own risk.**
+⚠️ **Docks with dual video outputs have been unsuccessful** (such as [M.2 Steam Deck Dock](https://www.amazon.com/dp/B0C2342FBB)). The official [Steam Deck Docking Station](https://store.steampowered.com/steamdeckdock) has NOT been tested yet but would love to hear feedback if someone has one to test. **Purchase at your own risk.**
 
 ### ✅ **Display Port → VGA DACs**
 
