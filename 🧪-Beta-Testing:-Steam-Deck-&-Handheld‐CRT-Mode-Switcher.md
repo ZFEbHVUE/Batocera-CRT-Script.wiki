@@ -41,9 +41,9 @@ USB-C to DisplayPort adapters use **DisplayPort Alternate Mode (DP Alt Mode)** t
 
 Must include **Realtek RTD2168/2166** chip which supports 15kHz CRT timings.
 
-- [Cable Matters](https://www.amazon.com/dp/B0192Y9XSE)
+- [Cable Matters](https://www.amazon.com/dp/B005H3Q56I)
   - <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Cable_Matters_DAC.jpg" width="400"/>
-- [CableDeconn](https://www.amazon.com/dp/B005H3Q56I)
+- [CableDeconn](https://www.amazon.com/dp/B0192Y9XSE)
   - <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Cabledeconn.jpg" width="400"/>
 
 ---
