@@ -20,13 +20,13 @@ USB-C to DisplayPort adapters use **DisplayPort Alternate Mode (DP Alt Mode)** t
 
 **Note on DP Alt Mode:** While USB-C to DisplayPort adapters support DP Alt Mode and work well for CRT output, some USB-C hubs with DP Alt Mode may have issues passing stable low dot-clock paths required for CRT timings. For best results, use the recommended adapters we have provided.
 
-- [StarTech.com - CDP2DP14UCPB](https://www.amazon.com/dp/B084DW7MJ2)
+- [StarTech.com - CDP2DP14UCPB](https://www.amazon.com/dp/B084DW7MJ2{target=_blank})
   - <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/startech_usbc_dp.jpg" width="400"/>
   - No additional ports (Which means you'll need Bluetooth Controller(s) and rely on Steam Deck WiFi)
-- [BolAAzuL Multiport Adapter Dock](https://www.amazon.com/dp/B0DK11DPCH)
+- [BolAAzuL Multiport Adapter Dock](https://www.amazon.com/dp/B0DK11DPCH{target=_blank})
   - <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/BolAAzuL.jpg" width="400"/>
   - USB 2.0 (Can be used with another USB hub for more ports)
-- [Cable Matters 8-in-1 Dock](https://www.amazon.com/dp/B0BNW5GT6K)
+- [Cable Matters 8-in-1 Dock](https://www.amazon.com/dp/B0BNW5GT6K{target=_blank})
   - <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Cable_Matters_USB_Hub.jpg" width="400"/>
   - USB 3.2
   - USB 2.0
@@ -35,15 +35,15 @@ USB-C to DisplayPort adapters use **DisplayPort Alternate Mode (DP Alt Mode)** t
   - microSD card reader
   - SD card reader
 
-⚠️ **Docks with dual video outputs have been unsuccessful** (such as [M.2 Steam Deck Dock](https://www.amazon.com/dp/B0C2342FBB)). The official [Steam Deck Docking Station](https://store.steampowered.com/steamdeckdock) has NOT been tested yet but would love to hear feedback if someone has one to test. **Purchase at your own risk.**
+⚠️ **Docks with dual video outputs have been unsuccessful** (such as [M.2 Steam Deck Dock](https://www.amazon.com/dp/B0C2342FBB{target=_blank})). The official [Steam Deck Docking Station](https://store.steampowered.com/steamdeckdock{target=_blank}) has NOT been tested yet but would love to hear feedback if someone has one to test. **Purchase at your own risk.**
 
 ### ✅ **Display Port → VGA DACs**
 
 Must include **Realtek RTD2168/2166** chip which supports 15kHz CRT timings.
 
-- [Cable Matters](https://www.amazon.com/dp/B0192Y9XSE)
+- [Cable Matters](https://www.amazon.com/dp/B0192Y9XSE{target=_blank})
   - <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Cable_Matters_DAC.jpg" width="400"/>
-- [CableDeconn](https://www.amazon.com/dp/B005H3Q56I)
+- [CableDeconn](https://www.amazon.com/dp/B005H3Q56I{target=_blank})
   - <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Cabledeconn.jpg" width="400"/>
 
 ---
@@ -58,7 +58,7 @@ From here, the next device in your chain **depends on your CRT monitor's input t
 * **VGA input** → Direct connection (no additional adapter needed)
 
 📚 For detailed information on recommended adapters, sync solutions, and transcoders, see:  
-**[Recommended Adapters, Sync Solutions & Transcoders](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders)**
+**[Recommended Adapters, Sync Solutions & Transcoders](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders{target=_blank})**
 
 **Note:** In total, you may need **up to 3 devices** for the complete chain:
 1. USB-C → Display Port adapter (Required)
@@ -82,26 +82,22 @@ Status: Works. Slight resolution-switch delay (typical of DP/USB-C DACs).
 
 ### Step 1: Install Batocera for Steam Deck
 
-1. Download Batocera for Steam Deck from: **[https://batocera.org/download](https://batocera.org/download)**
+1. Download Batocera for Steam Deck from: **[https://batocera.org/download](https://batocera.org/download{target=_blank})**
    - Look for the **Steam Deck** option in the download section
    - Download the image file, torrent, and verify the MD5 checksum
 
 2. Follow the official Batocera installation instructions for Steam Deck to flash the image to your device
 
-### Step 2: Install Batocera-CRT-Script
+### Step 2: Install Batocera-CRT-Script & Run HD/CRT Mode Switcher
 
-After Batocera is installed and running on your Steam Deck, follow the installation and setup instructions to help beta test the complete workflow:
-
-📚 **[Beta Testing: HD/CRT Mode Switcher](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Beta-Testing-HD-CRT-Mode-Switcher)**
-
-### Video Output Names in Mode Switcher
-
-When using the HD/CRT Mode Switcher on Steam Deck, the video outputs will be identified as:
+After Batocera is installed and running on your Steam Deck, follow the **Beta Testing: HD/CRT Mode Switcher** installation and setup instructions to help beta test the complete workflow. Keep in mind to remember the following Video Output Names in Mode Switcher specifically for Steam Deck
 
 * **eDP-1** = Steam Deck built-in screen (HD Mode)
 * **DP-1** = USB-C output via Display Port adapter (CRT Mode)
 
 When configuring the Mode Switcher, select **eDP-1** for HD Mode and **DP-1** for CRT Mode.
+
+📚 **[Beta Testing: HD/CRT Mode Switcher](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Beta-Testing-HD-CRT-Mode-Switcher{target=_blank})**
 
 ---
 
@@ -123,7 +119,6 @@ If you encounter bugs or issues during beta testing:
    - Display outputs available
    - Current mode before issue
    - Target mode attempted
-
 
 ---
 
