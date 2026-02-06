@@ -14,7 +14,7 @@ A single USB-C → VGA adapter will **NOT** work. You must use both adapters in 
 
 ### ✅ **USB-C → Display Port Adapters**
 
-USB-C to DisplayPort adapters use **DisplayPort Alternate Mode (DP Alt Mode)** to transmit video signals from the Steam Deck's USB-C port. These dedicated adapters provide a stable path for the low dot-clock timings required for CRT output.
+USB-C to DisplayPort adapters use **DisplayPort Alternate Mode (DP Alt Mode)** to transmit video signals from the Steam Deck's USB-C port. These dedicated adapters provide a stable path for the low dot-clock timings required for CRT output. We made sure to recommend adapters that at least had a USB-C Pass-Through port for charging your Steam Deck.
 
 **⚠️ IMPORTANT:** USB-C Pass-Through ports cannot be used to transfer USB data, however a non-Pass-Through port can and additionally be used with another hub to expand I/O ports.
 
