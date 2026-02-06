@@ -97,7 +97,7 @@ After Batocera is installed and running on your Steam Deck, follow the **Beta Te
 
 When configuring the Mode Switcher, select **eDP-1** for HD Mode and **DP-1** for CRT Mode.
 
-📚 **[Beta Testing: HD/CRT Mode Switcher](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Beta-Testing-HD-CRT-Mode-Switcher)**
+📚 **[Beta Testing: HD/CRT Mode Switcher](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/%F0%9F%A7%AA-Beta-Testing:-HD-CRT-Mode-Switcher)**
 
 ---
 
