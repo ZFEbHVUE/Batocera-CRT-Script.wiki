@@ -75,7 +75,7 @@ The Mode Switcher manages:
 
 ## Installation
 
-### Step 1: Download the Script Files
+### Step 1: Download the **BETA Batocera-CRT-Script** File
 
 1. Download [Batocera-CRT-Script.zip](https://drive.google.com/file/d/13d0fZDr8r-oeTjfK93C7PYjk0uUdqmwI/view?usp=sharing)
 2. Extract `Batocera-CRT-Script.zip` into a temporary folder on your PC
