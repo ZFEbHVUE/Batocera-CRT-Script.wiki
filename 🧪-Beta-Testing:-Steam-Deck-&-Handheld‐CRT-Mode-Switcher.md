@@ -18,7 +18,7 @@ USB-C to DisplayPort adapters use **DisplayPort Alternate Mode (DP Alt Mode)** t
 
 **⚠️ IMPORTANT:** USB-C Pass-Through ports cannot be used to transfer USB data, however a non-Pass-Through port can and additionally be used with another hub to expand I/O ports.
 
-**Note on DP Alt Mode:** While USB-C to DisplayPort adapters support DP Alt Mode and work well for CRT output, some USB-C hubs with DP Alt Mode may have issues passing stable low dot-clock paths required for CRT timings. For best results, use dedicated USB-C to DisplayPort adapters rather than multi-port hubs when possible.
+**Note on DP Alt Mode:** While USB-C to DisplayPort adapters support DP Alt Mode and work well for CRT output, some USB-C hubs with DP Alt Mode may have issues passing stable low dot-clock paths required for CRT timings. For best results, use the recommended adapters we have provided.
 
 - [StarTech.com - CDP2DP14UCPB](https://www.amazon.com/dp/B084DW7MJ2)
   - <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/startech_usbc_dp.jpg" width="400"/>
