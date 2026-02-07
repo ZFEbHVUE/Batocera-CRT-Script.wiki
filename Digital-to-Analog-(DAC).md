@@ -36,17 +36,31 @@ One of the most reliable DACs for CRT use is the **CableDeconn DisplayPort to VG
 
 ---
 
+## 🟢 DisplayPort to VGA DAC – Cable Matters (RTD2168/2166) **Model: 102026**
 
-## ❓ When to Use (or NOT Use) This DAC
+Another supported DAC for CRT use is the **Cable Matters DisplayPort to VGA adapter**, which also uses the same **Realtek RTD2168/2166**.
+
+### ✅ Key Features
+- **Realtek RTD2168/2166**
+- **Smaller footprint then the CableDeconn listed above**
+- **Exactly the same features as listed above**
+
+⚠️ **Note:** Resolution switching is slightly slower than native VGA or DVI-I analog output.
+
+<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Cable_Matters_DAC.jpg" width="200"/>
+
+---
+
+## ❓ When to Use (or NOT Use) These DAC
 
 This DAC is **only intended for use with supported AMD systems that lack native analog outputs.**
 
-### ✅ Use this DAC if:
+### ✅ Use These DACs if:
 - You are using a **supported AMD APU or dGPU** with **DisplayPort output**
 - Your hardware is listed here:  
   ➡️ [Supported dGPUs & APUs](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Supported-dGPUs-&-APUs)
 
-### ❌ Do NOT use this DAC if:
+### ❌ Do NOT use These DACs if:
 - ❌ You are using **NVIDIA GPUs** (including Maxwell 1.0/2.0) — analog output via DisplayPort is **not supported** in Linux
   ➡️ [Supported NVIDIA Maxwell Cards (Proprietary Driver)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Supported-NVIDIA-Maxwell-Cards-(Proprietary-Driver))
 - ❌ You are using an **unsupported AMD GPU** or **only have HDMI outputs**
@@ -73,7 +87,7 @@ This model uses a different chipset optimized for high-resolution displays. It *
 
 ---
 
-📌 If in doubt, only buy the **known good RTD2166/2168 version** — ideally the **non-4K, audio-less** model shown earlier in this guide.
+📌 If in doubt, only buy the **known good RTD2166/2168 versions** — ideally the **non-4K, audio-less** model shown earlier in this guide.
 
 ---
 
