@@ -93,7 +93,7 @@ This model uses a different chipset optimized for high-resolution displays. It *
 
 ---
 
-## 🛠️ Fixing the Flimsy VGA Connection on This DAC
+## 🛠️ Fixing the Flimsy VGA Connection on the CableDeconn (RTD2168/2166)
 
 Some CableDeconn DACs have a loose VGA port. To secure the connection, you'll need:
 
