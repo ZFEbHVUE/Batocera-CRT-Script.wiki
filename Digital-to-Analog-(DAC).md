@@ -53,9 +53,9 @@ Another supported DAC for CRT use is the **Cable Matters DisplayPort to VGA adap
 
 ---
 
-## ❓ When to Use (or NOT Use) These DAC
+## ❓ When to Use (or NOT Use) These DACs
 
-This DAC is **only intended for use with supported AMD systems that lack native analog outputs.**
+This DACs is **only intended for use with supported AMD systems that lack native analog outputs.**
 
 ### ✅ Use These DACs if:
 - You are using a **supported AMD APU or dGPU** with **DisplayPort output**
