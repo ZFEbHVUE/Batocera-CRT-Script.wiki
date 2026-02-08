@@ -48,6 +48,8 @@ Another supported DAC for CRT use is the **Cable Matters DisplayPort to VGA adap
 ⚠️ **Note:** Resolution switching is slightly slower than native VGA or DVI-I analog output.
 
 <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Cable_Matters_DAC.jpg" width="200"/>
+<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Cable_Matters_dp_to_vga.jpg" width="200"/>
+<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Cable_Matters_dp_to_vga_closeup.jpg" width="400"/>
 
 ---
 
