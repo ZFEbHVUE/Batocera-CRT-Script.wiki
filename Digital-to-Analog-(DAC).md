@@ -45,6 +45,31 @@ Another supported DAC for CRT use is the **Cable Matters DisplayPort to VGA adap
 - **Smaller footprint then the CableDeconn listed above**
 - **Exactly the same features as listed above**
 
+⚠️ **Important – DP to VGA DAC Compatibility Warning**
+
+The **Cable Matters DisplayPort to VGA adapter (model 102026)** is **NOT compatible**
+with VGA devices that rely on **VGA Pin 9 for power**.
+
+Measured output on VGA Pin 9:
+- Cable Matters DP→VGA: ~3.2 V
+- CableDeConn DP→VGA: ~5.0 V
+
+The **Antonio Villena VGA → Composite / S-Video transcoder**
+has **no external power input** and relies entirely on VGA Pin 9
+to power its AD723 encoder.
+
+As a result:
+- CableDeConn works correctly
+- Cable Matters causes unstable video, incorrect colors, or no composite/S-Video output
+
+This is a hardware power limitation and **cannot be fixed** with:
+- VGA splitters
+- Shorter cables
+- Different GPUs (Steam Deck, RX 7900 XT, etc.)
+
+If you use a Pin-9-powered transcoder, **do not use the Cable Matters DP→VGA adapter**.
+
+
 ⚠️ **Note:** Resolution switching is slightly slower than native VGA or DVI-I analog output.
 
 <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Cable_Matters_DAC.jpg" width="200"/>
