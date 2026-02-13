@@ -55,14 +55,34 @@ If you run RGB/Component to a consumer CRT or PVM/BVM and want "composite style 
 
 ---
 
-<p align="center">
-  <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/rgb_no_blending.jpg?raw=1" width="420" /><br/>
-  <b>RGB (no blending)</b><br/>
-  Dithering is visible (no composite-style blend).
-</p>
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/rgb_no_blending.jpg?raw=1" width="420" /><br/>
+      <b>RGB (no blending)</b><br/>
+      Dithering is visible (no composite-style blend).
+    </td>
+    <td align="center">
+      <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/rgb_blending_SGENPT-MIX.jpg?raw=1" width="420" /><br/>
+      <b>RGB + SGENPT-MIX</b><br/>
+      Dither patterns blend into pseudo transparency.
+    </td>
+  </tr>
+</table>
 
-<p align="center">
-  <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/rgb_blending_SGENPT-MIX.jpg?raw=1" width="420" /><br/>
-  <b>RGB + SGENPT-MIX</b><br/>
-  Dither patterns blend into pseudo transparency.
-</p>
+---
+
+<table>
+<tr>
+<td align="center">
+<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Shinobi_III_comparison.gif?raw=1" width="420" /><br/>
+<b>Shinobi III: Return Of The Ninja Master</b>
+</td>
+<td align="center">
+<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/sonic2_comparison.gif?raw=1" width="420" /><br/>
+<b>Sonic The Hedgehog 2</b>
+</td>
+</tr>
+</table>
+
+
