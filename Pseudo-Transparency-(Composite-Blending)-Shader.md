@@ -50,7 +50,7 @@ In many cases, SGENPT-MIX shader gives a very convincing result without making t
 ---
 
 ## For CRT RGB users
-If you run RGB to a consumer CRT (SCART) or PVM/BVM and want "composite style blending" for dithering-based transparency:
+If you run RGB/Component to a consumer CRT or PVM/BVM and want "composite style blending" for dithering-based transparency:
 - SGENPT-MIX is the cleanest way to **simulate composite blending** while still keeping your RGB signal path.
 
 ---
