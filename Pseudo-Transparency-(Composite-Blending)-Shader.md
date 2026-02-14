@@ -73,6 +73,30 @@ If you run RGB/Component to a consumer CRT or PVM/BVM and want "composite style 
 ---
 
 <table>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Sonic_The_Hedgehog_RGB_No_shader.jpg?raw=1" width="420" /><br/>
+      <b>RGB (no blending)</b><br/>
+      Dithering is visible (no composite-style blend).
+    </td>
+    <td align="center">
+      <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Sonic_The_Hedgehog_RGB_Shader.jpg?raw=1" width="420" /><br/>
+      <b>RGB + SGENPT-MIX</b><br/>
+      Dither patterns blend into pseudo transparency.
+    </td>
+  </tr>
+</table>
+
+---
+### GIF comparisons (LCD capture)
+
+These two GIFs down below show the *difference* SGENPT-MIX makes when simulating **Pseudo Transparency (Composite Blending)** on an RGB output.
+
+> **Important:** These captures are **not from a CRT** — they are recorded from an **LCD** on purpose, just to demonstrate the effect more clearly.  
+> On a CRT the end result will naturally look different due to scanlines, phosphor glow, and analog blending.
+
+---
+<table>
 <tr>
 <td align="center">
 <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Shinobi_III_comparison.gif?raw=1" width="420" /><br/>
