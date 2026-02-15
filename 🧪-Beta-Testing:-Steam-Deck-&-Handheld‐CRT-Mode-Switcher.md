@@ -45,7 +45,7 @@ Must include **Realtek RTD2168/2166** chip which supports 15kHz CRT timings.
 
 - [Cable Matters](https://www.amazon.com/dp/B005H3Q56I)
   - <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Cable_Matters_DAC.jpg" width="400"/>
-  - **⚠️ WARNING: This device passes 3v on Pin 9 which will be problematic to all [Adapters, Sync Solutions & Transcoders](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders) that DO NOT accept it's own separate power like USB-C!!! ⚠️**
+  - **⚠️ WARNING – DP to VGA DAC Compatibility:** The Cable Matters DisplayPort to VGA adapter (model 102026) is NOT compatible with VGA devices that rely on VGA Pin 9 for power. MAKE SURE THIS WILL WORK WITH YOUR DEVICE!!! [See more details](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Digital-to-Analog-(DAC)#-displayport-to-vga-dac--cable-matters-rtd21682166-model-102026). 
 - [CableDeconn](https://www.amazon.com/dp/B0192Y9XSE)
   - <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Cabledeconn.jpg" width="400"/>
 
