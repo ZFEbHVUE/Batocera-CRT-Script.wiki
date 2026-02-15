@@ -4,7 +4,7 @@ A quick guide to running **Batocera-CRT-Script** on the **Steam Deck** and outpu
 
 ## Hardware
 
-**⚠️ IMPORTANT:** You need a minimum **two-step adapter chain**:
+**🧠 IMPORTANT:** You need a minimum **two-step adapter chain**:
 1. **USB-C → Display Port adapter** (first step)
 2. **Display Port → VGA DAC** (second step)
 
@@ -16,7 +16,7 @@ A single USB-C → VGA adapter will **NOT** work. You must use both adapters in 
 
 USB-C to DisplayPort adapters use **DisplayPort Alternate Mode (DP Alt Mode)** to transmit video signals from the Steam Deck's USB-C port. These dedicated adapters provide a stable path for the low dot-clock timings required for CRT output. We made sure to recommend adapters that provided a USB-C Pass-Through port for charging your Steam Deck.
 
-**⚠️ IMPORTANT:** USB-C Pass-Through ports cannot be used to transfer USB data, however a non-Pass-Through port can and additionally be used with another hub to expand I/O ports.
+**⚠️ WARNING:** Docks with dual video outputs have been unsuccessful (such as [Steam Deck Docking Station](https://store.steampowered.com/steamdeckdock) & [M.2 Steam Deck Dock](https://www.amazon.com/dp/B0C2342FBB)). Additionally, USB-C Pass-Through ports cannot be used to transfer USB data, however a non-Pass-Through port can and additionally be used with another hub to expand I/O ports.
 
 **Note on DP Alt Mode:** While USB-C to DisplayPort adapters support DP Alt Mode and work well for CRT output, some USB-C hubs with DP Alt Mode may have issues passing stable low dot-clock paths required for CRT timings. For best results, use the recommended adapters we have provided.
 
@@ -26,6 +26,10 @@ USB-C to DisplayPort adapters use **DisplayPort Alternate Mode (DP Alt Mode)** t
 - [BolAAzuL Multiport Adapter Dock](https://www.amazon.com/dp/B0DK11DPCH)
   - <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/BolAAzuL.jpg" width="400"/>
   - USB 2.0 (Can be used with another USB hub for more ports)
+- [Cable Matters USB C Multiport](https://www.amazon.com/dp/B06Y5N3YCD)
+  - <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Cable_Matters_USB_Hub_Lite.png" width="400"/>
+  - x2 USB 2.0
+  - 1 GB Ethernet
 - [Cable Matters 8-in-1 Dock](https://www.amazon.com/dp/B0BNW5GT6K)
   - <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Cable_Matters_USB_Hub.jpg" width="400"/>
   - USB 3.2
@@ -35,14 +39,13 @@ USB-C to DisplayPort adapters use **DisplayPort Alternate Mode (DP Alt Mode)** t
   - microSD card reader
   - SD card reader
 
-⚠️ **Docks with dual video outputs have been unsuccessful** (such as [M.2 Steam Deck Dock](https://www.amazon.com/dp/B0C2342FBB)). The official [Steam Deck Docking Station](https://store.steampowered.com/steamdeckdock) has NOT been tested yet but would love to hear feedback if someone has one to test. **Purchase at your own risk.**
-
 ### ✅ **Display Port → VGA DACs**
 
 Must include **Realtek RTD2168/2166** chip which supports 15kHz CRT timings.
 
 - [Cable Matters](https://www.amazon.com/dp/B005H3Q56I)
   - <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Cable_Matters_DAC.jpg" width="400"/>
+  - **⚠️ WARNING: This device passes 3v on Pin 9 which will be problematic to all [Adapters, Sync Solutions & Transcoders](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders) that DO NOT accept it's own separate power like USB-C!!! ⚠️**
 - [CableDeconn](https://www.amazon.com/dp/B0192Y9XSE)
   - <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Cabledeconn.jpg" width="400"/>
 
