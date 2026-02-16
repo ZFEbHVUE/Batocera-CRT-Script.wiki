@@ -63,6 +63,9 @@ Example (path only — core name will vary):
 /userdata/system/configs/retroarch/config/<core_name>/240_no_mode_switch.cfg
 ```
 
+✅ Tip: You only need this step to ensure RetroArch generates the correct folder name and location.
+Once your *.switchres.ini override is in place (next section), you can delete the .cfg file if you don’t want RetroArch overrides affecting anything else in that folder.
+
 ---
 
 ## 🧷 Where the `.switchres.ini` Override MUST Go
