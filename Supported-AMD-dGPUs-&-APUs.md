@@ -207,6 +207,7 @@ amdgpu=false
 - Radeon RX 9070 XT
 
 ✅ Latest RDNA 4 dGPUs support interlace via DP
+⚠️ Support for these will be added in Batocera v44
 
 ---
 
