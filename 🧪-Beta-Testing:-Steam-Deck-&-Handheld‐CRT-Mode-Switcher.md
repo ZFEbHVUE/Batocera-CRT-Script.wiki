@@ -1,3 +1,11 @@
+## 🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨
+WE HAVE IDENTIFIED THAT BATOCERA V42 INTRODUCES SCREEN TEARING EXCLUSIVELY TO THE STEAM DECK SCREEN. IT WILL NOT HAPPEN ON THE CRT SCREEN.
+
+IT IS ADVISED TO DO YOUR INSTALLATION ON AN EXTERNAL DRIVE AND DUAL BOOT IF YOU'D LIKE TO TEST THIS. THIS WAY YOUR EXTERNAL DRIVE CAN JUST BE CRT EXCLUSIVE IF YOU WISH.
+
+HOWEVER THERE IS A FIX IN V43 WHICH REQUIRES ADDITIONAL STEPS IN THE BATOCERA-CRT-SCRIPT CALL. STAY TUNED FOR A FOLLOW UP VIDEO ONCE V43 IS OFFICIALLY RELEASED.
+🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨
+
 ## **⚠️ WARNING:** Work in progress while we are in Beta Testing phase. Check out the current [Pull Request](https://github.com/ZFEbHVUE/Batocera-CRT-Script/pull/390) for more details.
 
 A quick guide to running **Batocera-CRT-Script** on the **Steam Deck** and outputting analog video to a CRT. This guide covers hardware & software requirements, installation instructions and how to manage switching between portable handheld mode (using the Steam Deck's built-in screen) and CRT mode (outputting to an external CRT monitor).
