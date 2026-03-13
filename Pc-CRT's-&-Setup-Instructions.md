@@ -117,67 +117,6 @@ global.bezel.tattoo=0
 global.bezel_stretch=0
 global.hud=none
 ###################################################
-##  GROOVYMAME EMULATOR SETTINGS
-###################################################
-mame.bezel=none
-mame.bezel_stretch=0
-mame.core=mame
-mame.emulator=mame
-mame.bezel.tattoo=0
-mame.bgfxshaders=None
-mame.hud=none
-mame.switchres=1
-###################################################
-##  NEOGEO SYSTEM SETTINGS
-###################################################
-neogeo.bezel=none
-neogeo.bezel_stretch=0
-neogeo.core=mame
-neogeo.emulator=mame
-neogeo.bezel.tattoo=0
-neogeo.bgfxshaders=None
-neogeo.hud=none
-neogeo.switchres=1
-###################################################
-##  MAME EMULATOR SETTINGS
-##  APPLE2 / CAMPUTER LYNX / ACORN BBC/ELECTRON/ARCHIMEDE
-###################################################
-apple2.core=mame
-apple2.emulator=mame
-apple2.switchres=1
-bbc.core=mame
-bbc.emulator=mame
-bbc.switchres=1
-electron.core=mame
-electron.emulator=mame
-electron.switchres=1
-archimedes.core=mame
-archimedes.emulator=mame
-archimedes.switchres=1
-camplynx.core=mame
-camplynx.emulator=mame
-camplynx.switchres=1
-###################################################
-##  STANDALONE EMULATOR SETTINGS
-###################################################
-amiga500.core=A500
-amiga500.cpu_compatibility=exact
-amiga500.emulator=fsuae
-amiga500.video_allow_rotate=true
-amigacd32.core=CD32
-amigacd32.emulator=fsuae
-atarist.core=hatari
-atarist.emulator=hatari
-dos.core=dosbox
-dos.emulator=dosbox
-msx1.core=openmsx
-msx1.emulator=openmsx
-msx2.core=openmsx
-msx2.emulator=openmsx
-msx2+.core=openmsx
-flash.core=lightspark
-flash.emulator=lightspark
-msx2+.emulator=openmsx
 ```
 </details> 
 
