@@ -197,7 +197,7 @@ These are useful when your CRT or capture device only supports one of those inpu
 | Device | Signal | Notes |
 |--------|--------|-------|
 | **VGA → Composite / S-Video**<br>by **Antonio Villena** | VGA (RGBHV) → Composite / S-Video | [Product page](https://antoniovillena.com/product/vga-composite-s-video/). 🟢 **Best overall quality**. Uses **AD723 encoder** for superior composite sharpness.<br>⚠️ Be sure to choose the **version with sync combiner** if using RGBHV (VGA). |
-| **RGB VGA to NTSC S-Video / Composite**<br>by **linuxbot3000** | VGA (RGBHV) → Composite / S-Video | Available on [eBay](https://www.ebay.com/itm/174166352619). Uses **CXA2075 encoder**. Lower quality than Villena’s AD723-based model, but functional and reliable. |
+| **RGB VGA to NTSC S-Video / Composite**<br>by **linuxbot3000** | VGA (RGBHV) → Composite / S-Video | Available on [eBay](https://www.ebay.com/itm/174151197805). Uses **CXA2075 encoder**. Lower quality than Villena’s AD723-based model, but functional and reliable. |
 | **AxunWorks RGB to Composite & S-Video v2.0** | SCART (RGBS) → Composite / S-Video | [Product page](https://www.axunworks.com/product-p341706.html). Accepts SCART RGBS. Solid performer for consumer TVs needing legacy video inputs. |
 
 ---
