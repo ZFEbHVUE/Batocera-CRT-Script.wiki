@@ -4,6 +4,8 @@ A **DAC** (Digital-to-Analog Converter) is a device that converts **digital vide
 
 One commonly recommended DAC is the **CableDeconn DP to VGA adapter**, known to work reliably with AMD GPUs and APUs.
 
+⚠️ **Note:** Resolution switching is slightly slower than native VGA or DVI-I analog output.
+
 ---
 
 # 🧠 Recommended DACs for CRT Output
@@ -45,36 +47,57 @@ Another supported DAC for CRT use is the **Cable Matters DisplayPort to VGA adap
 - **Smaller footprint then the CableDeconn listed above**
 - **Exactly the same features as listed above**
 
+<img src="https://raw.githubusercontent.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/main/wiki_page/Cable_Matters_DAC.jpg" width="200" alt="Cable Matters DAC"/>
+
+<img src="https://raw.githubusercontent.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/main/wiki_page/Cable_Matters_dp_to_vga.jpg" width="200" alt="Cable Matters DP to VGA"/>
+
+<img src="https://raw.githubusercontent.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/main/wiki_page/Cable_Matters_dp_to_vga_closeup.jpg" width="400" alt="Cable Matters DP to VGA closeup"/>
+
 ⚠️ **Important – DP to VGA DAC Compatibility Warning**
 
-The **Cable Matters DisplayPort to VGA adapter (model 102026)** is **NOT compatible**
+The **Cable Matters DisplayPort to VGA adapter (model 102026)** is **not compatible out of the box**
 with VGA devices that rely on **VGA Pin 9 for power**.
 
 Measured output on VGA Pin 9:
+
 - Cable Matters DP→VGA: ~3.2 V
 - CableDeConn DP→VGA: ~5.0 V
 
 The **Antonio Villena VGA → Composite / S-Video transcoder**
 has **no external power input** and relies entirely on VGA Pin 9
-to power its AD723 encoder.
+to power its AD723 encoder with 5 V.
 
 As a result:
+
 - CableDeConn works correctly
 - Cable Matters causes unstable video, incorrect colors, or no composite/S-Video output
 
-This is a hardware power limitation and **cannot be fixed** with:
-- VGA splitters
-- Shorter cables
-- Different GPUs (Steam Deck, RX 7900 XT, etc.)
+#### Workaround: inject 5 V on Pin 9
 
-If you use a Pin-9-powered transcoder, **do not use the Cable Matters DP→VGA adapter**.
+If you want to keep using the Cable Matters DP→VGA adapter with a Pin-9-powered transcoder, you can **work around** the low Pin 9 voltage by **feeding 5 V to Pin 9 through a VGA breakout board** (or similar passthrough/breakout that lets you wire Pin 9 separately from the rest of the VGA path). We will provide 2 ways to easily go about this.
 
+### #1 VGA HDB15 Male to Female Breakout Board w/ USB-C wiring
 
-⚠️ **Note:** Resolution switching is slightly slower than native VGA or DVI-I analog output.
+- [VGA HDB15 3 Row Male to Female Breakout Board](https://www.amazon.com/Willwewon-Female-Serial-Extension-Connector/dp/B0DBXXV2BR) - See below that you will need to remove Pin 9 on one of the VGA sides.
+- [USB C to 2 Pin Bare Wire](https://www.amazon.com/dp/B0DLKR2KHQ) - On the breaker board wire 9(hot/red), 10(ground/black)
 
-<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Cable_Matters_DAC.jpg" width="200"/>
-<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Cable_Matters_dp_to_vga.jpg" width="200"/>
-<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Cable_Matters_dp_to_vga_closeup.jpg" width="400"/>
+<img src="https://raw.githubusercontent.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/main/wiki_page/5v-pin9-cable-matters-antonio.jpg" width="600" alt="Cable Matters and Antonio setup with Pin 9 workaround"/>
+
+<img src="https://raw.githubusercontent.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/main/wiki_page/5v-pin9-breakout-board.jpg" width="600" alt="VGA breakout board for 5 V on Pin 9"/>
+
+⚠️ **WARNING:** 5 volts will pass on both ends of the breakout board. **DO NOT SEND 5 V BACK TO YOUR DEVICE!!!** Pin 9 must be removed on the side of the breaker board that's connected to the Cable Matters DP→VGA adapter > Your device. 5 V should only be passing to your transcoder.
+
+<img src="https://raw.githubusercontent.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/main/wiki_page/5v-pin9-removed.jpg" width="400" alt="Pin 9 wiring detail"/>
+
+### #2 VGA HDB15 to Bare Wire End w/ DB15 Female Jack Port to Terminal Breakout Board
+
+- [VGA HDB15 to Bare Wire End w/ DB15 Female Jack Port](https://www.amazon.com/Willwewon-Female-Serial-Extension-Connector/dp/B0DBXXV2BR)
+- [TwinkleBay D-SUB DB15 Female 15Pin Jack Port to Terminal Breakout Board Connector](https://www.amazon.com/dp/B07F9QFMKN?ref=ppx_yo2ov_dt_b_fed_asin_title)
+- [USB C to 2 Pin Bare Wire](https://www.amazon.com/dp/B0DLKR2KHQ) - On the breaker board wire 9(hot/red), 10(ground/black)
+
+This solution requires you to wire each VGA wire into the breakout board. **YOU WILL NOT CONNECT 9 GREEN & 10 BLUE FROM THE VGA CABLE TO THE BREAKOUT BOARD. Instead connect USB C to 2 Pin Bare Wire**
+
+<img src="https://raw.githubusercontent.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/main/wiki_page/5v-pin9-bare-wire.jpg" width="600" alt="Pin 9 bare wire detail"/>
 
 ---
 
