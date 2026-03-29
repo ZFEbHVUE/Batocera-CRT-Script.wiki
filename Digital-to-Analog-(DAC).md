@@ -79,13 +79,13 @@ If you want to keep using the Cable Matters DP→VGA adapter with a Pin-9-powere
 ### #1 VGA HDB15 Male to Female Breakout Board w/ USB-C wiring
 
 - [VGA HDB15 3 Row Male to Female Breakout Board](https://www.amazon.com/Willwewon-Female-Serial-Extension-Connector/dp/B0DBXXV2BR) - See below that you will need to remove Pin 9 on one of the VGA sides.
-- [USB C to 2 Pin Bare Wire](https://www.amazon.com/dp/B0DLKR2KHQ) - On the breaker board wire 9(hot/red), 10(ground/black)
+- [USB C to 2 Pin Bare Wire](https://www.amazon.com/dp/B0DLKR2KHQ) - On the breakout board wire 9(hot/red), 10(ground/black)
 
 <img src="https://raw.githubusercontent.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/main/wiki_page/5v-pin9-cable-matters-antonio.jpg" width="600" alt="Cable Matters and Antonio setup with Pin 9 workaround"/>
 
 <img src="https://raw.githubusercontent.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/main/wiki_page/5v-pin9-breakout-board.jpg" width="600" alt="VGA breakout board for 5 V on Pin 9"/>
 
-⚠️ **WARNING:** 5 volts will pass on both ends of the breakout board. **DO NOT SEND 5 V BACK TO YOUR DEVICE!!!** Pin 9 must be removed on the side of the breaker board that's connected to the Cable Matters DP→VGA adapter > Your device. 5 V should only be passing to your transcoder.
+⚠️ **WARNING:** 5 volts will pass on both ends of the breakout board. **DO NOT SEND 5 V BACK TO YOUR DEVICE!!!** Pin 9 must be removed on the side that's connected to the Cable Matters DP→VGA adapter > Your device. 5 V should only be passing to your transcoder.
 
 <img src="https://raw.githubusercontent.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/main/wiki_page/5v-pin9-removed.jpg" width="400" alt="Pin 9 wiring detail"/>
 
