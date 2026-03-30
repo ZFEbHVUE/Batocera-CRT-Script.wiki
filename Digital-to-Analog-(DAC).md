@@ -87,7 +87,7 @@ Requires a pin to be removed directly on the breakout board.
 
 <img src="https://raw.githubusercontent.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/main/wiki_page/5v-pin9-breakout-board.jpg" width="600" alt="VGA breakout board for 5 V on Pin 9"/>
 
-⚠️ **WARNING:** 5 volts will pass on both ends of the breakout board. **DO NOT SEND 5 V BACK TO YOUR DEVICE!!!** Pin 9 must be removed on the side that's connected to the Cable Matters DP→VGA adapter > Your device. 5 V should only be passing to your transcoder.
+⚠️ **WARNING:** 5 volts will pass on both ends of the breakout board. **DO NOT SEND 5 V BACK TO YOUR DEVICE!!!** Breakout board Pin 9 must be removed on the side that's connected to the Cable Matters DP→VGA adapter > Your device. 5 V should only be passing to your transcoder.
 
 <img src="https://raw.githubusercontent.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/main/wiki_page/5v-pin9-removed.jpg" width="400" alt="Pin 9 wiring detail"/>
 
