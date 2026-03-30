@@ -78,6 +78,8 @@ If you want to keep using the Cable Matters DP→VGA adapter with a Pin-9-powere
 
 ### #1 VGA HDB15 Male to Female Breakout Board w/ USB-C wiring
 
+Requires a pin to be removed directly on the breakout board.
+
 - [VGA HDB15 3 Row Male to Female Breakout Board](https://www.amazon.com/Willwewon-Female-Serial-Extension-Connector/dp/B0DBXXV2BR) - See below that you will need to remove Pin 9 on one of the VGA sides.
 - [USB C to 2 Pin Bare Wire](https://www.amazon.com/dp/B0DLKR2KHQ) - On the breakout board wire 9(hot/red), 10(ground/black)
 
@@ -91,13 +93,13 @@ If you want to keep using the Cable Matters DP→VGA adapter with a Pin-9-powere
 
 ### #2 VGA HDB15 to Bare Wire End w/ DB15 Female Jack Port to Terminal Breakout Board
 
+Requires you to wire each VGA wire into the breakout board. Does not need a pin removed.
+
 - [VGA HDB15 to Bare Wire End w/ DB15 Female Jack Port](https://www.amazon.com/Willwewon-Female-Serial-Extension-Connector/dp/B0DBXXV2BR)
 - [TwinkleBay D-SUB DB15 Female 15Pin Jack Port to Terminal Breakout Board Connector](https://www.amazon.com/dp/B07F9QFMKN?ref=ppx_yo2ov_dt_b_fed_asin_title)
-- [USB C to 2 Pin Bare Wire](https://www.amazon.com/dp/B0DLKR2KHQ) - On the breaker board wire 9(hot/red), 10(ground/black)
+- [USB C to 2 Pin Bare Wire](https://www.amazon.com/dp/B0DLKR2KHQ)
 
-This solution requires you to wire each VGA wire into the breakout board.
-
-**YOU WILL NOT CONNECT 9 GREEN & 10 BLUE FROM THE VGA CABLE TO THE BREAKOUT BOARD. Instead connect USB C to 2 Pin Bare Wire**
+**You will not connect 9 Green & 10 blue from the VGA cable to the breakout board. Instead connect USB C to 2 Pin Bare Wire 9(hot/red), 10(ground/black)**
 
 <img src="https://raw.githubusercontent.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/main/wiki_page/5v-pin9-bare-wire.jpg" width="600" alt="Pin 9 bare wire detail"/>
 
