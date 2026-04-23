@@ -158,14 +158,15 @@ Status: Works. Slight resolution-switch delay (typical of DP/USB-C DACs).
   - Press enter a few times until you are asked if you want to extract the `batocera-x86_64-43-2026XXXX.img.gz` file we put in `/userdata/`. Say yes.
   - It may take 1 full minute to extract so be patient. This will extract all the necessary files in order for the Batocera-CRT-Script to work.
   - Once completed it will ask if you'd like to keep or trash `batocera-x86_64-43-2026XXXX.img.gz` to save room on your hard drive.
-  - You will then be prompted to that a shutdown is required.
+  - You will then be prompted that a shutdown is required.
   - Shutting down may take up to 30 seconds. This is known with the Steam Deck and Batocera so get used to it.
 6. PHASE 2 - Install Batocera-CRT-Script
   - Follow the onscreen instructions and when asked to pick DP-1 as your Detected Output. Do not pick eDP-1 because that is your Steam Decks embedded display.
-  - 
+  - Follow the rest of the onscreen instructions.
+  - You will then be prompted that a shutdown is required.
+  - Shutting down may take up to 30 seconds. This is known with the Steam Deck and Batocera so get used to it.
+  - Finally power on your Steam Deck. Wait 30 seconds and then tur on your CRT Monitor.
   
-
-Finally reboot to CRT Mode.
 ### Step 4: Configure HD/CRT Mode Switcher for Steam Deck
 
 After CRT Script installation, follow the **[HD/CRT Mode Switcher Guide](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/%F0%9F%A7%AA-Beta-Testing:-HD-CRT-Mode-Switcher)** to set up and use the mode switcher. 
