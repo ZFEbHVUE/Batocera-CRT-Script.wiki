@@ -31,11 +31,10 @@ A quick guide to running **Batocera-CRT-Script** on the **Steam Deck** and outpu
 
 USB-C to DisplayPort adapters use **DisplayPort Alternate Mode (DP Alt Mode)** to transmit video signals from the Steam Deck's USB-C port. These dedicated adapters provide a stable path for the low dot-clock timings required for CRT output. We made sure to recommend adapters that provided a USB-C Pass-Through port for charging your Steam Deck.
 
+While USB-C to DisplayPort adapters support DP Alt Mode and work well for CRT output, some USB-C hubs with DP Alt Mode may have issues passing stable low dot-clock paths required for CRT timings. For best results, use the recommended adapters we have provided.
+
 > [!CAUTION]
 > Docks with dual video outputs have been unsuccessful (such as [Steam Deck Docking Station](https://store.steampowered.com/steamdeckdock) & [M.2 Steam Deck Dock](https://www.amazon.com/dp/B0C2342FBB)). Additionally, USB-C Pass-Through ports cannot be used to transfer USB data, however a non-Pass-Through port can and additionally be used with another hub to expand I/O ports.
-
-> [!TIP]
-> While USB-C to DisplayPort adapters support DP Alt Mode and work well for CRT output, some USB-C hubs with DP Alt Mode may have issues passing stable low dot-clock paths required for CRT timings. For best results, use the recommended adapters we have provided.
 
 - [StarTech.com - CDP2DP14UCPB](https://www.amazon.com/dp/B084DW7MJ2)
   - <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/startech_usbc_dp.jpg" width="400"/>
