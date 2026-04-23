@@ -1,38 +1,19 @@
-## **⚠️ WARNING:** Work in progress while we are in Beta Testing phase. Check out the current [Pull Request](https://github.com/ZFEbHVUE/Batocera-CRT-Script/pull/390) for more details.
-
 <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/hd_crt_switcher_image.png" />
 
-## ⚠️ **CRITICAL DISCLAIMER** ⚠️
-
-**USE THIS TOOL AT YOUR OWN RISK. WE ARE NOT RESPONSIBLE FOR DAMAGE TO YOUR EQUIPMENT.**
-
-**CRT MONITOR SAFETY:**
-- **A CRT MONITOR MUST NEVER BE TURNED ON DURING HD MODE!**
-- **HIGH FREQUENCIES DURING HD MODE CAN PERMANENTLY DAMAGE YOUR CRT MONITOR!**
-- **ONLY TURN ON YOUR CRT MONITOR WHEN IN CRT MODE AND AFTER BATOCERA HAS FULLY BOOTED.**
-- **KNOW YOUR GEAR.**
-
----
-
-## ⚠️ **IMPORTANT: Fresh Install Recommended** ⚠️
-
-**It is highly recommended to test the HD/CRT Mode Switcher on a standalone fresh install of Batocera v42.**
-
-Download Batocera v42: [https://batocera.org/download](https://batocera.org/download)
-
-Testing on a fresh installation helps ensure:
-- Clean state without conflicting configurations
-- Accurate reproduction of any issues
-- Easier troubleshooting if problems occur
-- Better isolation of Mode Switcher-specific behavior
-
-**If you have more than 1 hard drive with Batocera in your PC, boot partitions may clash causing your video output to not work as expected. Especially if you have an M.2 installed and trying to test Mode Switcher with a separate SATA drive. Rule of thumb is to only have a single drive installed.**
+> [!CAUTION]
+> **USE THIS TOOL AT YOUR OWN RISK. WE ARE NOT RESPONSIBLE FOR DAMAGE TO YOUR EQUIPMENT.**
+>
+> **CRT MONITOR SAFETY:**
+> - **A CRT MONITOR MUST NEVER BE TURNED ON DURING HD MODE!**
+> - **HIGH FREQUENCIES DURING HD MODE CAN PERMANENTLY DAMAGE YOUR CRT MONITOR!**
+> - **ONLY TURN ON YOUR CRT MONITOR WHEN IN CRT MODE AND AFTER BATOCERA HAS FULLY BOOTED.**
+> - **KNOW YOUR GEAR.**
 
 ---
 
 ## What is the HD/CRT Mode Switcher?
 
-The **HD/CRT Mode Switcher** is a beta feature that allows you to seamlessly switch between two display configurations:
+The **HD/CRT Mode Switcher** is a beta feature that allows you to seamlessly switch between two display configurations
 
 - **HD Mode**: Standard Batocera configuration for modern displays (HDMI, DisplayPort, etc.)
 - **CRT Mode**: CRT Script configuration for 15/25/31kHz CRT monitors
@@ -60,16 +41,14 @@ The Mode Switcher manages:
 
 ## Prerequisites
 
-1. **Batocera v42+** installed and running
-2. **CRT Script installed** (Mode Switcher is only available after **"BETA" Batocera-CRT-Script installation**)
-3. **SSH access** enabled on your Batocera system
-4. **At least 2 video outputs connected** - **REQUIRED**
-   - **Important:** A single output cannot be shared as both HD and CRT outputs at the same time
-   - You must have at least 2 separate video outputs (e.g., DP-1 for HD, DP-2 for CRT)
-   - Each mode requires its own dedicated output
-5. **Dual display setup** (one HD display + one CRT monitor) - not required for handhelds like Steam Deck since HD Display is the device monitor.
+1. **Batocera v43+** installed and running
+2. **CRT Script installed**
+4. **SSH access** enabled on your Batocera system
+5. **At least 2 video outputs connected** - **REQUIRED**
+  - A single port can be shared as both HD and CRT outputs but you will need a hardware switcher. Here's a [Display Port](https://www.amazon.com/dp/B0CMQD7T7T) one for example. 
+6. **Dual display setup** (one HD display + one CRT monitor) - not required for handheld systems like Steam Deck since the handheld screen is the HD Display
    - Note: Even if you only have one physical display showing at a time, you still need 2 outputs configured
-6. **Input device** for navigating the Mode Switcher UI:
+7. **Input device** for navigating the Mode Switcher UI:
    - **Keyboard** - Arrow keys, Enter, Esc/Tab for navigation
    - **Controller** - Controller buttons are mapped to keyboard keys
 
@@ -77,38 +56,16 @@ The Mode Switcher manages:
 
 ## Installation
 
-### Step 1: Download the **BETA Batocera-CRT-Script** File
-
-1. Download [Batocera-CRT-Script.zip](https://drive.google.com/file/d/13d0fZDr8r-oeTjfK93C7PYjk0uUdqmwI/view?usp=sharing)
-2. Extract `Batocera-CRT-Script.zip` into a temporary folder on your PC
-
-### Step 2: Transfer Files to Batocera & Install/Run Batocera-CRT-Script
-
-Access Batocera over your network:  
-📎 [Batocera Network File Transfer Guide](https://wiki.batocera.org/add_games_bios?s%5B%5D=transfer#add_games_bios_files_to_batocera)
-
-Drag and drop the extracted `Batocera-CRT-Script` folder into `/userdata/system`  
-*(Via SMB, you're already in `/userdata`)*
-
-The folder structure should be: `/userdata/system/Batocera-CRT-Script/`
-
-Connect via SSH:
-📎 [Batocera SSH Guide](https://wiki.batocera.org/access_the_batocera_via_ssh)
-
-In SSH terminal, run the following:
-
-`cd /userdata/system/Batocera-CRT-Script/Batocera_ALLINONE && chmod 755 Batocera-CRT-Script-v42.sh && ./Batocera-CRT-Script-v42.sh`
-
-You'll be greeted with a welcome message.
-Press Enter and follow the onscreen instructions.
-
-Finally reboot to CRT Mode.
+The **HD/CRT Mode Switcher** is automatically installed when you run the **Batocera v43 CRT Script installation**. After installation completes and you reboot, the Mode Switcher will be available in EmulationStation's CRT tools menu.
 
 ---
 
 ## Running the Mode Switcher
 
 After installation, the Mode Switcher will be available in EmulationStation's CRT tools menu.
+
+In EmulationStation, navigate to:
+- **CRT TOOLS** → **HD/CRT Mode Switcher**
 
 ---
 
@@ -151,7 +108,6 @@ The Mode Switcher will detect all available video outputs and ask you to select 
 
 The dialog displays three columns of information for each detected output:
 
-
 - **DETECTED OUTPUT**: Lists the unique identifiers for video output ports that the system has detected. These are the names of the physical or logical display connectors available on your hardware.
   - Examples: `DP-1` (DisplayPort 1), `DP-2` (DisplayPort 2), `HDMI-1` (HDMI 1), `HDMI-2` (HDMI 2), `DVI-I-1` (DVI-I 1), `eDP-1` (embedded DisplayPort 1)
 
@@ -164,11 +120,6 @@ The dialog displays three columns of information for each detected output:
   - `[CURRENT CRT]` - Output is currently configured for CRT Mode
   - `[SELECTED FOR HD]` - Output has been selected for HD Mode (during current session)
   - `[SELECTED FOR CRT]` - Output has been selected for CRT Mode (during current session)
-
-**⚠️ CRITICAL REQUIREMENT:**
-- **A single output cannot be shared as both HD and CRT outputs at the same time**
-- **You must have at least 2 separate video outputs connected** (e.g., DP-1 for HD Mode, DP-2 for CRT Mode)
-- Each mode requires its own dedicated output - you cannot use the same output for both modes
 
 **What to expect:**
 - Outputs are marked with `[CURRENT HD]` or `[CURRENT CRT]` if they're already configured
@@ -183,11 +134,17 @@ The dialog displays three columns of information for each detected output:
 - **Ensure you select different outputs for HD Mode and CRT Mode** - they cannot share the same output
 - If outputs have changed (cables connected/disconnected), use the **RESCAN** option to refresh the output list
 
+> [!TIP]
+> Configuration from EmulationStation is always preserved and respected. If you've already set VIDEO OUTPUT and VIDEO MODE in System Settings, the Mode Switcher won't ask again.
+
 #### 3. Boot Resolution Selection (CRT Mode Only)
 
 <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/mode_selector_output_setup_boot.png" />
 
 **Note:** This step will only appear if you have **not** configured VIDEO OUTPUT and VIDEO MODE in **ES MAIN MENU → SYSTEM SETTINGS**. If these are already configured, this step is skipped and your existing settings will be used.
+
+> [!TIP]
+> Boot resolutions are pre-configured safe modes. Only resolutions prefixed with `Boot_` are shown to ensure your CRT can display them safely during startup.
 
 When switching **to CRT Mode** and VIDEO MODE is not configured, you'll be asked to select a boot resolution from your `videomodes.conf` file.
 
@@ -197,6 +154,9 @@ When switching **to CRT Mode** and VIDEO MODE is not configured, you'll be asked
 - Select the resolution that matches your CRT's capabilities
 
 **Note:** If switching to HD Mode, this step is skipped (HD Mode uses standard HD resolutions).
+
+> [!NOTE]
+> During boot resolution selection, you're choosing the initial video mode before Batocera fully starts. Select a mode your CRT is known to support reliably.
 
 #### 4. Confirmation Dialog
 
@@ -244,6 +204,9 @@ Only turn on your monitor AFTER CRT Mode has been initialized and AFTER Batocera
 ```
 
 **⚠️ READ THESE WARNINGS CAREFULLY ⚠️**
+
+> [!IMPORTANT]
+> Safety warnings about CRT monitor power management are critical. Always follow the instructions on monitor timing in the dialogs when switching modes.
 
 #### 6. Processing
 
@@ -327,7 +290,6 @@ The system will automatically reboot. After reboot, you should see your display 
 9. **After Batocera fully boots**, turn on CRT monitor
 10. Verify CRT display works
 11. Verify all CRT tools appear in EmulationStation menu
-
 
 #### Test 4: Round-Trip Switch
 1. HD → CRT → HD
@@ -425,12 +387,13 @@ To enable Game Carousel theme settings go to `MAIN MENU > USER INTERFACE SETTING
 
 ### Issue: Mode Switcher Not Found
 
-**Symptoms:** Script not found or permission denied
+**Symptoms:** Mode Switcher doesn't appear in CRT tools menu
 
 **Solutions:**
-1. Verify files are in correct location: `/userdata/system/Batocera-CRT-Script/`
-2. Check file permissions: `chmod 755 mode_switcher.sh`
-3. Verify CRT Script is installed first
+1. Verify CRT Script installation completed successfully
+2. Check if files are in correct location: `/userdata/system/Batocera-CRT-Script/`
+3. Verify Mode Switcher script exists: `ls -la /userdata/system/Batocera-CRT-Script/`
+4. Restart EmulationStation: `systemctl restart emulationstation`
 
 ### Issue: Black Screen After Switch
 
@@ -496,6 +459,14 @@ To enable Game Carousel theme settings go to `MAIN MENU > USER INTERFACE SETTING
 
 **Symptoms:** Only one video output detected, or trying to use same output for both modes
 
+> [!CAUTION]
+> - **CRITICAL:** A single output cannot be shared as both HD and CRT outputs at the same time
+> - **You must have at least 2 separate video outputs connected** to use the Mode Switcher
+> - Connect additional displays/outputs to your GPU/APU
+> - Verify outputs are detected: `ls /sys/class/drm/card*-*/status`
+> - If you only have one physical display, you still need 2 outputs configured (one for HD Mode, one for CRT Mode)
+> - The Mode Switcher requires separate outputs for each mode - they cannot share the same output
+
 **Solutions:**
 1. **CRITICAL:** A single output cannot be shared as both HD and CRT outputs at the same time
 2. **You must have at least 2 separate video outputs connected** to use the Mode Switcher
@@ -524,7 +495,6 @@ If you encounter bugs or issues during beta testing:
    - Display outputs available
    - Current mode before issue
    - Target mode attempted
-
 
 ---
 
