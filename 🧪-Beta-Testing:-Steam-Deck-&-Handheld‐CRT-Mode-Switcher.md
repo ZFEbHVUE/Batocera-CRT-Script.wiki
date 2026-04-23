@@ -5,6 +5,11 @@
 
 A quick guide to running **Batocera-CRT-Script** on the **Steam Deck** and outputting analog video to a CRT. This guide covers hardware & software requirements including the Zen3 + x86_64 Dual boot installation and how to manage switching between portable handheld mode (using the Steam Deck's built-in screen) and CRT mode (outputting to an external CRT monitor).
 
+> [!IMPORTANT]
+> Zen3 + x86_64 Dual Boot is meant for those who wish to take advantage of switching
+> between portable handheld and CRT mode. If you plan on using the Steam Deck to
+> to display on a CRT exclusively, then skip to INSTALLING BATOCERA X84_64 (TBD). 
+
 <!-- **Tutorial Video: Steam Deck on a CRT (YouTube)** -->
 <!-- YouTube with thumbnail (clickable) -->
 <!-- <a href="https://youtu.be/2d-T669848g" target="_blank"> -->
