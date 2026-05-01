@@ -177,7 +177,44 @@ After CRT Script installation, follow the **[HD/CRT Mode Switcher Guide](https:/
 
 When configuring the Mode Switcher, select **eDP-1** for HD Mode and **DP-1** for CRT Mode.
 
----
+💪🏼 **EXTRA: Steam Deck: Button combo to HD Mode (blind switch)**
+
+On **Steam Deck** only, the CRT Script can offer an **optional path back to HD Mode using a physical button chord** (wired up through **Triggerhappy** / `multimedia_keys.conf`), so you do not have to open EmulationStation on the CRT when you cannot see the UI.
+
+**Why this exists**
+
+If the Deck boots in **CRT Mode** while you are **away from a CRT**, the built-in panel can stay **black**: CRT timings are not a usable signal for that LCD. The normal **HD/CRT Mode Switcher** is a **dialog-driven** tool and needs a working display, so without **SSH** or a CRT attached you could be stuck. This feature adds a **blind, controller-only** escape hatch: the watcher can see the chord soon after boot, and the script switches using **HD settings you already saved** the last time you used the switcher, with **rumble** so you know the reboot is coming even when you cannot see the screen.
+
+**When it applies**
+
+- **Hardware:** Steam Deck (handheld screen counts as the HD display; same dual-output idea as elsewhere in this guide).
+- **Service:** The blind switch only works if **`crt_mode_switch_watcher`** is installed and **enabled** with the rest of the v43 CRT Script media-keys deploy (same installer pass that ships the watcher and `crt-mode-switch-combo`).
+- **One-time setup through the switcher:** This combo is only meaningful after you have already used the **HD/CRT Mode Switcher** at least once in both directions: **CRT Mode → HD Mode**, then **HD Mode → CRT Mode** again. That round trip creates and validates the HD-side backups the blind script expects. If you have never completed that cycle, stick to **CRT TOOLS → HD/CRT Mode Switcher** for switching to HD.
+
+**How to do it (button combo)**
+
+Hold **all four** of these Deck controls **at the same time** for about **5 seconds** (keep them held; do not tap; It does not matter which order you press, the moment they are all held down it will start the count):
+
+| Role in script | Typical Deck hardware |
+|----------------|----------------------|
+| **SELECT** | **View** button (above the left analog stick) |
+| **START** | **Menu** button (above the right analog stick) |
+| **L1** | Left shoulder |
+| **L2** | Left trigger |
+
+In **`evtest`**, these map to **`BTN_SELECT`**, **`BTN_START`**, **`BTN_TL`**, **`BTN_TL2`**. If your unit names differ, use `evtest` on the Deck gamepad node to confirm all four codes exist before relying on this in the field.
+
+**How it feels**
+
+- After the hold, the combo script takes a lock and waits; you should feel **haptic rumble** on the Deck **right before** the system shuts down for reboot into HD Mode. The rumble is a deliberate “you are about to shutdown” cue; if rumble is unavailable on your node, the script still proceeds after the hold.
+
+**Safety**
+
+- Same CRT rules as the rest of this page: **turn the CRT off before HD Mode and BIOS**, and do not power it on again until you are back in CRT Mode after a full Batocera boot.
+
+**Configuration**
+
+- The chord is **fixed in code** (`crt-mode-switch-watcher.py`, constant chord set). It is **not** edited inside EmulationStation. Advanced users can change the script and redeploy; wrong codes will make the chord a no-op until fixed.
 
 ## Reporting Issues
 
