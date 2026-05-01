@@ -141,7 +141,7 @@ This DACs is **only intended for use with supported AMD systems that lack native
 - ❌ You assume passive DisplayPort-to-VGA adapters will work with Nvidia — they won't!
 
 For more background, see:  
-➡️ [Analog to Digital (DAC)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Analog-to-digital-(DAC))
+➡️ [Digital to Analog (DAC)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Digital-to-Analog-(DAC))
 
 ---
 
