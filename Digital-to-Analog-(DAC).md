@@ -53,14 +53,34 @@ Another supported DAC for CRT use is the **Cable Matters DisplayPort to VGA adap
 
 <img src="https://raw.githubusercontent.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/main/wiki_page/Cable_Matters_dp_to_vga_closeup.jpg" width="400" alt="Cable Matters DP to VGA closeup"/>
 
+## 🟢 DisplayPort to VGA DAC – biaze (RTD2166) **Model: ZH277**
+
+Another supported DAC for CRT use is the **biaze DisplayPort to VGA adapter**, which also uses the same **Realtek RTD2166**.
+
+### ✅ Key Features
+- **Realtek RTD2166**
+- **Smaller footprint then the CableDeconn**
+- **Exactly the same features as the Cable Matters listed above**
+
+<img src="https://raw.githubusercontent.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/main/wiki_page/biaze_Realtek_RTD2166_DAC_1.jpg" width="200" alt="Cable Matters DAC"/>
+
+<img src="https://raw.githubusercontent.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/main/wiki_page/biaze_Realtek_RTD2166_DAC_2.jpg" width="200" alt="Cable Matters DP to VGA"/>
+
+<img src="https://raw.githubusercontent.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/main/wiki_page/biaze_Realtek_RTD2166_DAC_3.jpg" width="400" alt="Cable Matters DP to VGA closeup"/>
+
+
+---
+
+
 ⚠️ **Important – DP to VGA DAC Compatibility Warning**
 
-The **Cable Matters DisplayPort to VGA adapter (model 102026)** is **not compatible out of the box**
+The **Cable Matters DisplayPort to VGA adapter (model 102026)** & **DisplayPort to VGA DAC – biaze (RTD2166) Model: ZH277** are **not compatible out of the box**
 with VGA devices that rely on **VGA Pin 9 for power**.
 
 Measured output on VGA Pin 9:
 
 - Cable Matters DP→VGA: ~3.2 V
+- biaze DP→VGA: ~3.19 V
 - CableDeConn DP→VGA: ~5.0 V
 
 The **Antonio Villena VGA → Composite / S-Video transcoder**
@@ -70,7 +90,7 @@ to power its AD723 encoder with 5 V.
 As a result:
 
 - CableDeConn works correctly
-- Cable Matters causes unstable video, incorrect colors, or no composite/S-Video output
+- Cable Matters/biaze causes unstable video, incorrect colors, or no composite/S-Video output
 
 #### Workaround: inject 5 V on Pin 9
 
@@ -115,10 +135,10 @@ This DACs is **only intended for use with supported AMD systems that lack native
   ➡️ [Supported dGPUs & APUs](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Supported-dGPUs-&-APUs)
 
 ### ❌ Do NOT use These DACs if:
-- ❌ You are using **NVIDIA GPUs** (including Maxwell 1.0/2.0) — analog output via DisplayPort is **not supported** in Linux
+- ❌ You are using **NVIDIA GPUs** (Maxwell 1.0/2.0) — analog output via DisplayPort is **not supported** in Linux
   ➡️ [Supported NVIDIA Maxwell Cards (Proprietary Driver)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Supported-NVIDIA-Maxwell-Cards-(Proprietary-Driver))
 - ❌ You are using an **unsupported AMD GPU** or **only have HDMI outputs**
-- ❌ You assume passive DisplayPort-to-VGA adapters will work with Nvidia — they won't
+- ❌ You assume passive DisplayPort-to-VGA adapters will work with Nvidia — they won't!
 
 For more background, see:  
 ➡️ [Analog to Digital (DAC)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Analog-to-digital-(DAC))
