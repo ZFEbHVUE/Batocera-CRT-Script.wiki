@@ -109,7 +109,7 @@ Status: Works. Slight resolution-switch delay (typical of DP/USB-C DACs).
 >
 > Both the official Zen3 and x86_64 Beta pages update frequent and will always have the latest butterfly build.
 
-1. Go to **[Zen3 Beta](https://drive.google.com/drive/folders/1I_fp1vYpZege0mbklHtKL6bKLU3Jps-7)** & **[x86_64 Beta](https://drive.google.com/drive/folders/1l1CYcgIpGf6NwAb1z_AWIQXJQJAyPtsC)**
+1. Go to **[Zen3 Beta](https://mirrors.o2switch.fr/batocera/x86-64-v3/butterfly/last/)** & **[x86_64 Beta](https://mirrors.o2switch.fr/batocera/x86_64/butterfly/last/)**
     - Download the file that ends with `.img.gz` for both 
     - Optional: You can verify the MD5 checksum
 
