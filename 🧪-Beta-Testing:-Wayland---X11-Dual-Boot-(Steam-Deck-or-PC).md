@@ -5,9 +5,9 @@
 
 > [!IMPORTANT]
 > This wiki are for those who wish to utilize the HD/CRT Mode Switcher
-> CRT Tool application. For example being able to use a Steam Deck in
-> handheld mode on the go and on a CRT at home. Or your PC HD Monitor
-> or CRT Monitor
+> CRT Tool application. For example being able to use a Steam Deck on
+> the go in handheld mode but also a CRT at home. Or a PC HD Monitor
+> to CRT Monitor and back.
 >
 > If you are planning on only using a CRT and nothing else, YOU WILL
 > NOT INSTALL THE Zen3 BATOCERA IMAGE.
