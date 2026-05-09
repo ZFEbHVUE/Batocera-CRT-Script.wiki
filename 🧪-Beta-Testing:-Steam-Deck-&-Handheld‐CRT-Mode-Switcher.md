@@ -1,7 +1,7 @@
 ## Batocera v43 Dual Boot Beta Testing For Steam Deck HD/CRT Mode Switcher Support
 
 > [!CAUTION]
-> Batocera v43 is still in Beta and not reliable as your permanent build. The purpose of this wiki is to help inform the Batocera-CRT-Script devs if any issues arise. We appreciate all the help we can get to make sure we are bullet proof once v43 is offiically released. Please report bugs and unexpected behavior to [Discord: ##crt-x86_64](https://discord.com/invite/JXhfRTr) so they can be addressed. Thank you. 👾
+> Batocera v43 is finally out but the Batocera-CRT-Script is not. Now that we know there is a stable version we can now begin Beta Testing. The purpose of this wiki is to help inform the Batocera-CRT-Script devs if any issues arise. We appreciate all the help we can get to make sure we are bullet proof. Please report bugs and unexpected behavior to [Discord: ##crt-x86_64](https://discord.com/invite/JXhfRTr) so they can be addressed. Thank you. 👾
 
 A quick guide to running **Batocera-CRT-Script** on the **Steam Deck** and outputting analog video to a CRT. This guide covers hardware & software requirements including the **Zen3 + x86_64 Dual Boot Installation** and how to manage switching between portable handheld mode (using the Steam Deck's built-in display) and CRT mode (outputting to an external CRT monitor).
 
@@ -109,11 +109,12 @@ Status: Works. Slight resolution-switch delay (typical of DP/USB-C DACs).
 >
 > Both the official Zen3 and x86_64 Beta pages update frequent and will always have the latest butterfly build.
 
-1. Go to **[Zen3 Beta](https://mirrors.o2switch.fr/batocera/x86-64-v3/butterfly/last/)** & **[x86_64 Beta](https://mirrors.o2switch.fr/batocera/x86_64/butterfly/last/)**
-    - Download the file that ends with `.img.gz` for both 
-    - Optional: You can verify the MD5 checksum
+1. Go to **[Batocera Linux](https://batocera.org/download)** and download the following
+    - Desktop PC, Laptop, NUC and Intel-based Apple Computers
+    - Steamdeck
+      - Optional: You can verify the MD5 checksum for both
 
-2. For Dual Boot `batocera-zen3-x86-64-v3-43-2026XXXX.img.gz` will be the image you will flash onto your Steam Deck's hard drive. Flash the image by using your preferred app like [BalenaEtcher](https://etcher.balena.io/). `batocera-x86_64-43-2026XXXX.img.gz` will be used later during the Batocera-CRT-Script installation steps. For x86_64 Exclusive `batocera-x86_64-43-2026XXXX.img.gz` will be the image you will flash onto your Steam Deck's hard drive.
+2. For Dual Boot `batocera-zen3-x86-64-v3-43-20260430.img.gz` will be the image you will flash onto your Steam Deck's hard drive. Flash the image by using your preferred app like [BalenaEtcher](https://etcher.balena.io/). `batocera-x86_64-43-2026XXXX.img.gz` will be used later during the Batocera-CRT-Script installation steps. For x86_64 Exclusive `batocera-x86_64-43-2026XXXX.img.gz` will be the image you will flash onto your PC drive. Not recommended for Steam Deck.
 3. Install your drive onto the Steam Deck.
 4. Before powering it on make sure your USB-C Output to your CRT is unplugged. Failure to do so will cause your Steam Deck screen to be blacked out.
 
@@ -135,8 +136,8 @@ Status: Works. Slight resolution-switch delay (typical of DP/USB-C DACs).
   - 📎 [Batocera Network File Transfer Guide](https://wiki.batocera.org/add_games_bios?s%5B%5D=transfer#add_games_bios_files_to_batocera)
   - For **Zen3 + x86_64 Dual Boot Installation**
     - Drag and drop the extracted `Batocera-CRT-Script` folder into `/userdata/system`
-    - Drag and drop the `batocera-x86_64-43-2026XXXX.img.gz` file into `/userdata`
-      - The structure should be: `/userdata/system/Batocera-CRT-Script/` & `/userdata/batocera-x86_64-43-2026XXXX.img.gz`
+    - Drag and drop the `batocera-x86_64-43-20260430.img.gz` file into `/userdata`
+      - The structure should be: `/userdata/system/Batocera-CRT-Script/` & `/userdata/batocera-x86_64-43-20260430.img.gz`
   - For **x86_64 Exclusive**
     - Drag and drop the extracted `Batocera-CRT-Script` folder into `/userdata/system`
 
