@@ -32,7 +32,7 @@ A quick guide to running **Batocera-CRT-Script** v43 Beta
 
 2. Flash the image by using your preferred app like [BalenaEtcher](https://etcher.balena.io/).
 3. Install your drive into the PC.
-4. **Before powering it on make sure the output to your CRT is unplugged. Failure to do could cause your HD screen to be blacked out on boot.**
+4. **Before powering it on make sure the output to your CRT is unplugged. Failure to do so could cause your HD screen to be blacked out on boot.**
 
 ### Step 2: Disable Black Out Screen
 
