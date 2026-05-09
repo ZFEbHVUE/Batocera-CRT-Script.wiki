@@ -23,7 +23,7 @@ A quick guide to running **Batocera-CRT-Script** v43 Beta
 > **capabilities does not support. MAKE SURE YOU ARE INSTALLING THE CORRECT BUILD!!!**
 >
 > However if you plan on taking advantage of the HD/CRT Mode Switcher app, the new CRT-Script supports
-> running Zen3 on your HD Monitor or X11 on your CRT. See Steam Deck installation steps below. It
+> running Zen3 on your HD Monitor and X11 on your CRT (not at the same time). See Steam Deck installation steps below. It
 > will be similar.
 
 1. Go to **[Batocera Linux](https://batocera.org/download)** and download the following
