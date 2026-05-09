@@ -22,7 +22,7 @@ A quick guide to running **Batocera-CRT-Script** on both a **Steam Deck** or **P
 
 ## PC Hardware Requirements
 
-- See [github.com/ZFEbHVUE/Batocera-CRT-Script](https://github.com/ZFEbHVUE/Batocera-CRT-Script)
+See [github.com/ZFEbHVUE/Batocera-CRT-Script](https://github.com/ZFEbHVUE/Batocera-CRT-Script)
 
 ## Steam Deck Hardware Requirements
 
