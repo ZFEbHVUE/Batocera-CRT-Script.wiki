@@ -8,7 +8,7 @@ A quick guide to running **Batocera-CRT-Script** on the **Steam Deck** and outpu
 <!-- **Tutorial Video: Steam Deck on a CRT (YouTube)** -->
 <!-- YouTube with thumbnail (clickable) -->
 <!-- <a href="https://youtu.be/2d-T669848g" target="_blank"> -->
-  <img src="https://img.youtube.com/vi/2d-T669848g/maxresdefault.jpg" alt="Steam Deck CRT demo (YouTube)">
+<!-- <img src="https://img.youtube.com/vi/2d-T669848g/maxresdefault.jpg" alt="Steam Deck CRT demo (YouTube)">  -->
 <!-- </a> -->
 
 ## Hardware
