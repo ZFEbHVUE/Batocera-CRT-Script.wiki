@@ -10,7 +10,7 @@
 > to CRT Monitor and back.
 >
 > If you are planning on only using a CRT and nothing else, YOU WILL
-> NOT INSTALL THE Zen3 BATOCERA IMAGE.
+> NOT INSTALL THE Zen3 BATOCERA IMAGE. [Follow these steps instead.](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/%F0%9F%A7%AA-Beta-Testing:-v43-Batocera%E2%80%90CRT%E2%80%90Script).
 
 A quick guide to running **Batocera-CRT-Script** on both a **Steam Deck** or **PC** and outputting analog video to a CRT. This guide covers hardware & software requirements including the **Zen3 + x86_64 Dual Boot Installation** and how to manage switching between portable handheld mode (using the Steam Deck's built-in display) and CRT mode (outputting to an external CRT monitor).
 
