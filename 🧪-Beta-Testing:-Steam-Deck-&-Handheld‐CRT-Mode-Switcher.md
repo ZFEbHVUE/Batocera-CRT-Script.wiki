@@ -180,6 +180,8 @@ When configuring the Mode Switcher, select **eDP-1** for HD Mode and **DP-1** fo
 
 On **Steam Deck** only, the CRT Script can offer an **optional path back to HD Mode using a physical button chord** (wired up through **Triggerhappy** / `multimedia_keys.conf`), so you do not have to open EmulationStation on the CRT when you cannot see the UI.
 
+[See Screenshots of the UI to enable/disable](https://github.com/ZFEbHVUE/Batocera-CRT-Script/pull/413)
+
 **Why this exists**
 
 If the Deck boots in **CRT Mode** while you are **away from a CRT**, the built-in panel can stay **black**: CRT timings are not a usable signal for that LCD. The normal **HD/CRT Mode Switcher** is a **dialog-driven** tool and needs a working display, so without **SSH** or a CRT attached you could be stuck. This feature adds a **blind, controller-only** escape hatch: the watcher can see the chord soon after boot, and the script switches using **HD settings you already saved** the last time you used the switcher, with **rumble** so you know the reboot is coming even when you cannot see the screen.
