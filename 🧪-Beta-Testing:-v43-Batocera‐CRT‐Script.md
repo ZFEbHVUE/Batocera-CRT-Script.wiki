@@ -36,7 +36,7 @@ A quick guide to running **Batocera-CRT-Script** v43 Beta
 
 ### Step 2: Disable Black Out Screen
 
-1. Once Batocera has fully booted and your see the Emulation Station main page press `START` to go into MAIN MENU.
+1. Once Batocera has fully booted and you see Emulation Station, press `START` to go into MAIN MENU.
 2. Go to SYSTEM SETTINGS > VIDEO OUTPUT and assign it to your HD Output. You will see the screen black out and come back.
 3. Exit back to the Emulation Station main page and now you will be able to plug in the output to your CRT without the screen turning back.
 
