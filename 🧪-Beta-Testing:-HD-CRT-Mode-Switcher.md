@@ -94,13 +94,16 @@ The Mode Switcher will detect your current mode and show you the option to switc
 
 ### Step-by-Step Usage Flow
 
-#### 1. Select Target Mode
+#### 1. Video Output Selection
 
-Choose whether to switch to HD Mode or CRT Mode from the main menu.
+> [!NOTE]
+> You should already have CRT configs detected and set
+> if this is the first time launching the app after
+> initial CRT-Script install and boot.
+> Launching this app for the first time should just ask
+> **Select an output for HD Mode**.
 
-#### 2. Video Output Selection
-
-<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/mode_selector_output_setup_main.png" />
+<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/mode_selector_output_setup_hd.jpg" />
 
 The Mode Switcher will detect all available video outputs and ask you to select one for the target mode.
 
@@ -137,7 +140,7 @@ The dialog displays three columns of information for each detected output:
 > [!TIP]
 > Configuration from EmulationStation is always preserved and respected. If you've already set VIDEO OUTPUT and VIDEO MODE in System Settings, the Mode Switcher won't ask again.
 
-#### 3. Boot Resolution Selection (CRT Mode Only)
+#### 2. Boot Resolution Selection (CRT Mode Only if not already set)
 
 <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/mode_selector_output_setup_boot.png" />
 
@@ -158,9 +161,9 @@ When switching **to CRT Mode** and VIDEO MODE is not configured, you'll be asked
 > [!NOTE]
 > During boot resolution selection, you're choosing the initial video mode before Batocera fully starts. Select a mode your CRT is known to support reliably.
 
-#### 4. Confirmation Dialog
+#### 3. Confirmation Dialog
 
-<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/mode_selector_output_setup_confirm.png" />
+<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/mode_selector_output_setup_current_config.jpg" />
 
 You'll be asked to confirm the mode switch:
 
@@ -173,7 +176,7 @@ This will modify system files and require a reboot.
 - Select **PROCEED** to continue
 - Select **CANCEL** to abort
 
-#### 5. Safety Disclaimer
+#### 4. Safety Disclaimer
 
 **When switching TO CRT Mode:**
 ```
@@ -208,7 +211,7 @@ Only turn on your monitor AFTER CRT Mode has been initialized and AFTER Batocera
 > [!IMPORTANT]
 > Safety warnings about CRT monitor power management are critical. Always follow the instructions on monitor timing in the dialogs when switching modes.
 
-#### 6. Processing
+#### 5. Processing
 
 The Mode Switcher will:
 - Backup your current mode configuration
@@ -218,7 +221,7 @@ The Mode Switcher will:
 
 You'll see progress messages during this process.
 
-#### 7. Success Message
+#### 6. Success Message
 
 After successful switching, you'll see a completion message:
 
@@ -240,11 +243,51 @@ Successfully saved HD Mode configs
 System will reboot now...
 ```
 
-#### 8. Reboot
+#### 7. Reboot or Power Down
 
-The system will automatically reboot. After reboot, you should see your display on the selected output.
+The system will automatically reboot or power down depending if you are X11 or Wayland + X11. After reboot or new power cycle, you should see your display on the selected output.
 
 ---
+
+#### OPTIONAL Blind Switch Watcher
+
+On **Steam Deck** only, the CRT Script can offer an **optional path back to HD Mode using a physical button chord** (wired up through **Triggerhappy** / `multimedia_keys.conf`), so you do not have to open EmulationStation on the CRT when you cannot see the UI.
+
+<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/mode_selector_blind_watcher_setup.png" />
+
+**Why this exists**
+
+If the Deck boots in **CRT Mode** while you are **away from a CRT**, the built-in panel can stay **black**: CRT timings are not a usable signal for that LCD. The normal **HD/CRT Mode Switcher** is a **dialog-driven** tool and needs a working display, so without **SSH** or a CRT attached you could be stuck. This feature adds a **blind, controller-only** escape hatch: the watcher can see the chord soon after boot, and the script switches using **HD settings you already saved** the last time you used the switcher, with **rumble** so you know the reboot is coming even when you cannot see the screen.
+
+**When it applies**
+
+- **Hardware:** Steam Deck (handheld screen counts as the HD display; same dual-output idea as elsewhere in this guide).
+- **Service:** The blind switch only works if **`crt_mode_switch_watcher`** is installed and **enabled** with the rest of the v43 CRT Script media-keys deploy (same installer pass that ships the watcher and `crt-mode-switch-combo`).
+- **One-time setup through the switcher:** This combo is only meaningful after you have already used the **HD/CRT Mode Switcher** at least once in both directions: **CRT Mode → HD Mode**, then **HD Mode → CRT Mode** again. That round trip creates and validates the HD-side backups the blind script expects. If you have never completed that cycle, stick to **CRT TOOLS → HD/CRT Mode Switcher** for switching to HD.
+
+> [!IMPORTANT]
+> Blind Switch Watcher will only be avaiable after a complete
+> full HD/CRT round trip using the Mode Switcher has been made.
+> This saved the HD settings that the blind switch restores.
+> After enabling the device must be rebooted in order for the watcher
+> to kick in. Save on both HD and CRT Mode.
+
+**How to do it (button combo)**
+
+Hold **all four** of these Deck controls **at the same time** for about **5 seconds** (keep them held; do not tap; It does not matter which order you press, the moment they are all held down it will start the count):
+
+| Role in script | Typical Deck hardware |
+|----------------|----------------------|
+| **SELECT** | **View** button (above the left analog stick) |
+| **START** | **Menu** button (above the right analog stick) |
+| **L1** | Left shoulder |
+| **L2** | Left trigger |
+
+In **`evtest`**, these map to **`BTN_SELECT`**, **`BTN_START`**, **`BTN_TL`**, **`BTN_TL2`**. If your unit names differ, use `evtest` on the Deck gamepad node to confirm all four codes exist before relying on this in the field.
+
+**How it feels**
+
+- After the hold, the combo script takes a lock and waits; you should feel **haptic rumble** on the Deck **right before** the system shuts down for reboot into HD Mode. The rumble is a deliberate “you are about to shutdown” cue; if rumble is unavailable on your node, the script still proceeds after the hold.
 
 ## Testing Steps
 
