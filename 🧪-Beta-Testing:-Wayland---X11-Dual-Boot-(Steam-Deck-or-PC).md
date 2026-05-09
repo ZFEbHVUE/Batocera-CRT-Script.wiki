@@ -1,5 +1,7 @@
 ## Batocera v43 Dual Boot Beta Testing For Steam Deck or PC
 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/IU-i19vWCrw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
 > [!CAUTION]
 > Batocera v43 is finally out but the Batocera-CRT-Script is not. We need help Beta Testing. The purpose of this wiki is to help inform the Batocera-CRT-Script devs if any issues arise. We appreciate all the help we can get to make sure we are bullet proof. Please report bugs and unexpected behavior to [Discord: ##crt-x86_64](https://discord.com/invite/JXhfRTr) so they can be addressed. Thank you. 👾
 
