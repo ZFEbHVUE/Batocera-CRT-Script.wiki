@@ -19,7 +19,7 @@ A quick guide to running **Batocera-CRT-Script** v43 Beta
 ### Step 1: Download x86_64 Batocera
 
 > [!CAUTION]
-> **The Batocera-CRT-Script will NOT work with the new Zen3 image offered in v43 aka Wayland. Switchres**
+> **The Batocera-CRT-Script will NOT work with the new Zen3 aka Wayland image offered in v43. Switchres**
 > **capabilities does not support. MAKE SURE YOU ARE INSTALLING THE CORRECT BUILD!!!**
 >
 > However if you plan on taking advantage of the HD/CRT Mode Switcher app, the new CRT-Script supports
