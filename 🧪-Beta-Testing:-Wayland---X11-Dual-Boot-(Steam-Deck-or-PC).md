@@ -3,7 +3,16 @@
 > [!CAUTION]
 > Batocera v43 is finally out but the Batocera-CRT-Script is not. We need help Beta Testing. The purpose of this wiki is to help inform the Batocera-CRT-Script devs if any issues arise. We appreciate all the help we can get to make sure we are bullet proof. Please report bugs and unexpected behavior to [Discord: ##crt-x86_64](https://discord.com/invite/JXhfRTr) so they can be addressed. Thank you. 👾
 
-A quick guide to running **Batocera-CRT-Script** on the **Steam Deck** and outputting analog video to a CRT. This guide covers hardware & software requirements including the **Zen3 + x86_64 Dual Boot Installation** and how to manage switching between portable handheld mode (using the Steam Deck's built-in display) and CRT mode (outputting to an external CRT monitor).
+> [!IMPORTANT]
+> This wiki are for those who wish to utilize the HD/CRT Mode Switcher
+> CRT Tool application. For example being able to use a Steam Deck in
+> handheld mode on the go and on a CRT at home. Or your PC HD Monitor
+> or CRT Monitor
+>
+> If you are planning on only using a CRT and nothing else, YOU WILL
+> NOT INSTALL THE Zen3 BATOCERA IMAGE.
+
+A quick guide to running **Batocera-CRT-Script** on both a **Steam Deck** or **PC** and outputting analog video to a CRT. This guide covers hardware & software requirements including the **Zen3 + x86_64 Dual Boot Installation** and how to manage switching between portable handheld mode (using the Steam Deck's built-in display) and CRT mode (outputting to an external CRT monitor).
 
 <!-- **Tutorial Video: Steam Deck on a CRT (YouTube)** -->
 <!-- YouTube with thumbnail (clickable) -->
@@ -11,7 +20,11 @@ A quick guide to running **Batocera-CRT-Script** on the **Steam Deck** and outpu
 <!-- <img src="https://img.youtube.com/vi/2d-T669848g/maxresdefault.jpg" alt="Steam Deck CRT demo (YouTube)">  -->
 <!-- </a> -->
 
-## Hardware
+## PC Hardware Requirements
+
+- See [github.com/ZFEbHVUE/Batocera-CRT-Script](https://github.com/ZFEbHVUE/Batocera-CRT-Script)
+
+## Steam Deck Hardware Requirements
 
 > [!IMPORTANT]
 > You need a minimum **two-step adapter chain**:
