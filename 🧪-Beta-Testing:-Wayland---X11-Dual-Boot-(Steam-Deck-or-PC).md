@@ -113,20 +113,16 @@ Status: Works. Slight resolution-switch delay (typical of DP/USB-C DACs).
 ### Step 1: Download Zen3 & x86_64 Batocera v43 Beta
 
 > [!IMPORTANT]
-> Zen3 + x86_64 Dual Boot is meant for those who wish to take advantage of switching
+> Again, Zen3 + x86_64 Dual Boot is meant for those who wish to take advantage of switching
 > between handheld and CRT mode. Batocera v42 x86_64 introduced screen tearing on
 > the Steam Deck display and cannot be fixed.
->
-> **If you plan on using the Steam Deck to display only on a CRT
-> then skipping Zen3 and installing the x86_64 Batocera image is fine**
 
-1. Go to **[Batocera Linux](https://batocera.org/download)** and download the following
-    - Dual Boot download **Steamdeck**
-    - For CRT only download **Desktop PC, Laptop, NUC and Intel-based Apple Computers**
+1. Go to **[Batocera Linux](https://batocera.org/download)** and download **Steamdeck**
+    - That even means you PC testers. This is the only way to get Zen3.
 
-2. For Dual Boot `batocera-zen3-x86-64-v3-43-20260430.img.gz` will be the image you will flash onto your Steam Deck's hard drive. For CRT only `batocera-x86_64-43-2026XXXX.img.gz` will be flashed instead (again, not recommended if you intend to use the Steam Deck screen because it introduces screen tearing). Flash the image by using your preferred app like [BalenaEtcher](https://etcher.balena.io/).
-3. Install your drive onto the Steam Deck.
-4. **Before powering it on make sure your USB-C Output to your CRT is unplugged. Failure to do so will cause your Steam Deck screen to be blacked out.**
+2. `batocera-zen3-x86-64-v3-43-20260430.img.gz` will be the image you will flash onto your hard drive. Flash the image by using your preferred app like [BalenaEtcher](https://etcher.balena.io/).
+3. Install your drive onto your device.
+4. **Before powering it on make sure your USB-C Output to your CRT is unplugged. Failure to do so will possibly cause your HD screen to be blacked out.**
 
 > [!TIP]
 > You may need to go into the [Steam Deck Bios](https://www.youtube.com/watch?v=0GNr6kEI7zM&t=328s)
@@ -135,8 +131,8 @@ Status: Works. Slight resolution-switch delay (typical of DP/USB-C DACs).
 ### Step 2: Disable Black Out Screen
 
 1. Once Batocera has fully booted and your see the Emulation Station main page press `START` to go into MAIN MENU.
-2. Go to SYSTEM SETTINGS > VIDEO OUTPUT and assign it to eDP-1. You will see the screen black out and come back.
-3. Exit back to the Emulation Station main page and now you will be able to plug in your USB-C Output to your CRT without the Steam Deck screen turning back.
+2. Go to SYSTEM SETTINGS > VIDEO OUTPUT and assign it to your HD Output. For Steam Deck users that is eDP-1. You will see the screen black out and come back.
+3. Exit back to the Emulation Station main page and now you will be able to plug in your USB-C Output to your CRT without the screen turning back.
 
 ### Step 3: Install Batocera-CRT-Script
 
@@ -154,12 +150,13 @@ Status: Works. Slight resolution-switch delay (typical of DP/USB-C DACs).
   - 📎 [Batocera SSH Guide](https://wiki.batocera.org/access_the_batocera_via_ssh)
   - In SSH terminal, run the following:
     - `cd /userdata/system/Batocera-CRT-Script/Batocera_ALLINONE && chmod 755 Batocera-CRT-Script-v43.sh && ./Batocera-CRT-Script-v43.sh`
-  - You'll be greeted with a welcome message.
+  - You'll then be greeted with a welcome message.
 
 > [!IMPORTANT]
-> For **Zen3 + x86_64 Dual Boot Installation** See PHASE 1 & PHASE 2
->
-> For **x86_64 Exclusive** skip to PHASE 2
+> This is a two step process. You will be forced to add
+> an x86_64 X11 build and requires 2 separate power cycles.
+> PHASE 1 which is installing all the X11 boot configs then
+> PHASE 2 which is running the CRT Script in X11 mode.
 
 5. PHASE 1 - Zen3 Wayland + X11 Extract
   - The script will detect that your system is Zen3 Wayland. You will be given two choices
@@ -169,15 +166,17 @@ Status: Works. Slight resolution-switch delay (typical of DP/USB-C DACs).
   - The script will then begin Extracting X11 boot files to /boot/crt/. It may take 1 full minute or 2 to extract so be patient. This will extract all the necessary files in order for the Batocera-CRT-Script to work.
   - Once completed it will ask if you'd like to keep or trash `batocera-x86_64-43-2026XXXX.img.gz` to save room on your hard drive.
   - You will then be prompted that a shutdown is required.
-  - Shutting down may take up to 30 seconds. This is known with the Steam Deck and Batocera so get used to it. You'll know once the fan is completely off and the screen is black.
+  - Shutting down may take up to 30 seconds for the Steam Deck. This is a known issue with Batocera so get used to it. You'll know once the fan is completely off and the screen is black.
 
 6. PHASE 2 - Install Batocera-CRT-Script
-  - After you power on your Steam Deck it will now be in X11 mode. SSH and run `cd /userdata/system/Batocera-CRT-Script/Batocera_ALLINONE && chmod 755 Batocera-CRT-Script-v43.sh && ./Batocera-CRT-Script-v43.sh` again.
-  - Follow the onscreen instructions and when asked `Enter the number of the output you like to use for CRT output`, pick DP-1 as your Detected Output. Do not pick eDP-1 because that is your Steam Decks embedded display.
+  - After you power on your device it will now be in X11 mode. SSH and run `cd /userdata/system/Batocera-CRT-Script/Batocera_ALLINONE && chmod 755 Batocera-CRT-Script-v43.sh && ./Batocera-CRT-Script-v43.sh` again.
+  - Follow the onscreen instructions and when asked `Enter the number of the output you like to use for CRT output` make sure you pick your CRT output. For Steam Deck pick DP-1. Do not pick eDP-1 because that is your Steam Decks embedded display.
   - Follow the rest of the onscreen instructions.
   - You will then be prompted that a shutdown is required.
-  - Shutting down may take up to 30 seconds. This is known with the Steam Deck and Batocera so get used to it.
-  - Finally power on your Steam Deck. Wait 30 seconds and then turn on your CRT Monitor.
+  - Again, shutting down may take up to 30 seconds for Steam Deck.
+  - Finally power on your device. Wait 1 minute and then turn on your CRT Monitor.
+
+From here you should see Emulation Station on your CRT 🙌🏼. If you go to MAIN MENU > SYSTEM SETTINGS you will see that VIDEO OUTPUT & MODE are already set.
   
 ### Step 4: Configure HD/CRT Mode Switcher for Steam Deck
 
@@ -193,7 +192,7 @@ When configuring the Mode Switcher, select **eDP-1** for HD Mode and **DP-1** fo
 
 On **Steam Deck** only, the CRT Script can offer an **optional path back to HD Mode using a physical button chord** (wired up through **Triggerhappy** / `multimedia_keys.conf`), so you do not have to open EmulationStation on the CRT when you cannot see the UI.
 
-[See Screenshots of the UI to enable/disable](https://github.com/ZFEbHVUE/Batocera-CRT-Script/pull/413)
+<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/mode_selector_blind_watcher_setup.png" />
 
 **Why this exists**
 
