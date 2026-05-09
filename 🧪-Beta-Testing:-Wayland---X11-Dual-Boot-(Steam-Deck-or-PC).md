@@ -161,10 +161,10 @@ Status: Works. Slight resolution-switch delay (typical of DP/USB-C DACs).
 5. PHASE 1 - Zen3 Wayland + X11 Extract
   - The script will detect that your system is Zen3 Wayland. You will be given two choices
     - **OPTION A - Let this script download it** which will download x86_64 X11 directly from Batocera Linux
-      - [![Download X11 Demo](https://img.youtube.com/vi/9RbhngYhCk0/0.jpg)](https://youtu.be/9RbhngYhCk0)
+      - <a href="https://youtu.be/9RbhngYhCk0" target="_blank"><img src="https://img.youtube.com/vi/9RbhngYhCk0/0.jpg" alt="Download Video Demo"></a>
     - **OPTION B - Transfer the image yourself** which requires you to download **Desktop PC, Laptop, NUC and Intel-based Apple Computers** 
 from [Batocera Linux](https://batocera.org/download) and put it in `/userdata`
-      - [![Manual Install Demo](https://img.youtube.com/vi/wBMKV1cuVOY/0.jpg)](https://youtu.be/wBMKV1cuVOY)
+      - <a href="https://youtu.be/wBMKV1cuVOY" target="_blank"><img src="https://img.youtube.com/vi/wBMKV1cuVOY/0.jpg" alt="Manual Video Demo"></a>
   - Once you have installed, it will run a quick MD5 check to make sure you are installing the supported version. Unsupported images will reject and exit.
   - The script will then begin Extracting X11 boot files to /boot/crt/. It may take 1 full minute or 2 to extract so be patient. This will extract all the necessary files in order for the Batocera-CRT-Script to work.
   - Once completed it will ask if you'd like to keep or trash `batocera-x86_64-43-2026XXXX.img.gz` to save room on your hard drive.
