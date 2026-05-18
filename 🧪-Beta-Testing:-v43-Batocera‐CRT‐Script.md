@@ -59,6 +59,11 @@ A quick guide to running **Batocera-CRT-Script** v43 Beta
   - You'll be greeted with a welcome message.
   - Follow the onscreen instructions.
   - Once completed your PC will restart into CRT Mode.
+
+> [!CAUTION]
+> During the CRT Script onscreen instructions for selecting your output,
+> if you are using a handheld device and see `eDP-1`, **DO NOT CHOOSE THAT OPTION**.
+> That is the embedded screen of your device and not to your CRT.
   
 ### Step 4 (OPTIONAL): Configure HD/CRT Mode Switcher
 
