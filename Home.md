@@ -38,6 +38,7 @@
 - ➡️ [PSX Resolution Upscaling & Downsampling](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/PSX-Resolution-Upscaling-&-Downsampling)
 
 ### 🧪 Troubleshooting & Extras
+- ➡️ [Forcing Vsync for Flatpak Apps](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Forcing-Vsync-for-Flatpak-Apps)
 - ➡️ [VNC remote access](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/VNC-remote-access)
 - ➡️ [Multimedia Keys](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Multimedia-Keys)
 
