@@ -11,10 +11,11 @@ For CRT users, the practical workaround is to **force the legacy `radeon` driver
 
 > These are the dGPUs you should treat as **Sea Islands / GCN 2.x / DCE 8.x** and therefore **exclude** from `amdgpu` if you need interlace.
 
-- **Bonaire** — Radeon **HD 7790**, **R7 260**, **R7 260X**, **R7 360 (Tobago/Bonaire Pro)**, **R9 360 (OEM)**, **HD 8770 (OEM)**
-- **Hawaii** — Radeon **R9 290**, **R9 290X**, **R9 295X2**, **R9 390**, **R9 390X**
+- **Bonaire / Tobago** — Radeon **HD 7790**, **HD 8770 (OEM)**, **R7 260**, **R7 260X**, **R9 260 (OEM)**, **R7 360**, **R7 360 896SP**, **R7 360E**, **R9 360 (OEM)**, **RX 455 (OEM)**
+- **Hawaii / Grenada / Vesuvius** — Radeon **R9 290**, **R9 290X**, **R9 290X2** *(TPU/AIB oddball)*, **R9 295X2**, **R9 390**, **R9 390X**, **R9 390 X2**
 
 ### FirePro (Sea Islands variants on Bonaire/Hawaii)
+- **FirePro W4300** (Bonaire)
 - **FirePro W5100** (Bonaire)
 - **FirePro W8100** (Hawaii)
 - **FirePro W9100** (Hawaii)
