@@ -16,7 +16,7 @@ In simple terms:
 - Emulator/video sync lag = handled by settings like VSync, Hard GPU Sync, Frame Delay, etc.
 - Internal game logic lag = what Run-Ahead is designed to reduce
 
-So Run-Ahead is not a replacement for correct CRT SwitchRes setup, good VSync behavior, or proper emulator settings. It is an extra latency reduction feature that can help when a game itself has internal input delay.
+So Run-Ahead is not a replacement for correct CRT SwitchRes setup, good VSync behavior (already configured correctly by default, don't change it), or proper emulator settings. It is an extra latency reduction feature that can help when a game itself has internal input delay.
 
 ## Where to Find the Setting
 
