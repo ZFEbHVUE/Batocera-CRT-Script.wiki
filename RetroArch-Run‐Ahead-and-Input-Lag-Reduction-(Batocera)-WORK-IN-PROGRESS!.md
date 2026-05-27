@@ -263,8 +263,6 @@ Be careful with Second Instance on some hardware-rendered cores.
 
 For example, the Beetle PSX HW documentation says that using Run-Ahead with Second Instance will break the hardware renderer.
 
-For PlayStation on CRT setups, software rendering is often the safer choice anyway, especially when using native-resolution CRT output or interlacing-related setups.
-
 ## Quick Core Recommendation Table
 
 | Core | Recommended Method | Notes |
