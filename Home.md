@@ -5,6 +5,7 @@
 - ➡️ [Installation Instructions](https://github.com/ZFEbHVUE/Batocera-CRT-Script/blob/main/README.md)
 - ➡️ [PC CRT's & Setup Instructions](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Pc-CRT's-&-Setup-Instructions)
 - ➡️ [Recommended Emulator Settings](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Emulator-Settings)
+- ➡️ [RetroArch Run-Ahead and Input Lag Reduction](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/RetroArch-Run%E2%80%90Ahead-and-Input-Lag-Reduction)
 - ➡️ [GunCon2 Calibration Guide](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/GunCon2-Calibration-Guide)
 - ➡️ [GunCon2 Micro‐Calibrations Guide](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/GunCon2-Micro%E2%80%90Calibrations-Guide)
 - ➡️ [GunCon2 Shader for Retroarch & GroovyMame guide](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/GunCon2-Shader-for-Retroarch-&-GroovyMame-guide)
