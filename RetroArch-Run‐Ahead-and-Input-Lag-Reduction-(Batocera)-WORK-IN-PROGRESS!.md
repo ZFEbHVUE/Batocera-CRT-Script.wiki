@@ -16,7 +16,15 @@ In simple terms:
 - Emulator/video sync lag = handled by settings like VSync, Hard GPU Sync, Frame Delay, etc.
 - Internal game logic lag = what Run-Ahead is designed to reduce
 
-So Run-Ahead is not a replacement for correct CRT SwitchRes setup, good VSync behavior (already configured correctly by default, don't change it), or proper emulator settings. It is an extra latency reduction feature that can help when a game itself has internal input delay.
+
+### Rundown (no pun intended) 
+
+- Run-Ahead is not a replacement for correct CRT SwitchRes setup. 
+- Good VSync behavior (**already configured correctly by default, don't change it**).
+- Proper emulator settings. 
+
+
+It is an extra latency reduction feature that can help when a game itself has internal input delay.
 
 ## Where to Find the Setting
 
@@ -280,10 +288,9 @@ For Batocera CRT Script users, the best approach is:
 
 1. First make sure CRT output and SwitchRes are working correctly.
 2. Make sure the game is running at the correct resolution and refresh rate.
-3. Use stable VSync/frame pacing settings.
-4. Then test Run-Ahead if you want to reduce internal game lag even further.
+3. Then test Run-Ahead if you want to reduce internal game lag even further.
 
-Do not use Run-Ahead to hide a bad video mode, bad refresh rate, or broken sync setup.
+Do not use Run-Ahead to hide a broken setup.
 
 ## Batocera Usage Notes
 
