@@ -124,6 +124,9 @@ amdgpu=false
 - Radeon R9 280/280X  
 - Radeon R9 370/370X
 - Radeon R7 340/350/350X  
+- Radeon R7 430
+- Radeon R7 435
+- Radeon R7 450
 - Radeon R5 240 / R5 430 / R5 435  
 - Radeon 520 (Oland variant)  
 - FirePro D300 / D500 / D700
@@ -131,6 +134,10 @@ amdgpu=false
 - FirePro S4000X
 - FirePro S7000 / S9000 / S10000  
 - Embedded Radeon E8860
+
+⚠️ Avoid models with only DisplayPort Out!
+
+***
 
 ✅ All confirmed via amdgpu (GCN 1.0)
 
