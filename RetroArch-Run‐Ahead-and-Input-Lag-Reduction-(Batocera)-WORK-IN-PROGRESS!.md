@@ -111,7 +111,7 @@ The correct number of frames depends on the game. Some games only need 1 frame. 
 A simple test method:
 
 1. Launch the game.
-2. Pause emulation.
+2. Pause emulation. (keyboard letter P)
 3. Hold a direction or button.
 4. Advance frame by frame.
 5. Count how many frames pass before the action appears on screen.
