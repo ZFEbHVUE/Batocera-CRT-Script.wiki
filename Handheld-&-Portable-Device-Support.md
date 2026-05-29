@@ -1,7 +1,7 @@
 ## 🚧 WORK IN PROGRESS!!! 🚧
 
 > [!IMPORTANT]
-> This guide covers handheld and portable devices (Steam Deck, ROG Ally, etc.) and their specific adapter chains for CRT output. For standard PC installation, see [How to v43](how-to-v43.md).
+> This guide covers handheld and portable devices (Steam Deck, ROG Ally, etc.) and their specific adapter chains for CRT output.
 
 ---
 
