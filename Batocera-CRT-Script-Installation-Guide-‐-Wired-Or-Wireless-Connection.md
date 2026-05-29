@@ -29,13 +29,13 @@ You now have two installation paths:
 
 ### Key Differences from v42
 
-| Feature | v42 | v43 |
-|---------|-----|-----|
-| X11 exclusive | Yes | Yes |
-| Wayland/X11 dual-boot | No | Yes (new) |
-| Black-screen prevention | Flexible | Strict step-by-step rules |
-| CRT unplugging requirement | Not necessary | **Required for some steps** |
-| Port selection | Fixed at install | Can be changed by rerunning |
+|| Feature | v42 | v43 |
+||---------|-----|-----|
+|| X11 exclusive | Yes | Yes |
+|| Wayland/X11 dual-boot | No | Yes (new) |
+|| Black-screen prevention | Flexible | Strict step-by-step rules |
+|| CRT unplugging requirement | Not necessary | **Required for some steps** |
+|| Port selection | Fixed at install | Can be changed by rerunning |
 
 ---
 
@@ -138,7 +138,13 @@ Before you begin, prepare the following:
 
 > **Why this step matters:** In v43, the initial VIDEO OUTPUT must be set to your temporary HD display first. Skipping this step may result in a black screen when you later connect the CRT.
 
-### Step 3: Install the Batocera CRT Script
+### Step 3: Connect Your CRT Output
+
+**Before running the script:** With your HD monitor still showing Emulation Station and VIDEO OUTPUT set to HD, **now plug in your CRT cable to the port where you plan to use it**.
+
+Your CRT will not display anything yet (the video output is still set to HD), but it's now connected and ready. This ensures your CRT cable is in place before configuration begins.
+
+### Step 4: Install the Batocera CRT Script
 
 #### Option A: Installation via SSH (Recommended)
 
@@ -198,7 +204,7 @@ Use this if installing via file transfer over the network:
 
 ---
 
-### Step 4: Post-Installation Setup (Critical!)
+### Step 5: Post-Installation Setup (Critical!)
 
 > **⚠️ Important:** Do not skip these steps. They are essential to avoid black-screen issues and ensure safe CRT operation.
 
@@ -210,21 +216,21 @@ When the script finishes:
    - This ensures Batocera saves configuration changes properly
    - Skipping this may cause installation errors or overlay commit failures
 
-2. **Keep your CRT unplugged during this reboot and BIOS sequence**
-   - The default video output during BIOS may be unsafe for 15kHz-only displays
-   - Wait until Emulation Station appears before proceeding
+2. **Keep your CRT plugged in during this reboot**
+   - The script has already configured your system for CRT output
+   - Your CRT will now display the boot sequence
 
-#### 🔁 First Boot After CRT Script Installation: Verify Settings
+#### 🔁 After Reboot: Verify Settings
 
-After rebooting, the CRT script has already automatically configured your system. On first boot:
+After rebooting, you should see **Emulation Station on your CRT**. The script has already automatically configured your system. To verify:
 
-1. Wait for **Emulation Station** to fully load
+1. Wait for **Emulation Station** to fully load on your CRT
 
 2. Press **START** to open **Main Menu**
 
 3. Navigate to: **SYSTEM SETTINGS > HARDWARE**
 
-4. **Verify** that **VIDEO OUTPUT** and **VIDEO MODE** are already set:
+4. **Verify** that **VIDEO OUTPUT** and **VIDEO MODE** are set correctly:
    - **VIDEO OUTPUT** should show your CRT port (e.g., VGA-1, DVI-I-1, or DP-1)
    - **VIDEO MODE** should show a `Boot_` prefixed mode matching your chosen resolution (e.g., `Boot_480i 1.0:0:0 15KHz 60Hz`)
 
@@ -240,21 +246,6 @@ If VIDEO OUTPUT or VIDEO MODE are not configured:
    - **15kHz:** `Boot_480i 1.0:0:0 15KHz 60Hz` (640×480) or `Boot_576i 1.0:0:0 15KHz 50Hz` (768×576)
    - **31kHz:** `Boot_480i 1.0:0:0 31KHz 60Hz` (640×480)
 
-#### Now Connect Your CRT
-
-Once you've verified (or set) the VIDEO OUTPUT and VIDEO MODE:
-
-1. Exit **System Settings** and return to **Emulation Station**
-
-2. **Plug in your CRT cable** to the port configured in VIDEO OUTPUT
-
-3. You should see the Emulation Station interface on your CRT
-
-> **If you see a black screen on your CRT:**
-> - Verify that the VIDEO OUTPUT setting matches the actual port your CRT is connected to
-> - If incorrect, go back to SYSTEM SETTINGS > HARDWARE, correct the setting, and save
-> - Your display should return after the setting change
-
 ---
 
 ## 🚀 Dual-Boot Installation (Wayland + X11)
@@ -262,10 +253,10 @@ Once you've verified (or set) the VIDEO OUTPUT and VIDEO MODE:
 > [!IMPORTANT]
 > The Dual-Boot mode allows you to run **Wayland on an HD monitor** (or Steam Deck built-in display) **and X11 on a CRT**, switching between them at boot. This is ideal for:
 > - Steam Deck owners who want handheld mode and CRT mode
-> - PC users with both an HD monitor and CRT display **who plan to use the HD/CRT Mode Switcher**
+> - PC users with both an HD monitor and CRT display
 > - Portability: use your device as a handheld or portable system, then dock it to a CRT
 >
-> **PC users:** If you are **not planning to use the Mode Switcher** (i.e., you'll just pick one mode and stay in it), use the **X11 Exclusive Installation** instead. Dual-Boot adds unnecessary complexity if you won't be switching between Wayland and X11.
+> **PC users:** If you are **not planning to use mode switching** (i.e., you'll just pick one mode and stay in it), use the **X11 Exclusive Installation** instead. Dual-Boot adds unnecessary complexity if you won't be switching between Wayland and X11.
 >
 > **If you are planning on using ONLY a CRT and nothing else, use the X11 Exclusive Installation above instead.**
 
@@ -281,7 +272,7 @@ For handheld devices like **Steam Deck**, **ROG Ally**, and other portable syste
 
 You will need adapter(s) to connect your handheld device's USB-C output to your CRT. DisplayPort Alt Mode support is required.
 
-> **For complete adapter chain details, compatibility lists, and device-specific information, see [HowTo_Handheld_Devices.md](HowTo_Handheld_Devices.md)**
+> **For complete adapter chain details, compatibility lists, and device-specific information, see [Handheld & Portable Device Support](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Handheld-&-Portable-Device-Support)**
 
 Key points:
 - Most modern handheld devices support **DisplayPort Alt Mode over USB-C**
@@ -296,9 +287,10 @@ Key points:
 > Dual-Boot is meant for those who wish to take advantage of switching between handheld and CRT mode. Batocera v42 x86_64 introduced screen tearing on the Steam Deck display and cannot be fixed.
 
 1. Go to **[Batocera Linux](https://batocera.org/download)** and download:
-   - **Zen3 image** (Steam Deck, handheld, or PC with Wayland)
-   - **x86_64 image** (Desktop PC, Laptop, NUC for X11 CRT mode)
-   - For Steam Deck owners, you only need the Steamdeck download option
+   - **Steam Deck** aka Zen3
+   - ***Optional if you want to manually install X11. This can be done directly with the script as well***
+      - **Desktop PC, Laptop, NUC and Intel-based Apple Computers** aka X11
+      - **Desktop PC, Laptop, NUC and Intel-based Apple Computers MD5**
 
 2. Flash the **Zen3 image** using [BalenaEtcher](https://etcher.balena.io/) or similar
 
@@ -439,52 +431,12 @@ After shutdown, power on your device. It will now boot in **X11 mode**. Follow t
 
 > **Verify the configuration:** Go to **MAIN MENU > SYSTEM SETTINGS**. You should see that **VIDEO OUTPUT** and **VIDEO MODE** are already set.
 
-### Dual-Boot: HD/CRT Mode Switching
-
-After CRT Script installation, you can now switch between **HD Mode** (Wayland) and **CRT Mode** (X11) at boot.
-
-#### Video Output Names (Handheld Devices)
+### Dual-Boot: Handheld Device Output Names
 
 - **eDP-1** = Handheld built-in screen (HD Mode / Wayland)
 - **DP-1** = USB-C DisplayPort output (CRT Mode / X11)
 
-> For complete handheld device information, output names, and troubleshooting, see [HowTo_Handheld_Devices.md](HowTo_Handheld_Devices.md)
-
-#### Switching Between Modes
-
-Use the **HD/CRT Mode Switcher** tool in Emulation Station:
-1. Go to **CRT TOOLS > HD/CRT Mode Switcher**
-2. Select your desired mode (HD or CRT)
-3. The system will reboot into that mode
-
-#### Handheld Device: Button Combo to HD Mode (Blind Switch)
-
-On **handheld devices** (particularly Steam Deck), you can optionally enable a **physical button chord** to switch back to HD Mode without seeing the UI. This is useful if your device boots in CRT Mode while you're away from a CRT.
-
-**How to use it:**
-
-Hold **all four** of these controls **at the same time** for about **5 seconds** (keep them held; do not tap):
-
-| Role in script | Hardware location |
-|----------------|------------------|
-| **SELECT** | View button (handheld-specific) |
-| **START** | Menu button (handheld-specific) |
-| **L1** | Left shoulder |
-| **L2** | Left trigger |
-
-After the hold, you should feel **haptic feedback** (if available) right before the system shuts down and reboots into HD Mode. This is your signal that a reboot is starting.
-
-> **One-time setup requirement:** This blind switch only works after you have used the **HD/CRT Mode Switcher** at least once in both directions: **CRT Mode → HD Mode**, then **HD Mode → CRT Mode** again. That round trip creates and validates the HD backups the blind script expects.
-
-**Why this exists:**
-
-If the handheld device boots in **CRT Mode** while you are **away from a CRT**, the built-in display can stay **black**: CRT timings are not a usable signal for that LCD. The normal HD/CRT Mode Switcher is dialog-driven and needs a working display, so without SSH or a CRT attached you could be stuck. This feature adds a **blind, controller-only** escape hatch.
-
-#### Safety Reminder
-
-- **Always turn the CRT off before switching to HD Mode**
-- **Always turn the CRT off during BIOS or boot sequences**
-- Do not power on the CRT again until you are back in CRT Mode after a full Batocera boot
+> For complete handheld device information, output names, and troubleshooting, see [Handheld & Portable Device Support](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Handheld-&-Portable-Device-Support)
 
 ---
 
@@ -507,10 +459,10 @@ If you need to move the CRT cable to a different port:
 
 ## 🔀 Installation Methods Comparison
 
-| Method | Pros | Cons |
-|--------|------|------|
-| **SSH curl** | Fast, remote-friendly, no file handling | Requires network access |
-| **Manual upload** | Works offline (after transfer), gives full control | Slower, more steps involved |
+|| Method | Pros | Cons |
+||--------|------|------|
+|| **SSH curl** | Fast, remote-friendly, no file handling | Requires network access |
+|| **Manual upload** | Works offline (after transfer), gives full control | Slower, more steps involved |
 
 **Recommendation:** Use SSH curl if possible—it's the fastest and least error-prone.
 
@@ -548,10 +500,7 @@ For Steam Deck or handheld devices with dual-boot (Wayland + X11):
 
 **For X11 Exclusive Installation:**
 
-Solution: Follow **Step 4** of the X11 section above precisely—specifically, do not connect your CRT until you have:
-1. Rebooted after script completion
-2. Set VIDEO OUTPUT to the correct CRT port
-3. Set VIDEO MODE to the appropriate Boot profile
+Solution: Follow **Step 5** of the X11 section above precisely—specifically, verify VIDEO OUTPUT and VIDEO MODE are set correctly before connecting your CRT.
 
 **For Dual-Boot Installation:**
 
@@ -571,14 +520,13 @@ Solution: Ensure you completed PHASE 2 and configured VIDEO OUTPUT and VIDEO MOD
   ls -la /userdata/system/Batocera-CRT-Script/Batocera_ALLINONE/
   ```
 
-### Dual-Boot: Stuck in Black Screen Unable to Switch Modes
+### Dual-Boot: Stuck in Black Screen
 
 If you're using a handheld device and boot into CRT Mode without a CRT connected:
 
 1. The built-in display will appear black (CRT timings don't work on LCD)
-2. If you have configured the blind button combo, hold **SELECT + START + L1 + L2** for 5 seconds to reboot into HD Mode
-3. Alternatively, SSH in and manually edit the boot configuration, or use USB recovery
-4. See [HowTo_Handheld_Devices.md](HowTo_Handheld_Devices.md) for device-specific troubleshooting
+2. SSH in and manually edit the boot configuration, or use USB recovery
+3. See [Handheld & Portable Device Support](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Handheld-&-Portable-Device-Support) for device-specific troubleshooting
 
 ### Issues During Beta Testing
 
@@ -603,11 +551,12 @@ If you're using a handheld device and boot into CRT Mode without a CRT connected
 
 1. Flash v43 and power on WITHOUT CRT connected
 2. Set VIDEO OUTPUT to HD monitor in Emulation Station
-3. Run CRT Script via SSH or manual transfer
-4. Select CRT output port and configuration profile
-5. Reboot when script completes (keep CRT unplugged)
-6. Set VIDEO OUTPUT & VIDEO MODE in Emulation Station to CRT settings
-7. Connect your CRT and verify display appears
+3. Plug in your CRT cable to the selected output port
+4. Run CRT Script via SSH or manual transfer
+5. Select CRT output port and configuration profile
+6. Reboot when script completes (CRT stays plugged in)
+7. Verify VIDEO OUTPUT & VIDEO MODE are set correctly in Emulation Station
+8. You should now see Emulation Station on your CRT
 
 ### Dual-Boot (Wayland + X11)
 
@@ -620,15 +569,13 @@ If you're using a handheld device and boot into CRT Mode without a CRT connected
 7. Select CRT output (DP-1 for Steam Deck) and configuration profile (Phase 2)
 8. Reboot when script completes
 9. Verify VIDEO OUTPUT & VIDEO MODE are set
-10. Connect CRT and verify display appears
-11. Optionally configure HD/CRT Mode Switcher and blind button combo
+10. You should now see Emulation Station on your CRT
 
 ---
 
 ## Next Steps After Installation
 
 - **Explore Emulation Station** and configure your game libraries
-- **Test mode switching** (Dual-Boot only) using CRT TOOLS > HD/CRT Mode Switcher
 - **Report feedback** to [Discord: ##crt-x86_64](https://discord.com/invite/JXhfRTr)
 - Check [Batocera Wiki](https://wiki.batocera.org/) for additional configuration options
 - See the [Batocera-CRT-Script GitHub](https://github.com/ZFEbHVUE/Batocera-CRT-Script) for updates and documentation
