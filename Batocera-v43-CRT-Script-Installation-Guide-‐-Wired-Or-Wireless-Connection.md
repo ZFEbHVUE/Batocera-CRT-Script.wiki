@@ -1,4 +1,4 @@
-## Batocera v43 CRT Script Installation Guide
+## 🚧 WORK IN PROGRESS!!! 🚧
 
 > [!CAUTION]
 > **Unsupported Scan Rates & CRT Hardware Safety**
@@ -101,10 +101,9 @@ Before you begin, prepare the following:
 
 ### For Dual-Boot Setup (Wayland + X11)
 
-- [ ] Zen3 + x86_64 Batocera v43 images downloaded
-- [ ] Second USB drive or larger storage for dual-boot partition scheme
-- [ ] HD monitor for Wayland mode (optional but recommended)
-- See [Dual-Boot Installation Guide](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/%F0%9F%A7%AA-Beta-Testing:-Dual-Boot-CRT-Script) for full requirements
+- [ ] Zen3 image downloaded from batocera.org
+- [ ] x86_64 X11 image downloaded from batocera.org (for OPTION B transfer)
+- [ ] HD monitor or handheld device with built-in display for Wayland mode
 
 ---
 
@@ -166,7 +165,7 @@ Before you begin, prepare the following:
    - **Set monitor rotation** to `None` / **NORMAL (0°)** (for horizontal setup)
    - **Skip ADVANCED CONFIGURATION** unless you know what these options do
    
-   > For detailed information about each configuration step, see [HowTo_CRT_Script_Configuration.md](HowTo_CRT_Script_Configuration.md)
+   > For detailed information about each configuration step, see [How to CRT Script Configuration](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/How-to-CRT-Script-Configuration)
 
 4. When prompted, the script will reboot your system
 
@@ -195,7 +194,7 @@ Use this if installing via file transfer over the network:
    ./Batocera-CRT-Script-v43.sh
    ```
 
-7. Follow the same onscreen prompts as Option A
+7. Follow the same onscreen prompts as Option A-3
 
 ---
 
@@ -215,9 +214,9 @@ When the script finishes:
    - The default video output during BIOS may be unsafe for 15kHz-only displays
    - Wait until Emulation Station appears before proceeding
 
-#### 🔁 First Boot After CRT Script Installation: Configure VIDEO OUTPUT & MODE
+#### 🔁 First Boot After CRT Script Installation: Verify Settings
 
-Once your system reboots:
+After rebooting, the CRT script has already automatically configured your system. On first boot:
 
 1. Wait for **Emulation Station** to fully load
 
@@ -225,32 +224,29 @@ Once your system reboots:
 
 3. Navigate to: **SYSTEM SETTINGS > HARDWARE**
 
-4. Set **VIDEO OUTPUT** to your **CRT output** (e.g., VGA-1, DVI-I-1, or DP-1)
+4. **Verify** that **VIDEO OUTPUT** and **VIDEO MODE** are already set:
+   - **VIDEO OUTPUT** should show your CRT port (e.g., VGA-1, DVI-I-1, or DP-1)
+   - **VIDEO MODE** should show a `Boot_` prefixed mode matching your chosen resolution (e.g., `Boot_480i 1.0:0:0 15KHz 60Hz`)
 
-5. Set **VIDEO MODE** based on your chosen profile:
+> [!NOTE]
+> The script automatically configures these settings during installation. You are verifying they were set correctly, not manually configuring them. If they look correct, no changes are needed.
 
-##### For 15kHz CRT Profiles
+#### If Settings Are Not Set
 
-| Output Resolution | Recommended Video Mode Setting |
-|-------------------|--------------------------------|
-| 640×480           | `Boot_480i 1.0:0:0 15KHz 60Hz` |
-| 768×576           | `Boot_576i 1.0:0:0 15KHz 50Hz` |
+If VIDEO OUTPUT or VIDEO MODE are not configured:
 
-##### For 31kHz (VGA) Profiles
-
-| Output Resolution | Recommended Video Mode Setting |
-|-------------------|--------------------------------|
-| 640×480           | `Boot_480i 1.0:0:0 31KHz 60Hz` |
-
-> **Note:** All profiles will have a `Boot_` prefix in the list. Make sure the **Boot_** entry you select matches the **exact resolution** you picked during installation.
+1. Manually set **VIDEO OUTPUT** to your CRT port
+2. Manually set **VIDEO MODE** to the appropriate Boot profile for your resolution:
+   - **15kHz:** `Boot_480i 1.0:0:0 15KHz 60Hz` (640×480) or `Boot_576i 1.0:0:0 15KHz 50Hz` (768×576)
+   - **31kHz:** `Boot_480i 1.0:0:0 31KHz 60Hz` (640×480)
 
 #### Now Connect Your CRT
 
-Once VIDEO OUTPUT and VIDEO MODE are configured:
+Once you've verified (or set) the VIDEO OUTPUT and VIDEO MODE:
 
 1. Exit **System Settings** and return to **Emulation Station**
 
-2. **Now plug in your CRT cable** to the port you selected
+2. **Plug in your CRT cable** to the port configured in VIDEO OUTPUT
 
 3. You should see the Emulation Station interface on your CRT
 
@@ -428,7 +424,7 @@ After shutdown, power on your device. It will now boot in **X11 mode**. Follow t
    - Set monitor rotation to `None` / **NORMAL (0°)**
    - Skip ADVANCED CONFIGURATION unless you know what these options do
    
-   > For detailed information about each configuration step, see [HowTo_CRT_Script_Configuration.md](HowTo_CRT_Script_Configuration.md)
+   > For detailed information about each configuration step, see [How to CRT Script Configuration](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/How-to-CRT-Script-Configuration)
 
 4. Follow the remaining onscreen instructions
 
