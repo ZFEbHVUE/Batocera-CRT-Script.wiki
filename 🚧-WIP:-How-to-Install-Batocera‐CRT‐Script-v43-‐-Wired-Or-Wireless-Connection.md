@@ -350,31 +350,39 @@ Key points:
    - The script will download x86_64 X11 directly from Batocera Linux
    - [![Download Video Demo](https://img.youtube.com/vi/9RbhngYhCk0/0.jpg)](https://youtu.be/9RbhngYhCk0)
    
-   **OPTION B - Transfer the image yourself**
-   - Download the **Desktop PC, Laptop, NUC and Intel-based Apple Computers** build from [Batocera Linux](https://batocera.org/download)
-   - Put it in `/userdata`
+   **OPTION B - Transfer the x86_64 X11 image yourself**
+   - Download both files from [Batocera Linux](https://batocera.org/download):
+     - **Desktop PC, Laptop, NUC and Intel-based Apple Computers** image (`batocera-x86_64-43-*.img.gz`)
+     - **MD5 checksum file** (`batocera-x86_64-43-*.img.gz.md5`)
+   - Transfer both files to `/userdata` on your Batocera device
+   - The script will verify the MD5 checksum and then extract the image for dual-boot
    - [![Install Video Demo](https://img.youtube.com/vi/wBMKV1cuVOY/0.jpg)](https://youtu.be/wBMKV1cuVOY)
 
-##### Option B: Manual Installation (File Transfer)
+##### Option B: Manual CRT Script Transfer (Alternative to SSH)
 
-1. Download [Batocera-CRT-Script.zip](https://drive.google.com/drive/u/1/folders/1RpxrTVKAODVSWXAK3YTYuVhAOwW7HlzO)
+If you prefer to manually transfer the CRT Script files instead of using SSH, you can:
 
-2. Extract `Batocera-CRT-Script.zip` into a temporary folder on your PC
+1. Download the CRT Script via the bash command on a PC:
+   ```bash
+   bash <(curl -Ls https://bit.ly/batocera-crt-script-v43 | sed 's/\r$//')
+   ```
+   Or extract from the GitHub repository and get the `Batocera-CRT-Script` folder
 
-3. Access Batocera over your network:
+2. Extract/prepare the `Batocera-CRT-Script` folder
+
+3. Access Batocera over your network via SMB:
    [📎 Batocera Network File Transfer Guide](https://wiki.batocera.org/add_games_bios?s%5B%5D=transfer#add_games_bios_files_to_batocera)
 
-4. Drag and drop the extracted `Batocera-CRT-Script` folder into `/userdata/system` (Via SMB, you're already in `/userdata`)
+4. Drag and drop the `Batocera-CRT-Script` folder into `/userdata/system` (Via SMB, you're already in `/userdata`)
 
-5. Connect via SSH:
-   [📎 Batocera SSH Guide](https://wiki.batocera.org/access_the_batocera_via_ssh)
-
-6. In SSH terminal, run:
+5. Then proceed with SSH to run the script:
    ```bash
    cd /userdata/system/Batocera-CRT-Script/Batocera_ALLINONE
    chmod 755 Batocera-CRT-Script-v43.sh
    ./Batocera-CRT-Script-v43.sh
    ```
+
+**Note:** The dual-boot process will still use OPTION A or OPTION B (from Step 3 above) to obtain the x86_64 X11 image and MD5 file. This manual transfer is only for the CRT Script itself.
 
 #### Step 4: PHASE 1 - Zen3 Wayland + X11 Extract
 
