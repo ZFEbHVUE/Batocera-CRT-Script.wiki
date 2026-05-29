@@ -396,7 +396,7 @@ On first boot after rebooting:
 4. **Go to MAIN MENU > SYSTEM SETTINGS > HARDWARE** to verify **VIDEO OUTPUT** and **VIDEO MODE** are set correctly
 
 If you see:
-- **Black screen:** See troubleshooting in main [How to v43](how-to-v43.md) guide
+- **Black screen:** See troubleshooting in main [Batocera v43 CRT Script Installation Guide ‐ Wired Or Wireless Connection](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Batocera-v43-CRT-Script-Installation-Guide-%E2%80%90-Wired-Or-Wireless-Connection) guide
 - **Stretched/distorted image:** Your resolution may not match your CRT's native capability
 - **Wrong rotation:** Go back through the script or run it again to select a different rotation
 
@@ -487,7 +487,7 @@ v43 includes these interactive configuration steps:
 
 ## Next Steps
 
-- Return to [How to v43](how-to-v43.md) to continue with installation
+- Return to [Batocera v43 CRT Script Installation Guide ‐ Wired Or Wireless Connection](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Batocera-v43-CRT-Script-Installation-Guide-%E2%80%90-Wired-Or-Wireless-Connection) to continue with installation
 - For hardware-specific questions, see [HowTo_Handheld_Devices.md](HowTo_Handheld_Devices.md)
 - For adapter chain details, see [HowTo_Handheld_Devices.md](HowTo_Handheld_Devices.md)
 - Report configuration issues to [Discord: ##crt-x86_64](https://discord.com/invite/JXhfRTr)
