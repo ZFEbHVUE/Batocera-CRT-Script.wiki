@@ -43,26 +43,26 @@ Choose an adapter that supports **DisplayPort Alt Mode** and ideally includes a 
 ### Tested & Recommended USB-C to DisplayPort Adapters
 
 - **[StarTech.com - CDP2DP14UCPB](https://www.amazon.com/dp/B084DW7MJ2)**
-  - ![StarTech USB-C to DisplayPort Adapter](https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/startech_usbc_dp.jpg?raw=true)
+  - <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/startech_usbc_dp.jpg" width="400"/>
   - DisplayPort Alt Mode compatible
   - No additional USB/Ethernet ports
   - Note: You'll need Bluetooth controllers and rely on WiFi for connectivity
 
 - **[BolAAzuL Multiport Adapter Dock](https://www.amazon.com/dp/B0DK11DPCH)**
-  - ![BolAAzuL USB-C Dock](https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/BolAAzuL.jpg?raw=true)
+  - <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/BolAAzuL.jpg" width="400"/>
   - DisplayPort Alt Mode compatible
   - USB 2.0 port (expandable with additional hub)
   - USB-C Pass-Through for charging
 
 - **[Cable Matters USB-C Multiport](https://www.amazon.com/dp/B06Y5N3YCD)**
-  - ![Cable Matters USB-C Multiport](https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Cable_Matters_USB_Hub_Lite.png?raw=true)
+  - <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Cable_Matters_USB_Hub_Lite.png" width="400"/>
   - DisplayPort Alt Mode compatible
   - USB 2.0 × 2
   - 1 GB Ethernet
   - USB-C Pass-Through for charging
 
 - **[Cable Matters 8-in-1 Dock](https://www.amazon.com/dp/B0BNW5GT6K)**
-  - ![Cable Matters 8-in-1 Dock](https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Cable_Matters_USB_Hub.jpg?raw=true)
+  - <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Cable_Matters_USB_Hub.jpg" width="400"/>
   - DisplayPort Alt Mode compatible
   - USB 3.2
   - USB 2.0
@@ -85,12 +85,12 @@ Must include **Realtek RTD2168** or **RTD2166** chip for proper 15kHz support.
 ### Tested & Recommended DP to VGA DACs
 
 - **[Cable Matters DisplayPort to VGA](https://www.amazon.com/dp/B005H3Q56I)**
-  - ![Cable Matters DisplayPort to VGA DAC](https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Cable_Matters_DAC.jpg?raw=true)
+  - <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Cable_Matters_DAC.jpg" width="400"/>
   - Realtek RTD2168/2166 chipset
   - **⚠️ WARNING – DP to VGA DAC Compatibility:** Model 102026 is **NOT** compatible with VGA devices that rely on VGA Pin 9 for power. This may damage incompatible devices. [See more details](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Digital-to-Analog-(DAC)#-displayport-to-vga-dac--cable-matters-rtd21682166-model-102026)
 
 - **[CableDeconn DisplayPort to VGA](https://www.amazon.com/dp/B0192Y9XSE)**
-  - ![CableDeconn DisplayPort to VGA DAC](https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Cabledeconn.jpg?raw=true)
+  - <img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/Cabledeconn.jpg" width="400"/>
   - Realtek chipset
   - Generally compatible with CRT devices
   - Good alternative to Cable Matters
@@ -223,14 +223,5 @@ A slight delay during resolution changes is normal and expected.
 | **USB-C → DP (Full Featured)** | Cable Matters 8-in-1 Dock | [Buy on Amazon](https://www.amazon.com/dp/B0BNW5GT6K) |
 | **DP → VGA DAC (Recommended)** | Cable Matters DP to VGA | [Buy on Amazon](https://www.amazon.com/dp/B005H3Q56I) |
 | **DP → VGA DAC (Alternative)** | CableDeconn DP to VGA | [Buy on Amazon](https://www.amazon.com/dp/B0192Y9XSE) |
-
----
-
-## Next Steps
-
-- Return to [How to v43](how-to-v43.md) for installation steps
-- For dual-boot setups, see the **Dual-Boot Installation** section in [How to v43](how-to-v43.md)
-- For detailed configuration steps, see [HowTo_CRT_Script_Configuration.md](HowTo_CRT_Script_Configuration.md)
-- Report any hardware compatibility findings to [Discord: ##crt-x86_64](https://discord.com/invite/JXhfRTr)
 
 ---
