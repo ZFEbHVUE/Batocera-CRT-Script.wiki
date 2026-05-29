@@ -346,32 +346,6 @@ Key points:
    - The script will verify the MD5 checksum and then extract the image for dual-boot
    - [![Install Video Demo](https://img.youtube.com/vi/wBMKV1cuVOY/0.jpg)](https://youtu.be/wBMKV1cuVOY)
 
-##### Option B: Manual CRT Script Transfer (Alternative to SSH)
-
-If you prefer to manually transfer the CRT Script files instead of using SSH, you can:
-
-1. Download the CRT Script via the bash command on a PC:
-   ```bash
-   bash <(curl -Ls https://bit.ly/batocera-crt-script-v43 | sed 's/\r$//')
-   ```
-   Or extract from the GitHub repository and get the `Batocera-CRT-Script` folder
-
-2. Extract/prepare the `Batocera-CRT-Script` folder
-
-3. Access Batocera over your network via SMB:
-   [📎 Batocera Network File Transfer Guide](https://wiki.batocera.org/add_games_bios?s%5B%5D=transfer#add_games_bios_files_to_batocera)
-
-4. Drag and drop the `Batocera-CRT-Script` folder into `/userdata/system` (Via SMB, you're already in `/userdata`)
-
-5. Then proceed with SSH to run the script:
-   ```bash
-   cd /userdata/system/Batocera-CRT-Script/Batocera_ALLINONE
-   chmod 755 Batocera-CRT-Script-v43.sh
-   ./Batocera-CRT-Script-v43.sh
-   ```
-
-**Note:** The dual-boot process will still use OPTION A or OPTION B (from Step 3 above) to obtain the x86_64 X11 image and MD5 file. This manual transfer is only for the CRT Script itself.
-
 #### Step 4: PHASE 1 - Zen3 Wayland + X11 Extract
 
 The script will now extract the x86_64 X11 boot configuration. Follow the onscreen prompts:
