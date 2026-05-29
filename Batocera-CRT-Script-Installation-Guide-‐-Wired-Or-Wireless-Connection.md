@@ -29,13 +29,13 @@ You now have two installation paths:
 
 ### Key Differences from v42
 
-|| Feature | v42 | v43 |
-||---------|-----|-----|
-|| X11 exclusive | Yes | Yes |
-|| Wayland/X11 dual-boot | No | Yes (new) |
-|| Black-screen prevention | Flexible | Strict step-by-step rules |
-|| CRT unplugging requirement | Not necessary | **Required for some steps** |
-|| Port selection | Fixed at install | Can be changed by rerunning |
+| Feature | v42 | v43 |
+|---------|-----|-----|
+| X11 exclusive | Yes | Yes |
+| Wayland/X11 dual-boot | No | Yes (new) |
+| Black-screen prevention | Flexible | Strict step-by-step rules |
+| CRT unplugging requirement | Not necessary | **Required for some steps** |
+| Port selection | Fixed at install | Can be changed by rerunning |
 
 ---
 
@@ -433,10 +433,10 @@ If you need to move the CRT cable to a different port:
 
 ## 🔀 Installation Methods Comparison
 
-|| Method | Pros | Cons |
-||--------|------|------|
-|| **SSH curl** | Fast, remote-friendly, no file handling | Requires network access |
-|| **Manual upload** | Works offline (after transfer), gives full control | Slower, more steps involved |
+| Method | Pros | Cons |
+|--------|------|------|
+| **SSH curl** | Fast, remote-friendly, no file handling | Requires network access |
+| **Manual upload** | Works offline (after transfer), gives full control | Slower, more steps involved |
 
 **Recommendation:** Use SSH curl if possible—it's the fastest and least error-prone.
 
