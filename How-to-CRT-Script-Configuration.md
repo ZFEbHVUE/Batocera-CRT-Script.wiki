@@ -484,12 +484,3 @@ v43 includes these interactive configuration steps:
 - v43 features **improved hardware detection** for AMD Sea Islands GPUs and other chipsets
 
 ---
-
-## Next Steps
-
-- Return to [Batocera v43 CRT Script Installation Guide ‐ Wired Or Wireless Connection](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Batocera-v43-CRT-Script-Installation-Guide-%E2%80%90-Wired-Or-Wireless-Connection) to continue with installation
-- For hardware-specific questions, see [HowTo_Handheld_Devices.md](HowTo_Handheld_Devices.md)
-- For adapter chain details, see [HowTo_Handheld_Devices.md](HowTo_Handheld_Devices.md)
-- Report configuration issues to [Discord: ##crt-x86_64](https://discord.com/invite/JXhfRTr)
-
----
