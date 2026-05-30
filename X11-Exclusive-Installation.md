@@ -65,8 +65,9 @@ You're no longer locked to the connector used during installation. The installer
    ![QR Code for Mobile Installation](https://raw.githubusercontent.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/main/wiki_page/bit.ly_batocera-crt-script_small.png)
 
    > This command chain downloads the latest version, extracts its contents, moves the folder, sets script permissions, preserves backups (if any), and runs the installer.
-
-4. Follow the onscreen instructions for configuring your CRT output: See [How to CRT Script Configuration](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/How-to-CRT-Script-Configuration)
+ 
+> [!IMPORTANT]
+> 4. Follow the onscreen instructions for configuring your CRT output: See [How to CRT Script Configuration](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/How-to-CRT-Script-Configuration)
 
 5. When prompted, press **Enter** to reboot
 
