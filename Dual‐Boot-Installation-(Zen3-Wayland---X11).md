@@ -174,7 +174,8 @@ After shutdown, power on your device. It will now boot in **X11 mode**. Follow t
    ./Batocera-CRT-Script-v43.sh
    ```
 
-3. Follow the onscreen instructions for configuring your CRT output: See [How to CRT Script Configuration](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/How-to-CRT-Script-Configuration)
+> [!IMPORTANT]
+> 3. Follow the onscreen instructions for configuring your CRT output: See [How to CRT Script Configuration](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/How-to-CRT-Script-Configuration)
 
 4. You will be prompted that a **shutdown is required**
    - Again, shutting down may take up to 30 seconds for handheld devices
