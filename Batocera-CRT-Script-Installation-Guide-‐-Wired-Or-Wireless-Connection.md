@@ -27,8 +27,10 @@ Confirm your GPU/APU and adapters are supported before flashing or running the i
 ### Pre-installation checklist
 
 - [ ] **Batocera v43** image downloaded from [batocera.org/download](https://batocera.org/download)
-  - **X11 Exclusive:** Desktop PC / Laptop / NUC (x86_64)
-  - **Dual-Boot:** Steam Deck / Zen3 image (only if you need HD/CRT Mode Switcher)
+  - For X11 Exclusive: Desktop PC, Laptop, NUC and Intel-based Apple Computers (download)
+  - For Dual Boot Zen3 Wayland:
+    - Steam Deck (download)
+    - Optional: Desktop PC, Laptop, NUC and Intel-based Apple Computers (download & md5) ***These can also be downloaded from within the Batocera-CRT-Script if you care not to manually install both those files***
 - [ ] USB drive or SSD flashed with that image
 - [ ] CRT display with correct cables/adapters (VGA, DVI-I, or DP with a proper DAC)
 - [ ] Batocera on your network; SSH client ready (phone or PC is fine)
