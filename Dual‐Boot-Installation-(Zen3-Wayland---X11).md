@@ -33,7 +33,7 @@ Key points:
 
 ---
 
-Complete the [pre-installation checklist](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Batocera-CRT-Script-Installation-Guide-%E2%80%90-Wired-Or-Wireless-Connection#pre-installation-checklist) on the main installation guide, plus:
+See the [pre-installation checklist](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Batocera-CRT-Script-Installation-Guide-%E2%80%90-Wired-Or-Wireless-Connection#pre-installation-checklist) on the main installation guide, plus:
 
 - [ ] HD monitor or handheld built-in display for Zen3 Wayland
 - [ ] CRT with the adapter chain from [Handheld & Portable Device Support](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Handheld-&-Portable-Device-Support) if applicable
@@ -41,9 +41,6 @@ Complete the [pre-installation checklist](https://github.com/ZFEbHVUE/Batocera-C
 ---
 
 ## Step 1: Flash Batocera v43
-
-> [!IMPORTANT]
-> Dual-Boot is meant for those who wish to take advantage of switching between handheld and CRT mode. Batocera v42 x86_64 introduced screen tearing on the Steam Deck display and cannot be fixed.
 
 1. Download **Steamdeck (download)** [batocera.org/download](https://batocera.org/download)
     - Yes, you can use this on a PC as well
