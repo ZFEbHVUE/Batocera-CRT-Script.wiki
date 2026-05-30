@@ -9,7 +9,7 @@
 > - **If you will not use an HD monitor and the Mode Switcher, Zen3 Dual-Boot is a waste of time.** Use X11 Exclusive instead.
 > - **If you are using ONLY a CRT**, use [X11 Exclusive Installation](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/X11-Exclusive-Installation).
 
-> [!IMPORTANT]
+> [!CAUTION]
 > **Dual-Boot requires stricter setup steps than X11 Exclusive.** Unlike the X11-only path, you must set VIDEO OUTPUT to your HD display before connecting your CRT output. This prevents black-screen issues on Zen3 Wayland systems.
 
 ---
