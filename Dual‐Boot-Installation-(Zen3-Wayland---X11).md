@@ -3,7 +3,7 @@
 > [!IMPORTANT]
 > **Use this guide only if you need the Zen3 image.**
 >
-> Zen3 Dual-Boot exists so you can run **Zen3 Wayland on an HD monitor** (or Steam Deck built-in display) **and X11 on a CRT**, and switch between them with the **HD/CRT Mode Switcher** app.
+> Zen3 Dual-Boot exists so you can run **Zen3 Wayland on an HD monitor** (or Steam Deck built-in display) **and X11 on a CRT**, and switch between them with the **[HD/CRT Mode Switcher](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/HD-CRT-Mode-Switcher)** app.
 > - **If you will not use an HD monitor and the Mode Switcher...**
 > - **If you are using ONLY a CRT...**
 >
