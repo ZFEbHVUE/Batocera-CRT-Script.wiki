@@ -66,15 +66,24 @@ The script groups profiles into these categories:
 
 ### How to Choose Your Monitor Profile
 
+**Consumer CRTs and BVM/PVMs — recommended testing order:**
+
+If you have a consumer CRT, broadcast monitor (BVM/PVM), or unmarked display and aren't sure which profile fits, try profiles in this order:
+
+1. **`arcade_15`** — try this first
+2. **`generic_15`** — if `arcade_15` doesn't look right
+3. **`ntsc`** — if still not correct
+4. **`pal`** — only if your CRT is limited to PAL modes (very rare)
+
+> [!TIP]
+> Most users find `arcade_15` works on the first try. Only move down the list if you have display issues.
+
 **1. If you know your monitor's brand/model:**
    - Find your monitor in the list (e.g., `ms929` for Nanao, `k7000` for Wells Gardner)
    - Select that profile number
 
 **2. If you have a generic consumer CRT (home arcade, jamma cab, or unmarked):**
-   - Look for a **15 KHz frequency marking** on the monitor's rear panel
-   - If marked `15 KHz`: Use `arcade_15` (most common)
-   - If marked `31 KHz`: Use `generic_15` or a VESA profile
-   - If you can't find markings: Start with `arcade_15` (safest default for most arcade setups)
+   - Use the testing order above: `arcade_15` → `generic_15` → `ntsc` → `pal`
 
 **3. If you have a multisync arcade monitor (supports multiple frequencies):**
    - Use `arcade_15_25`, `arcade_15_31`, or `arcade_15_25_31` depending on which frequencies your monitor supports
@@ -330,7 +339,7 @@ If you have a GunCon2 lightgun (arcade light gun controller), this step lets you
 ### GunCon2 Configuration Options
 
 > [!IMPORTANT]
-> GunCon2 calibration resolution is **completely separate** from your main boot resolution. Changing this does NOT affect your boot/ES display at all. Your boot resolution remains whatever you chose in Step 2 (640×480 or 768×576).
+> GunCon2 calibration resolution is **completely separate** from your main boot resolution. Changing this does NOT affect your boot/ES display at all. Your boot resolution remains whatever you chose in Step 3 (640×480 or 768×576).
 
 #### Default Calibration (Recommended)
 
@@ -393,10 +402,10 @@ On first boot after rebooting:
 1. **Emulation Station should appear on your CRT** in your chosen resolution
 2. **The UI should be readable and properly sized**
 3. **All menus should respond to controller input**
-4. **Go to MAIN MENU > SYSTEM SETTINGS > HARDWARE** to verify **VIDEO OUTPUT** and **VIDEO MODE** are set correctly
+4. Go to **MAIN MENU > SYSTEM SETTINGS > HARDWARE** to **verify** VIDEO OUTPUT and VIDEO MODE are set correctly (the script sets these automatically; you should not need to configure them manually)
 
 If you see:
-- **Black screen:** See troubleshooting in main [Batocera v43 CRT Script Installation Guide ‐ Wired Or Wireless Connection](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Batocera-v43-CRT-Script-Installation-Guide-%E2%80%90-Wired-Or-Wireless-Connection) guide
+- **Black screen:** See troubleshooting in [X11 Exclusive Installation](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/X11-Exclusive-Installation) or [Dual-Boot Installation](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11))
 - **Stretched/distorted image:** Your resolution may not match your CRT's native capability
 - **Wrong rotation:** Go back through the script or run it again to select a different rotation
 
@@ -475,12 +484,9 @@ v43 includes these interactive configuration steps:
 
 ## v43-Specific Notes
 
-**Differences from v42:**
+**What changed from v42:**
 
-- v43 uses **EDID resolution selection** (numbered list) instead of freeform text entry
-- v43 **includes Advanced Configuration menu** for dotclock and Switchres tuning
-- v43 **includes GunCon2 calibration setup** (not in v42)
 - v43 **automatically disables 240p boot resolutions** due to lack of official Emulation Station theme support
-- v43 features **improved hardware detection** for AMD Sea Islands GPUs and other chipsets
+- v43 **automatically sets VIDEO OUTPUT and VIDEO MODE** during installation, so you no longer need the manual post-installation steps that were required in v42 (verify only)
 
 ---
