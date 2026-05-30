@@ -135,18 +135,6 @@ If VIDEO OUTPUT or VIDEO MODE are missing or wrong:
 
 ---
 
-## Summary: X11 Exclusive at a Glance
-
-1. Flash v43 x86_64 image
-2. Boot Batocera (CRT off or on different input during BIOS)
-3. Run CRT Script via SSH or manual transfer
-4. Select CRT output port and configuration profile
-5. Reboot when script completes
-6. Connect CRT and verify VIDEO OUTPUT & VIDEO MODE are set
-7. Emulation Station should appear on your CRT
-
----
-
 ## Troubleshooting
 
 ### Black Screen on CRT After Install
