@@ -3,9 +3,9 @@
 > [!IMPORTANT]
 > **This guide is for the standard x86_64 Batocera v43 image.**
 >
-> The **HD/CRT Mode Switcher** app is available on X11 Exclusive installs too. You do not need Zen3 Dual-Boot to use the Mode Switcher.
+> The **[HD/CRT Mode Switcher](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/HD-CRT-Mode-Switcher)** app is available on X11 Exclusive installs too. You do not need Zen3 Dual-Boot to use the Mode Switcher.
 >
-> Use [Dual-Boot Installation](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11)) **only** if you need the **Zen3 Wayland** image for an HD monitor (e.g. Steam Deck built-in display or supported PC Monitor Combo) **and** you plan to use the Mode Switcher to switch between HD and CRT. Otherwise, stay on this X11 path.
+> Use [Dual-Boot Installation](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11)) **only** if you need the **Zen3 Wayland** image for an HD monitor (e.g. Steam Deck built-in display or supported PC Monitor Combo) **and** you plan to use the [HD/CRT Mode Switcher](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/HD-CRT-Mode-Switcher) to switch between HD and CRT. Otherwise, stay on this X11 path.
 
 ---
 
