@@ -4,10 +4,8 @@
 > **Use this guide only if you need the Zen3 image.**
 >
 > Zen3 Dual-Boot exists so you can run **Zen3 Wayland on an HD monitor** (or Steam Deck built-in display) **and X11 on a CRT**, and switch between them with the **[HD/CRT Mode Switcher](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/HD-CRT-Mode-Switcher)** app.
-> - **If you will not use an HD monitor and the Mode Switcher...**
-> - **If you are using ONLY a CRT...**
->
-> Then Zen3 Dual-Boot is a waste of time and you should follow [X11 Exclusive Installation](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/X11-Exclusive-Installation) instead
+> 
+> If you **DO NOT** plan on switching between HD/Handheld and CRT monitors using the Mode Switcher ONLY a CRT, then Zen3 Dual-Boot is a waste of time and you should follow [X11 Exclusive Installation](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/X11-Exclusive-Installation) instead
 >
 > ***The HD/CRT Mode Switcher is also available on X11 Exclusive Installation. Dual-Boot is **not** required.***
 
@@ -42,16 +40,19 @@ Complete the [pre-installation checklist](https://github.com/ZFEbHVUE/Batocera-C
 
 ---
 
-## Step 1: Download Zen3 & x86_64 Batocera v43
+## Step 1: Flash Batocera v43
 
 > [!IMPORTANT]
 > Dual-Boot is meant for those who wish to take advantage of switching between handheld and CRT mode. Batocera v42 x86_64 introduced screen tearing on the Steam Deck display and cannot be fixed.
 
-1. Flash the **Zen3 image** using [BalenaEtcher](https://etcher.balena.io/) or similar
+1. Download **Steamdeck (download)** [batocera.org/download](https://batocera.org/download)
+    - Yes, you can use this on a PC as well
 
-2. Install the drive into your device
+2. Flash the **Zen3 image** using [BalenaEtcher](https://etcher.balena.io/) or similar
 
-3. **Before powering it on, unplug the USB-C or other output to your CRT.** Failure to do so may cause your HD screen to black out.
+3. Install the drive into your device
+
+4. **Before powering it on, unplug the USB-C or other output to your CRT.** Failure to do so may cause your HD screen to black out.
 
 > [!TIP]
 > **Steam Deck Users:** You may need to go into the [Steam Deck BIOS](https://www.youtube.com/watch?v=0GNr6kEI7zM&t=328s) to boot Batocera from your drive.
@@ -112,8 +113,9 @@ Complete the [pre-installation checklist](https://github.com/ZFEbHVUE/Batocera-C
 
    **OPTION B - Transfer the x86_64 X11 image yourself**
    - Download both files from [Batocera Linux](https://batocera.org/download):
-     - **Desktop PC, Laptop, NUC and Intel-based Apple Computers** image (`batocera-x86_64-43-*.img.gz`)
-     - **MD5 checksum file** (`batocera-x86_64-43-*.img.gz.md5`)
+     - **Desktop PC, Laptop, NUC and Intel-based Apple Computers** (download & md5)
+       - `batocera-x86_64-43-*.img.gz`
+       - `batocera-x86_64-43-*.img.gz.md5`
    - Transfer both files to `/userdata` on your Batocera device
    - The script will verify the MD5 checksum and then extract the image for dual-boot
    - [![Install Video Demo](https://img.youtube.com/vi/wBMKV1cuVOY/0.jpg)](https://youtu.be/wBMKV1cuVOY)
