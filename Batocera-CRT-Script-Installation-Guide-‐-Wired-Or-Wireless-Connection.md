@@ -24,6 +24,9 @@ Confirm your GPU/APU and adapters are supported before flashing or running the i
 **PC CRT (31 kHz VGA/SVGA)?** Use the dedicated wiki guide instead of the 15 kHz workflow:  
 [PC CRT's & Setup Instructions](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Pc-CRT's-&-Setup-Instructions)
 
+### Handheld Devices
+- [Handheld & Portable Device Support](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Handheld-&-Portable-Device-Support) — Steam Deck, ROG Ally, adapter chains
+
 ### Pre-installation checklist
 
 - [ ] **Batocera v43** image downloaded from [batocera.org/download](https://batocera.org/download)
@@ -55,8 +58,6 @@ SSH is the fastest way to run the installer. You do not need a second PC; a phon
 **iOS:** Blink Shell, Termius, a-Shell, WebSSH  
 **Android:** ConnectBot, JuiceSSH, Termius, Termux
 
----
-
 ## Choose Your Installation Path
 
 Pick **one** guide below. Each includes flash steps, the curl installer (two equivalent URLs), script prompts, and post-install verification.
@@ -72,13 +73,6 @@ Pick **one** guide below. Each includes flash steps, the curl installer (two equ
 | **[X11 Exclusive Installation](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/X11-Exclusive-Installation)** | v43 **x86_64** | CRT-only PC, or HD + CRT on x86_64 with the HD/CRT Mode Switcher |
 | **[Dual-Boot Installation (Zen3 Wayland + X11)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11))** | v43 **Zen3** | You need **Zen3 Wayland on the HD display** (e.g. Steam Deck screen) **and** CRT via X11, with the HD/CRT Mode Switcher |
 
-### Related guides
-
-- [How to CRT Script Configuration](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/How-to-CRT-Script-Configuration) — monitor profile, resolution, rotation, advanced options
-- [Handheld & Portable Device Support](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Handheld-&-Portable-Device-Support) — Steam Deck, ROG Ally, adapter chains
-
----
-
 ## What's New in v43 (vs v42)
 
 | Feature | v42 | v43 |
@@ -90,8 +84,6 @@ Pick **one** guide below. Each includes flash steps, the curl installer (two equ
 | Port changes after install | Rerun script | Same |
 | Post-install VIDEO OUTPUT/MODE | Manual | **Automatic** (verify only) |
 | 240p boot/ES resolution | Available | **Disabled** (no official theme support) |
-
----
 
 ## After Installation
 
@@ -126,6 +118,5 @@ chmod 755 Batocera-CRT-Script-v43.sh
 
 ## Next Steps
 
-- **HD + CRT:** [HD/CRT Mode Switcher](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/HD-CRT-Mode-Switcher) is in **CRT TOOLS** on both install paths
 - **Full wiki:** [Batocera-CRT-Script Wiki](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki)
 - **Repo:** [Batocera-CRT-Script on GitHub](https://github.com/ZFEbHVUE/Batocera-CRT-Script)
