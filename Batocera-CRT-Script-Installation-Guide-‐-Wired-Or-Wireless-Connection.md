@@ -63,11 +63,11 @@ Pick **one** guide below. Each includes flash steps, the curl installer (two equ
 
 | Path | Batocera image | Use when |
 |------|----------------|----------|
-| **[X11 Exclusive Installation](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/X11-Exclusive-Installation)** | v43 **x86_64** | CRT-only PC, or HD + CRT on x86_64 with the Mode Switcher |
-| **[Dual-Boot Installation (Zen3 Wayland + X11)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11))** | v43 **Zen3** | You need **Zen3 Wayland on the HD display** (e.g. Steam Deck screen) **and** CRT via X11, with the **HD/CRT Mode Switcher** |
+| **[X11 Exclusive Installation](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/X11-Exclusive-Installation)** | v43 **x86_64** | CRT-only PC, or HD + CRT on x86_64 with the [HD/CRT Mode Switcher](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/HD-CRT-Mode-Switcher) |
+| **[Dual-Boot Installation (Zen3 Wayland + X11)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11))** | v43 **Zen3** | You need **Zen3 Wayland on the HD display** (e.g. Steam Deck screen) **and** CRT via X11, with the **[HD/CRT Mode Switcher](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/HD-CRT-Mode-Switcher)** |
 
 > [!IMPORTANT]
-> **Do not use Zen3 Dual-Boot unless you need an HD monitor and the Mode Switcher.**
+> **Do not use Zen3 Dual-Boot unless you need an HD monitor and the [HD/CRT Mode Switcher](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/HD-CRT-Mode-Switcher).**
 >
 > - The **HD/CRT Mode Switcher** works on **X11 Exclusive and Dual-Boot**.
 > - **X11 Exclusive** is correct if you only use a CRT, or HD + CRT on the standard x86_64 image.
@@ -120,6 +120,6 @@ Select the new port when prompted, then reboot.
 
 ## Next Steps
 
-- **HD + CRT:** HD/CRT Mode Switcher is in **CRT TOOLS** on both install paths
+- **HD + CRT:** [HD/CRT Mode Switcher](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/HD-CRT-Mode-Switcher) is in **CRT TOOLS** on both install paths
 - **Full wiki:** [Batocera-CRT-Script Wiki](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki)
 - **Repo:** [Batocera-CRT-Script on GitHub](https://github.com/ZFEbHVUE/Batocera-CRT-Script)
