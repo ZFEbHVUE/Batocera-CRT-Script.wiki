@@ -3,11 +3,7 @@
 > [!IMPORTANT]
 > **This guide is for the standard x86_64 Batocera v43 image.**
 >
-> The **[HD/CRT Mode Switcher](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/HD-CRT-Mode-Switcher)** app is available on X11 Exclusive installs too. You do not need Zen3 Dual-Boot to use the Mode Switcher.
->
 > Use [Dual-Boot Installation](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11)) **only** if you need the **Zen3 Wayland** image for an HD monitor (e.g. Steam Deck built-in display or supported PC Monitor Combo) **and** you plan to use the [HD/CRT Mode Switcher](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/HD-CRT-Mode-Switcher) to switch between HD and CRT. Otherwise, stay on this X11 path.
-
----
 
 ## Important Information (Same as v42)
 
@@ -25,17 +21,15 @@ You're no longer locked to the connector used during installation. The installer
 
 ---
 
-Complete the [pre-installation checklist](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Batocera-CRT-Script-Installation-Guide-%E2%80%90-Wired-Or-Wireless-Connection#pre-installation-checklist) on the main installation guide before you start.
-
----
-
 ## Step 1: Flash Batocera v43
 
-1. Flash the image using [BalenaEtcher](https://etcher.balena.io/) or similar
+1. Download **Desktop PC, Laptop, NUC and Intel-based Apple Computers (download)** [batocera.org/download](https://batocera.org/download)
 
-2. Install the drive into your PC
+2. Flash the image using [BalenaEtcher](https://etcher.balena.io/) or similar
 
-3. **CRT safety:** Keep your CRT **powered off** or on a different input during BIOS/post boot. The default output may send unsafe signals before Batocera initializes CRT-safe modelines.
+3. Install the drive into your PC
+
+4. **CRT safety:** Keep your CRT **powered off** or on a different input during BIOS/post boot. The default output may send unsafe signals before Batocera initializes CRT-safe modelines.
 
 ---
 
@@ -165,7 +159,7 @@ If VIDEO OUTPUT or VIDEO MODE are missing or wrong:
 
 - Press **R** to rescan outputs
 - Try an EDID/dummy plug on the analog output
-- For AMD R9 380 and similar: run the script once to re-enable analog outputs, reboot, then rerun (see [main installation guide](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Batocera-CRT-Script-Installation-Guide-%E2%80%90-Wired-Or-Wireless-Connection#amd-r9-380-and-similar-analog-not-detected))
+- For AMD R9 380 and similar: run the script once to re-enable analog outputs, reboot, then rerun manual script
 
 ### No Picture at All
 
