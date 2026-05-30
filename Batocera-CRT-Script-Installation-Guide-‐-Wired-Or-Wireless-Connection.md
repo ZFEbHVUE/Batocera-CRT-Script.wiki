@@ -18,7 +18,7 @@
 Confirm your GPU/APU and adapters are supported before flashing or running the installer:
 
 - [Hardware Compatibility (Wiki)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki#-hardware-compatibility)
-- [Supported AMD dGPUs & APUs](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Supported-dGPUs-&-APUs)
+- [Supported AMD dGPUs & APUs](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Supported-AMD-dGPUs-&-APUs)
 - [Supported NVIDIA Maxwell Cards (Proprietary Driver)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Supported-NVIDIA-Maxwell-Cards-%28Proprietary-Driver%29)
 
 **PC CRT (31 kHz VGA/SVGA)?** Use the dedicated wiki guide instead of the 15 kHz workflow:  
