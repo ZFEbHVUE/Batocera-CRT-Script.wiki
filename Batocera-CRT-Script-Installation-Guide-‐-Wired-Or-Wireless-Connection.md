@@ -95,10 +95,12 @@ Pick **one** guide below. Each includes flash steps, the curl installer (two equ
 
 ## After Installation
 
-### Change CRT output port later
+### Change CRT output port to a  later
 
 ```bash
-/userdata/system/Batocera-CRT-Script/Batocera_ALLINONE/./Batocera-CRT-Script-v43.sh
+cd /userdata/system/Batocera-CRT-Script/Batocera_ALLINONE
+chmod 755 Batocera-CRT-Script-v43.sh
+./Batocera-CRT-Script-v43.sh
 ```
 
 Select the new port when prompted, then reboot.
@@ -107,6 +109,11 @@ Select the new port when prompted, then reboot.
 
 1. Run the installer once (see [X11 Exclusive Installation](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/X11-Exclusive-Installation)), then reboot when asked.
 2. Rerun the same script and complete CRT setup.
+```bash
+cd /userdata/system/Batocera-CRT-Script/Batocera_ALLINONE
+chmod 755 Batocera-CRT-Script-v43.sh
+./Batocera-CRT-Script-v43.sh
+```
 
 ### Troubleshooting
 
