@@ -12,8 +12,6 @@
 > [!CAUTION]
 > **Dual-Boot requires stricter setup steps than X11 Exclusive.** Unlike the X11-only path, you must set VIDEO OUTPUT to your HD display before connecting your CRT output. This prevents black-screen issues on Zen3 Wayland systems.
 
----
-
 ## Dual-Boot Hardware Requirements
 
 ### PC Requirements
