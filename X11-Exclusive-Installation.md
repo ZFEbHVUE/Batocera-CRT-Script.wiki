@@ -101,6 +101,14 @@ Use this if installing via file transfer over the network:
 
 7. Follow the same onscreen prompts as Option A-4
 
+> [!TIP]
+> **AMD R9 380 and similar (analog not detected)**
+>
+> 1. Run the installer once then reboot when asked.
+> 2. Manually run `cd /userdata/system/Batocera-CRT-Script/Batocera_ALLINONE
+chmod 755 Batocera-CRT-Script-v43.sh
+./Batocera-CRT-Script-v43.sh` and complete CRT setup.
+
 ---
 
 ## Step 3: After Reboot — Verify Settings
