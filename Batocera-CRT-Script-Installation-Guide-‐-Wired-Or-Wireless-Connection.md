@@ -1,5 +1,3 @@
-## 🚧 WORK IN PROGRESS!!! 🚧
-
 > [!CAUTION]
 > **Unsupported Scan Rates & CRT Hardware Safety**
 >
