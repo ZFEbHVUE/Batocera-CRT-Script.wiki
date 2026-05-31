@@ -1,5 +1,3 @@
-## 🚧 WORK IN PROGRESS!!! 🚧
-
 > [!IMPORTANT]
 > This guide covers handheld and portable devices (Steam Deck, ROG Ally, etc.) and their specific adapter chains for CRT output.
 
