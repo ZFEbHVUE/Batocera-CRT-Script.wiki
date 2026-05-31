@@ -196,34 +196,6 @@ amdgpu=false
 
 ---
 
-## 🧱 Van Gogh (RDNA 2 – DCN 3.x, Zen 2)
-
-> Steam Deck architecture APUs
-
-### Handheld Devices
-
-- Steam Deck LCD
-- Steam Deck OLED
-
-### Potential handheld:
-- ASUS ROG Xbox Ally (Ryzen Z2 A) – awaiting verification
-
-✅ Confirmed working with with interlace support
-
-⚠️ Ryzen Z2 A is believed to be closely related to Van Gogh but remains unverified.
-
----
-
-## 🧱 Rembrandt (RDNA 2 – DCN 3.x, Zen 3+)
-
-### Handheld Devices
-
-- Lenovo Legion Go S (Ryzen Z2 Go)
-
-⚠️ Expected to be supported with interlace support but awaiting verification.
-
----
-
 ## 🟣 RDNA 3 – Navi 3x (DCN 3.2+)
 
 - Radeon RX 7600 / 7700 XT / 7800 XT / 7900 XT / 7900 XTX  
@@ -398,15 +370,34 @@ This list contains **hopefully** all mobile, embedded, PRO, and OEM-only AMD APU
 
 ---
 
-## 🧱 Phoenix (RDNA 3 – DCN 3.1.4, Zen 4)
+## 🧱 Van Gogh (RDNA 2 – DCN 3.x, Zen 2)
 
-> Ryzen 7040 Series APUs with RDNA3 GPU (confirmed interlace support via GroovyArcade)
+> Steam Deck architecture APUs
 
-- Ryzen 5 7540U / 7640U
-- Ryzen 7 7840U / 7840HS / 7840H
-- Ryzen 9 7940HS / 7940H
-- Ryzen Z1 / Z1 Extreme
-- PRO 7640U / 7840U / 7540U
+### Confirmed Handheld Devices
+
+- Steam Deck LCD
+- Steam Deck OLED
+
+### Awaiting Verification
+
+- ASUS ROG Xbox Ally (Ryzen Z2 A)
+
+✅ Steam Deck LCD and OLED confirmed working with AMD interlaced patches.
+
+⚠️ Ryzen Z2 A is believed to be closely related to Van Gogh but remains unverified.
+
+---
+
+## 🧱 Rembrandt (RDNA 2 – DCN 3.x, Zen 3+)
+
+### Awaiting Verification
+
+- Lenovo Legion Go S (Ryzen Z2 Go)
+
+⚠️ Expected to support interlace via the AMD interlaced patchset but awaiting verification.
+
+---
 
 ## 🧱 Phoenix / Hawk Point (RDNA 3 – DCN 3.1.4, Zen 4)
 
