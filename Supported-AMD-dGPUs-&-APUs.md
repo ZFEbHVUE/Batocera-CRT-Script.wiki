@@ -196,6 +196,34 @@ amdgpu=false
 
 ---
 
+## 🧱 Van Gogh (RDNA 2 – DCN 3.x, Zen 2)
+
+> Steam Deck architecture APUs
+
+### Handheld Devices
+
+- Steam Deck LCD
+- Steam Deck OLED
+
+### Potential handheld:
+- ASUS ROG Xbox Ally (Ryzen Z2 A) – awaiting verification
+
+✅ Confirmed working with with interlace support
+
+⚠️ Ryzen Z2 A is believed to be closely related to Van Gogh but remains unverified.
+
+---
+
+## 🧱 Rembrandt (RDNA 2 – DCN 3.x, Zen 3+)
+
+### Handheld Devices
+
+- Lenovo Legion Go S (Ryzen Z2 Go)
+
+⚠️ Expected to be supported with interlace support but awaiting verification.
+
+---
+
 ## 🟣 RDNA 3 – Navi 3x (DCN 3.2+)
 
 - Radeon RX 7600 / 7700 XT / 7800 XT / 7900 XT / 7900 XTX  
@@ -380,6 +408,15 @@ This list contains **hopefully** all mobile, embedded, PRO, and OEM-only AMD APU
 - Ryzen Z1 / Z1 Extreme
 - PRO 7640U / 7840U / 7540U
 
+## 🧱 Phoenix / Hawk Point (RDNA 3 – DCN 3.1.4, Zen 4)
+
+### Handheld Devices
+
+- ASUS ROG Ally (Ryzen Z1 / Z1 Extreme)
+- ASUS ROG Ally X (Ryzen Z1 Extreme)
+- Lenovo Legion Go (Ryzen Z1 Extreme)
+- Lenovo Legion Go S (Ryzen Z1 Extreme)
+
 ---
 
 ## 🧱 Strix Point (RDNA 3.5 – DCN 3.2.x, Zen 5/5c hybrid)
@@ -389,6 +426,11 @@ This list contains **hopefully** all mobile, embedded, PRO, and OEM-only AMD APU
 - Ryzen AI 7 360
 - Ryzen AI 9 365
 - Ryzen AI 9 HX 370
+
+### Handheld Devices
+
+- ASUS ROG Xbox Ally X (Ryzen AI Z2 Extreme)
+- MSI Claw A8 (Ryzen Z2 Extreme)
 
 ---
 
