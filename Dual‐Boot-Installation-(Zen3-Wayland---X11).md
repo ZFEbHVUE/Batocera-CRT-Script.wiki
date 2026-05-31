@@ -1,5 +1,3 @@
-## 🚧 WORK IN PROGRESS!!! 🚧
-
 > [!IMPORTANT]
 > **Use this guide only if you need the Zen3 image.**
 >
