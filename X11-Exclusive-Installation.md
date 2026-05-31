@@ -1,5 +1,3 @@
-## 🚧 WORK IN PROGRESS!!! 🚧
-
 > [!IMPORTANT]
 > **This guide is for the standard x86_64 Batocera v43 image.**
 >
