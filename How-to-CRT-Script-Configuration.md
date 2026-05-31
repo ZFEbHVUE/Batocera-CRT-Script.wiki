@@ -1,5 +1,3 @@
-## 🚧 WORK IN PROGRESS!!! 🚧
-
 This guide provides detailed information about each step in the Batocera CRT Script v43 configuration process. Use this when you need to understand what each option means or troubleshoot configuration choices.
 
 ---
