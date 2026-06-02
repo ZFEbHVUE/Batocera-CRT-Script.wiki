@@ -1,8 +1,8 @@
 # Switchres.ini Overrides for RetroArch.
 
-This page explains how to use custom `switchres.ini` files with RetroArch.
+This page explains how to use custom `switchres.ini` files with RetroArch
 
-With the newer RetroArch version included, it is now possible to use **game overrides**.  
+With the newer RetroArch versions included in Batocera, it is now possible to use **game overrides**.  
 This makes it much easier to create a `switchres.ini` override for one specific game without affecting the whole core or a full ROM folder.
 
 ---
