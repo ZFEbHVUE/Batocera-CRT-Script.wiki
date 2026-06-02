@@ -58,7 +58,7 @@ Follow these steps to apply a `switchres.ini` override for a specific core in Re
 
 ### 4. Save Content Directory Override
 - Navigate to:
-  - **Override -> Save Content Directory Override**
+  - **Override -> Save Content Directory Overrides**
 - This will create a configuration folder for the core.
 
 ---
@@ -170,9 +170,9 @@ Follow these steps to enable super resolution for specific games in RetroArch:
 
 ---
 
-### 6. Save Content Directory Override
+### 6. Save Content Directory Overrides
 - Navigate to:
-  - **Override -> Save Content Directory Override**
+  - **Override -> Save Content Directory Overrides**
 - This will create a configuration folder for the core.
 
 ---
@@ -260,7 +260,7 @@ If you want to adjust the geometry settings for specific games, follow these ste
 
 ### 6. Save Content Directory Override
 - Navigate to:
-  - **Override -> Save Content Directory Override**
+  - **Override -> Save Content Directory Overrides**
 - This will create a configuration folder for the core.
 
 ---
