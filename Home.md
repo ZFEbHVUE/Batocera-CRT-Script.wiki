@@ -33,7 +33,7 @@
 - ➡️ [How Mode Switching Works (Switchres, RetroArch, GroovyMAME)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/How-Mode-Switching-Works-(Switchres,-RetroArch,-GroovyMAME))
 - ➡️ [Adding resolutions in videomodes.conf](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Adding-resolutions-in-videomodes.conf)
 - ➡️ [Geometry Adjustments for videomodes.conf](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Geometry-Adjustments-for-videomodes.conf)
-- ➡️ [How to Disable Mode Switching for AMD APUs & dGPUs using a DAC](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/How-to-Disable-Mode-Switching-for-AMD-APUs-&-dGPUs-using-a-DAC)
+- ➡️ [RetroArch ‐ How to Disable Mode Switching for AMD APUs & dGPUs using a DAC](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/RetroArch-%E2%80%90-How-to-Disable-Mode-Switching-for-AMD-APUs-&-dGPUs-using-a-DAC)
 - ➡️ [In‐Game resolution switching for Wine (Windows) or Steam](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/In%E2%80%90Game-resolution-switching-for-Wine-(Windows)-or-Steam)
 - ➡️ [3DS Resolution Switching](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/3DS-Resolution-Switching)
 - ➡️ [PSX Resolution Upscaling & Downsampling](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/PSX-Resolution-Upscaling-&-Downsampling)
