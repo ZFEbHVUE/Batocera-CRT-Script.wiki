@@ -162,6 +162,9 @@ or with a keyboard:
 Shift + F1
 ```
 
+<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/RetroArch_Quick_Menu.png" width="256"/>
+
+
 ---
 
 ## 4. Save a Game Override
@@ -171,6 +174,9 @@ Navigate to:
 ```text
 Overrides -> Save Game Overrides
 ```
+<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/RetroArch_Quick_Menu_Overrides.png" width="256"/>
+
+<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/RetroArch_Quick_Menu_Overrides_Save_Game_Overrides.png" width="256"/>
 
 This creates a game-specific RetroArch override file.
 
