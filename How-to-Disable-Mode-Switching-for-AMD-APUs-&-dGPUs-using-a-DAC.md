@@ -139,4 +139,4 @@ This setup gives you granular control over which games switch modes — great fo
 																											  
 
 
-➡️ [Analog to digital (DAC)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Analog-to-digital-(DAC))
+➡️ [Digital to Analog (DAC)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Digital-to-Analog-(DAC))
