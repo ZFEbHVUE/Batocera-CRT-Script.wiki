@@ -1,41 +1,237 @@
-## 🔧 How to Disable Mode Switching for AMD APUs (Per-Game with `switchres.ini`)
+# RetroArch - How to Disable Mode Switching for AMD APUs & dGPUs using a DAC
 
-This guide explains how to **override SwitchRes resolution switching** on a per-game basis. It’s particularly useful when running on **AMD APUs** where unnecessary mode switching may cause screen flicker or other issues.
+This guide explains how to use a custom `switchres.ini` override to prevent unnecessary Switchres mode switching in RetroArch.
 
-We will reference the main configuration documentation here:  
-➡️ [switchres.ini override wiki page](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/switchres.ini-override)
+This can be useful on some **AMD APUs and dGPUs when using a digital-to-analog converter (DAC)**, where changing modelines may cause screen flicker, sync loss, a temporary black screen, or other display issues.
 
----
+For the full override system and priority order, see:
 
-## 🧩 Concept
-																								
-
-The idea is to create a **SwitchRes override INI** that prevents SwitchRes from changing video modes.
-																
-															  
-															  
-															  
-															  
-
-To avoid applying it globally, we’ll use **RetroArch Content Directory Overrides** (per-folder overrides).  
-That means:
-
-- You place games in a dedicated ROM subfolder (example: `240_no_mode_switch/`)
-- RetroArch creates an override `.cfg` for that folder
-- You then place the matching `*.switchres.ini` **in RetroArch’s config override folder** (NOT in the ROM folder)
-
-Example folder tags:
-- `224_no_mode_switch` for games running in 224p  
-- `240_no_mode_switch` for games running in 240p
-- `448_no_mode_switch` for games running in 448i
-- `478_no_mode_switch` for games running in 478i
-- `480_no_mode_switch` for games running in 480i
+➡️ [Switchres.ini Overrides for RetroArch](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Switchres.ini-Overrides-for-RetroArch)
 
 ---
 
-## 📁 Folder Structure Example (ROMs)
+## Concept
 
-Organize your ROMs like this (PlayStation used as an example):
+Normally, Switchres can generate or select a video mode based on the game being launched.
+
+For most CRT setups, this is useful.
+
+However, some AMD + DAC setups may behave better if a game or group of games is forced to use a fixed output mode instead of letting Switchres dynamically change to another mode.
+
+The idea is simple:
+
+1. Create a RetroArch override.
+2. Create a matching `.switchres.ini` override file.
+3. Add only the Switchres options needed to force the desired output mode.
+
+The `.switchres.ini` file must be placed in the RetroArch config override folder, not inside the ROM folder.
+
+Example RetroArch config folder:
+
+```text
+/userdata/system/configs/retroarch/config/<core_name>/
+```
+
+Example Switchres override file:
+
+```text
+/userdata/system/configs/retroarch/config/<core_name>/<override_name>.switchres.ini
+```
+
+---
+
+## Which Override Method Should You Use?
+
+Use the method that matches what you want to control:
+
+```text
+One specific game        -> Save Game Overrides
+Several games in a folder -> Save Content Directory Overrides
+Whole RetroArch core      -> Core-wide Switchres override
+All RetroArch cores       -> Global RetroArch Switchres override
+```
+
+For this guide, the two most useful methods are:
+
+- **Per-game override** for one specific problem game.
+- **Folder-based override** for several games that should share the same fixed mode.
+
+---
+
+## Full Copy vs Minimal Override Files
+
+You can copy `/etc/switchres.ini` as a starting point, but this is not required.
+
+A `.switchres.ini` override can be very small and only include the settings you want to change.
+
+Example minimal override:
+
+```ini
+user_mode 2560x240
+interlace 0
+```
+
+Switchres will still read the normal settings from:
+
+```text
+/etc/switchres.ini
+```
+
+Then it applies only the options found in the more specific `.switchres.ini` override file.
+
+This makes small game or folder overrides cleaner and easier to maintain.
+
+---
+
+# Recommended Method: Disable Mode Switching for One Game
+
+Use this method if only one game needs a fixed Switchres output mode.
+
+In this example, we use:
+
+- **System:** PlayStation
+- **Core:** `PCSX-ReARMed`
+- **Game:** `Castlevania - Symphony of the Night (USA)`
+- **Wanted output mode:** `2560x240`
+
+---
+
+## 1. Select the Correct Core in EmulationStation
+
+In EmulationStation, make sure the game is using the correct RetroArch core.
+
+For this example:
+
+```text
+PCSX-ReARMed
+```
+
+---
+
+## 2. Start the Game
+
+Launch the game from EmulationStation.
+
+Example:
+
+```text
+Castlevania - Symphony of the Night (USA)
+```
+
+---
+
+## 3. Open the RetroArch Quick Menu
+
+While the game is running, open the RetroArch Quick Menu.
+
+Usually this is done with:
+
+```text
+[HOTKEY] + South Button
+```
+
+or with a keyboard:
+
+```text
+Shift + F1
+```
+
+---
+
+## 4. Save a Game Override
+
+Navigate to:
+
+```text
+Overrides -> Save Game Overrides
+```
+
+This creates a game-specific RetroArch override file.
+
+For this example, RetroArch creates:
+
+```text
+/userdata/system/configs/retroarch/config/PCSX-ReARMed/Castlevania - Symphony of the Night (USA).cfg
+```
+
+---
+
+## 5. Exit the Emulator
+
+Exit the game and return to EmulationStation or terminal/SSH.
+
+---
+
+## 6. Create the Matching `.switchres.ini` File
+
+Create a matching `.switchres.ini` file with the same base name as the `.cfg` file.
+
+Example:
+
+```text
+/userdata/system/configs/retroarch/config/PCSX-ReARMed/Castlevania - Symphony of the Night (USA).switchres.ini
+```
+
+You can create it manually, or from SSH/terminal:
+
+```bash
+nano "/userdata/system/configs/retroarch/config/PCSX-ReARMed/Castlevania - Symphony of the Night (USA).switchres.ini"
+```
+
+Add the fixed Switchres mode you want.
+
+Example for a 240p super resolution:
+
+```ini
+user_mode 2560x240
+interlace 0
+```
+
+---
+
+## 7. Remove the RetroArch `.cfg` File if It Is Not Needed
+
+If you only created the game override so Switchres could use the matching filename, you can remove the RetroArch `.cfg` file afterwards.
+
+Example command:
+
+```bash
+rm "/userdata/system/configs/retroarch/config/PCSX-ReARMed/Castlevania - Symphony of the Night (USA).cfg"
+```
+
+This keeps the game-specific `switchres.ini` override, but removes the unnecessary RetroArch settings override.
+
+> If you also want RetroArch settings to apply to this game, keep the `.cfg` file and edit it instead of deleting it.
+
+---
+
+## Result
+
+The game now has its own fixed Switchres output mode:
+
+```text
+/userdata/system/configs/retroarch/config/PCSX-ReARMed/Castlevania - Symphony of the Night (USA).switchres.ini
+```
+
+Only this game is affected.
+
+---
+
+# Optional Method: Disable Mode Switching for a Folder of Games
+
+Use this method if several games should use the same fixed output mode.
+
+This is useful if you want to group games by output height, for example:
+
+```text
+224_no_mode_switch
+240_no_mode_switch
+448_no_mode_switch
+478_no_mode_switch
+480_no_mode_switch
+```
+
+Example ROM folders:
 
 ```text
 /userdata/roms/psx/240_no_mode_switch/YourGame.bin
@@ -44,99 +240,327 @@ Organize your ROMs like this (PlayStation used as an example):
 
 ---
 
-## ⚙️ Create the Content Directory Override (RetroArch)
+## 1. Create a ROM Sub-Folder
 
-1. Launch a game from the subfolder (example: `/psx/240_no_mode_switch/`).
-2. Open the **RetroArch Quick Menu**.
-3. Go to:
-   - **Overrides** → **Save Content Directory Overrides**
-4. Exit the game.
+Create a folder under your ROM system folder.
 
-This creates a `.cfg` file in the RetroArch core config folder:
+Example:
 
 ```text
-/userdata/system/configs/retroarch/config/<core_name>/
+/userdata/roms/psx/240_no_mode_switch
 ```
-
-Example (path only — core name will vary):
-```text
-/userdata/system/configs/retroarch/config/<core_name>/240_no_mode_switch.cfg
-```
-
-✅ Tip: You only need this step to ensure RetroArch generates the correct folder name and location.
-Once your *.switchres.ini override is in place (next section), you can delete the .cfg file if you don’t want RetroArch overrides affecting anything else in that folder.
 
 ---
 
-## 🧷 Where the `.switchres.ini` Override MUST Go
+## 2. Move the Games into the Folder
 
-Place a matching `.switchres.ini` in the **same RetroArch core config folder**:
+Place the games that should use the same fixed output mode inside that folder.
+
+Example:
 
 ```text
-/userdata/system/configs/retroarch/config/<core_name>/240_no_mode_switch.switchres.ini
+/userdata/roms/psx/240_no_mode_switch/Game1.bin
+/userdata/roms/psx/240_no_mode_switch/Game2.bin
 ```
 
-✅ Important: **Do NOT place `*.switchres.ini` inside `/userdata/roms/...`**  
-SwitchRes overrides are loaded from RetroArch config paths, as documented on the override wiki page.
+After moving games into new folders, refresh or re-scan your game list in EmulationStation if needed.
 
 ---
 
-## 🔍 How to Find the Correct Resolution
+## 3. Start a Game from the Folder
 
-1. Launch the game in Batocera.
-2. Exit the game.
-3. Check the following logs for the resolution that was used:
-   ```text
-   /userdata/system/logs/es_launch_stdout.log
-   /userdata/system/logs/es_launch_stderr.log
-   ```
-4. Look for messages from SwitchRes like:
-   ```text
-   Switchres: modeline generated for 320x240@60.000
-   ```
+Launch one game from:
 
-Use the detected resolution (e.g., 320x240) when deciding what fixed mode to force in your override file.
+```text
+/userdata/roms/psx/240_no_mode_switch
+```
 
 ---
 
-## ✏️ Sample `240_no_mode_switch.switchres.ini`
+## 4. Save a Content Directory Override
+
+Open the RetroArch Quick Menu and navigate to:
+
+```text
+Overrides -> Save Content Directory Overrides
+```
+
+RetroArch will create a folder-based override file.
+
+Example:
+
+```text
+/userdata/system/configs/retroarch/config/PCSX-ReARMed/240_no_mode_switch.cfg
+```
+
+The important part is the base filename:
+
+```text
+240_no_mode_switch
+```
+
+The matching Switchres override must use the same base filename:
+
+```text
+240_no_mode_switch.switchres.ini
+```
+
+---
+
+## 5. Exit the Emulator
+
+Exit the game and return to EmulationStation or terminal/SSH.
+
+---
+
+## 6. Create the Matching Folder `.switchres.ini`
 
 Create this file:
 
 ```text
-/userdata/system/configs/retroarch/config/<core_name>/240_no_mode_switch.switchres.ini
+/userdata/system/configs/retroarch/config/PCSX-ReARMed/240_no_mode_switch.switchres.ini
 ```
 
-With content like:
+Example command:
+
+```bash
+nano "/userdata/system/configs/retroarch/config/PCSX-ReARMed/240_no_mode_switch.switchres.ini"
+```
+
+Example content for forcing a 240p super resolution:
 
 ```ini
-# Force a specific user mode, format: width x height (@ refresh is optional depending on setup)
-# You can use 0 as a wildcard for width or refresh rate
 user_mode 2560x240
-
-# Disable interlaced modes entirely
 interlace 0
 ```
 
 ---
 
-## ✅ Final Notes
+## 7. Remove the Generated `.cfg` File if It Is Not Needed
 
-- This method disables dynamic resolution switching for **only the games inside that subfolder** (via Content Directory Override).
-- After moving ROMs into new subfolders, **re-scan your game list** in EmulationStation if needed.
-- You can reuse the same subfolder + override for multiple games:
+If you only created the content-directory override so Switchres could use the matching filename, you can remove the RetroArch `.cfg` file afterwards.
+
+Example command:
+
+```bash
+rm "/userdata/system/configs/retroarch/config/PCSX-ReARMed/240_no_mode_switch.cfg"
+```
+
+This keeps the folder-based Switchres override, but removes the unnecessary RetroArch settings override.
+
+> If you also want RetroArch settings to apply to this folder, keep the `.cfg` file and edit it instead of deleting it.
+
+---
+
+## Result
+
+All games launched from:
 
 ```text
-			   
-/userdata/roms/psx/240_no_mode_switch/Game1.bin
-/userdata/roms/psx/240_no_mode_switch/Game2.bin
+/userdata/roms/psx/240_no_mode_switch
+```
+
+will use:
+
+```text
+/userdata/system/configs/retroarch/config/PCSX-ReARMed/240_no_mode_switch.switchres.ini
+```
+
+Games outside that folder will continue using the normal Switchres behavior, unless another more specific override exists.
+
+---
+
+# How to Find the Correct Resolution
+
+Before creating a fixed override, it is useful to check what resolution Switchres normally selects for the game.
+
+1. Launch the game normally.
+2. Exit the game.
+3. Check the logs:
+
+```text
+/userdata/system/logs/es_launch_stdout.log
+/userdata/system/logs/es_launch_stderr.log
+```
+
+Look for Switchres messages similar to:
+
+```text
+Switchres: modeline generated for 320x240@60.000
+```
+
+Use the detected height when deciding which fixed mode to force.
+
+Example:
+
+```text
+320x240 -> user_mode 2560x240
+320x224 -> user_mode 2560x224
 ```
 
 ---
 
-This setup gives you granular control over which games switch modes — great for fine-tuning picky setups on AMD APUs with a DAC.
-   
-																											  
+# Example Fixed Modes
 
+These are example starting points for common 15 kHz output heights.
+
+## 224p
+
+```ini
+user_mode 2560x224
+interlace 0
+```
+
+## 240p
+
+```ini
+user_mode 2560x240
+interlace 0
+```
+
+## 448i
+
+```ini
+user_mode 2560x448
+interlace 1
+```
+
+## 478i
+
+```ini
+user_mode 2560x478
+interlace 1
+```
+
+## 480i
+
+```ini
+user_mode 2560x480
+interlace 1
+```
+
+> For progressive modes such as 224p and 240p, `interlace 0` is normally correct.
+>
+> For interlaced modes such as 448i, 478i, or 480i, do **not** use `interlace 0`, because that would prevent Switchres from using interlaced output.
+
+---
+
+# Important Path Reminder
+
+The `.switchres.ini` override file must be placed in the RetroArch config override folder:
+
+```text
+/userdata/system/configs/retroarch/config/<core_name>/
+```
+
+Do **not** place it inside the ROM folder.
+
+Correct:
+
+```text
+/userdata/system/configs/retroarch/config/PCSX-ReARMed/240_no_mode_switch.switchres.ini
+```
+
+Incorrect:
+
+```text
+/userdata/roms/psx/240_no_mode_switch/240_no_mode_switch.switchres.ini
+```
+
+---
+
+# Notes and Troubleshooting
+
+## The Filename Must Match the RetroArch Override Name
+
+If RetroArch creates:
+
+```text
+240_no_mode_switch.cfg
+```
+
+Then the Switchres override must be:
+
+```text
+240_no_mode_switch.switchres.ini
+```
+
+If RetroArch creates:
+
+```text
+Castlevania - Symphony of the Night (USA).cfg
+```
+
+Then the Switchres override must be:
+
+```text
+Castlevania - Symphony of the Night (USA).switchres.ini
+```
+
+The base filename must match exactly.
+
+---
+
+## The Core Folder Name Must Be Correct
+
+The file must be placed inside the correct RetroArch core folder.
+
+Example:
+
+```text
+/userdata/system/configs/retroarch/config/PCSX-ReARMed/
+```
+
+Other cores will use different folder names.
+
+---
+
+## Use Minimal Overrides When Possible
+
+For this specific use case, a minimal override is often easier than copying the full `/etc/switchres.ini`.
+
+Example:
+
+```ini
+user_mode 2560x240
+interlace 0
+```
+
+This keeps the override easy to read and reduces the chance of accidentally changing unrelated Switchres options.
+
+---
+
+## Use Folder Overrides for Multiple Games
+
+Do not create separate per-game overrides for many games if they all need the same fixed mode.
+
+Instead, place them in a folder such as:
+
+```text
+/userdata/roms/psx/240_no_mode_switch
+```
+
+Then use one matching folder override:
+
+```text
+/userdata/system/configs/retroarch/config/PCSX-ReARMed/240_no_mode_switch.switchres.ini
+```
+
+---
+
+# Final Result
+
+You can now disable or reduce unwanted Switchres mode switching at the level you need:
+
+```text
+One problem game       -> game-specific .switchres.ini
+Several similar games  -> folder-specific .switchres.ini
+Whole core             -> core-wide .switchres.ini
+All RetroArch cores    -> global RetroArch switchres.ini
+```
+
+This gives fine control over AMD APU and dGPU setups using a DAC, without forcing the same fixed mode globally for every RetroArch game.
+
+---
 
 ➡️ [Digital to Analog (DAC)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Digital-to-Analog-(DAC))
