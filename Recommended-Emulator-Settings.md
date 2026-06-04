@@ -169,7 +169,7 @@ Crop mode: All Borders
 - Use **Standalone ScummVM** for best compatibility and scaling.
 - RetroArch ScummVM core often has issues with cropping and aspect ratio that don’t persist between sessions.
 - If you must use the core, consider an override:
-  - [📘 switchres.ini override guide](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/switchres.ini-override)
+  - [📘 [Switchres.ini Overrides for RetroArch](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Switchres.ini-Overrides-for-RetroArch)
   - Configs are stored at:  
     `/userdata/system/configs/retroarch/config/<core_name>`
 
