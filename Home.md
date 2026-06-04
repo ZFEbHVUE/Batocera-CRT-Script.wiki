@@ -29,7 +29,7 @@
 - ➡️ [How to adjust the Geometry manually](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/How-to-adjust-the-Geometry-manually)
 
 ### ⚙️ Advanced Configuration
-- ➡️ [RetroArch ‐ CRT Switchres ‐ Geometry Adjustments](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/RetroArch-%E2%80%90-CRT-Switchres-%E2%80%90-Geometry-Adjustmentsch)
+- ➡️ [RetroArch ‐ CRT Switchres ‐ Geometry Adjustments](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/RetroArch-%E2%80%90-CRT-Switchres-%E2%80%90-Geometry-Adjustments)
 - ➡️ [Switchres.ini Overrides for RetroArch](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Switchres.ini-Overrides-for-RetroArch)
 - ➡️ [How Mode Switching Works (Switchres, RetroArch, GroovyMAME)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/How-Mode-Switching-Works-(Switchres,-RetroArch,-GroovyMAME))
 - ➡️ [Adding resolutions in videomodes.conf](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Adding-resolutions-in-videomodes.conf)
