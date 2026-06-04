@@ -197,5 +197,5 @@ Emulators that don’t support the Switchres API rely on the resolutions listed 
 ## 📚 External Resources
 
 - [Scaling for Handheld Systems](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Scaling-for-Hanheld-system)
-- [switchres.ini override](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/switchres.ini-override)
+- [Switchres.ini Overrides for RetroArch](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Switchres.ini-Overrides-for-RetroArch)
 - [Complete CRT Tech Talk Playlist](https://www.youtube.com/playlist?list=PLn5sTGew1WGCMO7Bi-MD7VgFWAoeXbU93)
