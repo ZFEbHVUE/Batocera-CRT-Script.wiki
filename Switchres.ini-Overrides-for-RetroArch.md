@@ -719,6 +719,8 @@ or with a keyboard:
 Shift + F1
 ```
 
+<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/RetroArch_Quick_Menu.png" width="256"/>
+
 ---
 
 ## 6. Save a Content Directory Override
