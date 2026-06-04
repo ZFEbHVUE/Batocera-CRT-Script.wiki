@@ -24,6 +24,9 @@ In a Batocera installation, both presets are located directly in the `dithering`
 ## How to enable it in RetroArch (quick way)
 1. Start a game
 2. Open the RetroArch Quick Menu [HOTKEY] + South button or Shift+F1
+
+<img src="https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/RetroArch_Quick_Menu.png" width="256"/>
+
 3. Go to **Shaders**
 4. Set **Video Shaders = ON**
 5. **Load** the shader / preset:
