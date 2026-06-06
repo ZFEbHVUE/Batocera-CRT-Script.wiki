@@ -180,7 +180,7 @@ amdgpu=false
 - Radeon Pro W5500 / W5700  
 - Apple Radeon Pro W5700X
 
-✅ All RDNA1 GPUs support 1080i and standard interlace modes
+✅ All RDNA1 confirmed with interlace support
 
 ---
 
