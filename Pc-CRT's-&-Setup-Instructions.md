@@ -1,11 +1,19 @@
 # 🖥️ Batocera CRT Script — PC CRT Displays (31 kHz VGA)
 
 > This page explains how to use **PC CRT monitors** (VGA/SVGA, ~31 kHz and up) with Batocera using the **Batocera-CRT-Script** *lite flow*.  
-> Most **modern PC CRTs already expose correct EDID** and **do not support interlace** (15 kHz/480i), so you typically **don’t need the full 15 kHz pipeline**.  
-> You mainly:
-> 1) Keep everything **progressive**,  
-> 2) Let the Monitor EDID expose the modes the Monitor supports.   
-> 3) Set a few global Batocera/Switchres options.
+>
+> Most PC CRT monitors already expose correct EDID and are designed for **31 kHz and higher horizontal scan rates**. Because of that, they usually do **not** support standard **15 kHz TV/arcade modes** such as 240p or normal 480i.
+>
+> Important clarification: **15 kHz and interlace are not the same thing.**
+>
+> Interlace is a scan method. A PC CRT is not automatically limited to progressive scan only. Some PC CRTs can display interlaced modes if the timing stays inside the monitor’s supported horizontal and vertical scan range.
+>
+> For the normal PC CRT setup, the safe recommendation is still:
+>
+> 1) Keep everything **31 kHz or higher**,  
+> 2) Use **progressive modes by default**,  
+> 3) Let the monitor EDID expose the modes the monitor supports,  
+> 4) Set a few global Batocera/Switchres options.
 
 <details>
 <summary>📑 Table of Contents (click to expand)</summary>
@@ -13,8 +21,9 @@
 - [🖥️ Batocera CRT Script — PC CRT Displays (31 kHz VGA)](#-batocera-crt-script--pc-crt-displays-31-khz-vga)
   - [✅ What this page covers](#-what-this-page-covers)
   - [🧠 Key points (PC CRT vs TV/Arcade CRT)](#-key-points-pc-crt-vs-tvarcade-crt)
+  - [🧩 Interlace vs 15 kHz](#-interlace-vs-15-khz)
   - [🔌 Connections & GPU notes](#-connections--gpu-notes)
-  - [🚀 Quick setup (PC CRT, progressive-only)](#-quick-setup-pc-crt-progressive-only)
+  - [🚀 Quick setup (PC CRT, 31 kHz+ progressive default)](#-quick-setup-pc-crt-31-khz-progressive-default)
     - [1) Edit `batocera.conf`](#1-edit-batoceraconf)
     - [Why these matter (PC CRT context)](#why-these-matter-pc-crt-context)
     - [2) Set Switchres to a PC 31 kHz profile](#2-set-switchres-to-a-pc-31-khz-profile)
@@ -31,21 +40,59 @@
 ## ✅ What this page covers
 
 - PC CRTs and other 17–21″ VGA/SVGA tubes.
-- **Progressive-only** operation (no 15 kHz / no interlace).
+- Recommended **31 kHz+ progressive** operation for normal PC CRT use.
+- Why standard **15 kHz TV/arcade modes** such as 240p and normal 480i should not be used on typical PC CRTs.
+- The difference between **interlace** and **15 kHz**.
 - Minimal **`batocera.conf`** tweaks for RetroArch/MAME on a PC CRT.
-- A small **`/etc/switchres.ini`** adjustment (progressive VGA profile).
+- A small **`/etc/switchres.ini`** adjustment using a progressive VGA/PC CRT profile.
 - A note about **R9 380/380X** analog output.
 
 ---
 
 ## 🧠 Key points (PC CRT vs TV/Arcade CRT)
 
-- **Horizontal scan**: PC CRTs start around **30–31.5 kHz** (VGA 640×480@60).  
-- **Interlace**: **Not supported** on **most** PC CRTs. Stick to progressive 31 kHz+ modes.  
-- **EDID**: Present on “newer” PC CRTs. Let EDID advertise safe resolutions/refresh.  
+- **Horizontal scan**: Typical PC CRTs start around **30–31.5 kHz** horizontal scan, for example VGA 640×480@60.
+- **15 kHz modes**: Standard TV/arcade modes such as **240p** and normal **480i** are usually **not supported** by typical VGA/SVGA PC CRT monitors.
+- **Interlace**: Interlace itself is not the same thing as 15 kHz. Some PC CRTs can display interlaced timings if the generated mode is inside the monitor’s supported scan range.
+- **Safe default**: For normal Batocera PC CRT use, stick to **progressive 31 kHz+ modes**.
+- **EDID**: Present on many newer PC CRTs. Let EDID advertise safe resolutions and refresh rates.
 - **Switchres**: Use a **PC 31 kHz compatible monitor profile**.
 
 ---
+
+## 🧩 Interlace vs 15 kHz
+
+The important distinction is:
+
+```text
+Interlace = a scan method
+15 kHz    = a horizontal scan frequency used by TV/arcade modes like 240p and normal 480i
+```
+
+A PC CRT is not automatically progressive-only. Some PC CRT monitors can display interlaced modes, as long as the generated timing stays within the monitor’s supported horizontal and vertical sync range.
+
+The real limitation for most VGA/SVGA PC CRTs is **15 kHz**.
+
+Typical PC CRT monitors start around **31 kHz**, so they normally cannot sync to standard 15 kHz TV/arcade modes such as:
+
+```text
+240p
+480i
+```
+
+So the safe rule is:
+
+```text
+Do not send 15 kHz modes to a normal VGA PC CRT.
+Use 31 kHz+ modes.
+Use progressive modes by default.
+Use interlaced PC timings as advanced settings.
+```
+
+It does **not** mean that every PC CRT is physically incapable of displaying interlaced timings.
+
+---
+
 ## 🔌 Connections & GPU notes
 
 - Use **VGA** (DE-15) or **DVI-I** output directly from your GPU, if available.  
@@ -59,7 +106,7 @@
 
 ---
 
-## 🚀 Quick setup (PC CRT, progressive-only)
+## 🚀 Quick setup (PC CRT, 31 kHz+ progressive default)
 
 ### 1) Edit `userdata/system/batocera.conf`
 
@@ -143,7 +190,7 @@ Edit **`/etc/switchres.ini`**
 Minimal, safe example for PC CRTs:
 
 <details>
-<summary>📄 Click to expand CRT config for /etc/switchres.ini``</summary>
+<summary>📄 Click to expand CRT config for `/etc/switchres.ini`</summary>
 
 ```ini
 Select monitor preset
@@ -174,7 +221,14 @@ Enable on-the-fly generation of video modes
 # Enable on-the-fly generation of video modes
 	modeline_generation       1
 
-Disable interlaced modes
+# Keep the normal PC CRT workflow progressive.
+#
+# This prevents Switchres from automatically generating or selecting
+# interlaced modes.
+#
+# This does NOT mean PC CRTs are physically incapable of interlace.
+# It is only a conservative default for normal 31 kHz+ PC CRT use.
+#
 # Allow interlaced modes (existing or generated)
 	interlace                 0
 
@@ -192,7 +246,7 @@ When experimenting with different monitor profiles, you can skip saving the over
 
 | Profile       | Use case                                    | H freq range    | Notes                                   |
 |---------------|---------------------------------------------|-----------------|-----------------------------------------|
-| `pc_31_120`   | PC CRTs, VGA/SVGA (progressive only)        | 31–120 kHz      | Default safe choice for most PC CRTs.   |
+| `pc_31_120`   | PC CRTs, VGA/SVGA                           | 31–120 kHz      | Default safe choice for most PC CRTs.   |
 | `pc_70_120`   | Newer PC CRTs (SVGA+ with higher scan)      | 70–120 kHz      | For tubes that don’t sync below 70 kHz. |
 | `arcade_31`   | High-res arcade CRTs (e.g. Sega NAOMI)      | 31 kHz          | For dedicated arcade VGA monitors.      |
 | `vesa_480`    | VESA 640×480 @ 60–85 Hz                     | ~31 kHz         | Legacy VGA baseline mode.               |
@@ -262,7 +316,12 @@ reboot
 ## ❓ FAQ
 
 **Q: Can I force 240p/480i (15 kHz) on a PC CRT?**  
-A: No. PC CRTs like these start at ~31 kHz and won’t sync to 15 kHz interlaced or progressive.
+A: Usually, no. Typical VGA/SVGA PC CRTs start around 31 kHz horizontal scan and normally will not sync to standard 15 kHz TV/arcade modes such as 240p or normal 480i.
+
+**Q: Does that mean PC CRTs cannot display interlace?**  
+A: No. Interlace and 15 kHz are not the same thing.
+
+PC CRTs can display interlaced timings if the mode stays inside the monitor’s supported horizontal and vertical sync range, and if the GPU, driver, modeline, and DAC support proper interlaced output.
 
 ---
 
