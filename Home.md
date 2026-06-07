@@ -17,6 +17,7 @@
 - ➡️ [Sea Islands (GCN 2.x DCE 8.x): Interlace Unsupported on amdgpu — Use radeon](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Sea-Islands-(GCN-2.x---DCE-8.x):-Interlace-Unsupported-on-%60amdgpu%60-%E2%80%94-Use-%60radeon%60)
 - ➡️ [Supported NVIDIA Maxwell Cards (Proprietary Driver)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Supported-NVIDIA-Maxwell-Cards-%28Proprietary-Driver%29)
 - ➡️ [Recommended Adapters, Sync Solutions & Transcoders](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-&-Transcoders)
+- ➡️ [VideoAmp – VGA / Analog RGB CRT Interface with Sync Protection and Optional EDID](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/VideoAmp-%E2%80%90-VGA---Analog-RGB-CRT-Interface-with-Sync-Protection-and-Optional-EDID)
 - ➡️ [Digital to Analog (DAC)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Digital-to-Analog-(DAC))
 
 ### 🎨 Display & CRT Tuning
