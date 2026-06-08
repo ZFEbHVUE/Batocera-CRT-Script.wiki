@@ -2,7 +2,6 @@
 
 > **Documentation note:** This page is based on the current VideoAmp readme, the Gamoover and Arcade-Projects project threads, the VideoAmp EDID wiki, and the V5.2 PCB renders shared by **njz3**. The initial technical wording has been reviewed and approved by **njz3 / Bandicoot**, but the page may be updated in the future as the VideoAmp hardware, firmware, companion app, or documentation evolves.
 
-
 The **VideoAmp** is a VGA-based analog RGB interface designed by **Bandicoot** and **njz3** for connecting a PC VGA/RGBHV output to CRT-friendly analog RGB output paths.
 
 In a typical setup this means connecting to an arcade CRT monitor or an RGB SCART CRT television. However, VideoAmp can also be used as a clean RGB/sync interface before another compatible analog device, such as a Component video transcoder or an S-Video/Composite encoder, as long as that device accepts the signal type and scan rate being sent to it.
@@ -432,24 +431,15 @@ Examples:
 31 kHz setup: one safe 31 kHz mode
 ```
 
-This should be treated as a convenience feature only. It is not required for normal Batocera operation, and it should not be presented as an upgrade over software that already handles EDID/modelines properly.
+This is a convenience feature only. It is not required for normal Batocera operation, and it is not an upgrade over software that already handles EDID/modelines properly.
 
 ### Windows / CRT Emudriver / VMMaker Note
 
-For **Windows** with a supported **AMD dGPU** using **CRT Emudriver**, the recommended and ideal path is normally to use **VMMaker**.
+For **Windows** with a supported **AMD dGPU** using **CRT Emudriver**, **VMMaker** is normally the recommended tool for EDID emulation, modelist generation, CRT-safe mode installation, and CRT Emudriver / Switchres integration.
 
-VMMaker already handles the important software-side pieces:
+In this workflow, VideoAmp should be treated primarily as the hardware interface in the signal chain, while VMMaker and CRT Emudriver handle the software-side mode management.
 
-```text
-EDID emulation at OS/software level
-Modelist generation
-CRT-safe mode installation
-Integration with CRT Emudriver / Switchres workflows
-```
-
-Because of this, VideoAmp EDID should **not** be described as a replacement for VMMaker, or as an upgrade over CRT Emudriver's normal software workflow.
-
-For CRT Emudriver users, the real VideoAmp benefits are mainly:
+For CRT Emudriver users, the main VideoAmp benefits are:
 
 ```text
 RGB video amplification
@@ -461,14 +451,14 @@ GunCon / GunCon2 sync support
 Other hardware convenience features
 ```
 
-The VideoAmp EDID function can still be used if a user deliberately wants that workflow, but it should be explained clearly that VMMaker already provides EDID and modelist features natively. Otherwise it can sound like extra hardware is required to do something the software already does well.
+The VideoAmp EDID function can still be used deliberately, but it is optional. It is not required as a replacement for VMMaker, and it should not be treated as an upgrade over CRT Emudriver's normal software workflow.
 
-A safe way to describe this is:
+A simple rule is:
 
 ```text
-For CRT Emudriver + VMMaker users, VideoAmp EDID is optional.
-Use VMMaker for EDID/modelist generation unless you have a specific reason not to.
-If you choose to use VideoAmp EDID anyway, keep it simple and avoid duplicating mode-management in multiple places.
+For CRT Emudriver + VMMaker users, use VMMaker for EDID/modelist generation by default.
+Use VideoAmp EDID only if you have a specific reason for that workflow.
+Avoid duplicating mode-management in multiple places unless you know exactly why you need it.
 ```
 
 This note is specific to:
@@ -796,7 +786,6 @@ VideoAmp:
 
 ```text
 Optionally stores/reports EDID modes if you choose to use that feature
-						   
 Amplifies RGB
 Combines sync
 Filters unsafe horizontal frequencies
@@ -830,9 +819,9 @@ Use GroovyMAME / Switchres for game-specific mode selection
 Use VideoAmp for analog RGB output, amplification, combined sync, protection, and connector convenience
 ```
 
-Do **not** describe VideoAmp EDID as a replacement for VMMaker. VMMaker already does the EDID/modelist work at the OS/software level.
+In this setup, VideoAmp EDID is optional rather than a replacement for VMMaker. VMMaker already handles the EDID/modelist work at the OS/software level.
 
-If a user intentionally wants to use VideoAmp as the main EDID provider anyway, that is possible, but it should be presented as an optional alternative workflow rather than the recommended CRT Emudriver path.
+If a user intentionally wants to use VideoAmp as the main EDID provider anyway, that is possible, but it is an optional alternative workflow rather than the normal recommended CRT Emudriver path.
 
 In a **Batocera** or **GroovyArcade** setup, you normally do **not** need the VideoAmp EDID emulator to provide all available modes. Both distributions already include the AMD kernel patches needed for interlaced mode support, and the system can use its own EDID/modeline workflow.
 
@@ -1195,7 +1184,7 @@ Try:
 - Requires correct CRT-safe modelines
 - Requires a GPU/driver that accepts the requested modes
 - VideoAmp EDID is normally not needed as the primary EDID provider in a Batocera CRT Script setup
-- VideoAmp EDID should not be presented as a replacement or upgrade for CRT Emudriver + VMMaker, because VMMaker already handles EDID emulation and modelist generation
+- In CRT Emudriver + VMMaker setups, VideoAmp EDID is optional because VMMaker already handles EDID emulation and modelist generation
 - Adapter EDID passthrough can be problematic if you choose to use the VideoAmp EDID function
 - Interlaced modes may be limited on some modern GPUs/drivers, especially NVIDIA
 - BIOS/boot behavior is hardware-dependent
@@ -1260,7 +1249,7 @@ GunCon / GunCon2 sync support
 Other hardware convenience features
 ```
 
-It is OK to use the VideoAmp EDID feature if you deliberately want to, but it should not be presented as a required upgrade over VMMaker.
+You can still use the VideoAmp EDID feature if you deliberately want that workflow, but it is optional and not a required upgrade over VMMaker.
 
 For Batocera and GroovyArcade, this is also normally less relevant because AMD interlaced mode support is already handled by the included kernel patches and their own EDID/modeline workflow.
 
