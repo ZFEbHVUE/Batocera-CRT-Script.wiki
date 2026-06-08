@@ -43,7 +43,7 @@ It combines several CRT-friendly functions in one board:
 - [EDID Emulation](#edid-emulation)
   - [Important Batocera Note](#important-batocera-note)
   - [Optional Single-Resolution EDID for Boot Messages](#optional-single-resolution-edid-for-boot-messages)
-  - [Windows / CRT Emudriver / Switchres CLI Note](#windows--crt-emudriver--switchres-cli-note)
+  - [Windows / CRT Emudriver / VMMaker Note](#windows--crt-emudriver--vmmaker-note)
 - [Companion App](#companion-app)
 - [Modelines and EDID Limits](#modelines-and-edid-limits)
 - [Super Resolutions](#super-resolutions)
@@ -104,11 +104,13 @@ The PC/GPU must still output a correct CRT-compatible video mode.
 VideoAmp helps by:
 
 ```text
-1. Reporting CRT-friendly modes to the GPU through EDID, if you choose to use the VideoAmp EDID function.
+1. Optionally providing EDID / monitor-detection data if you choose to use the VideoAmp EDID function.
 2. Amplifying the analog RGB signal.
 3. Combining sync into a CRT-friendly sync signal.
 4. Blocking sync if the horizontal frequency is outside the selected safe range.
 ```
+
+The EDID feature should be understood as optional. It is useful in some workflows, but it is not a replacement for proper driver, modeline, or Switchres configuration.
 
 A good way to summarize it:
 
@@ -417,19 +419,57 @@ Use VideoAmp for analog output, RGB amplification, sync, and protection
 
 In this setup, the VideoAmp EDID function can be disabled in the companion app if you want.
 
-### Optional Single-Resolution EDID for Boot Messages
+### Optional Single-Resolution EDID for Boot / Default Display
 
 One practical optional use is to flash only **one safe resolution** to the VideoAmp EDID emulator.
 
-This can be useful if you want to see some text output, error messages, or logs during early boot after BIOS POST, before Batocera has fully applied its normal CRT setup.
+This can be useful if you want to see text output, error messages, or logs during early boot after BIOS POST, before the operating system has fully applied its normal CRT setup.
 
-This is only a convenience feature. It is not required for normal Batocera operation.
+Examples:
 
-### Windows / CRT Emudriver / Switchres CLI Note
+```text
+15 kHz setup: one safe 15 kHz mode
+31 kHz setup: one safe 31 kHz mode
+```
 
-There is a similar but separate workflow for **Windows** when using a supported **AMD dGPU** with **CRT Emudriver** together with the **Switchres CLI tool**.
+This should be treated as a convenience feature only. It is not required for normal Batocera operation, and it should not be presented as an upgrade over software that already handles EDID/modelines properly.
 
-In that specific Windows setup, you also do **not** need to flash a large list of resolutions to the VideoAmp EDID if you do not want to. A simple approach is to flash only **one safe/default desktop resolution** to the VideoAmp, then let CRT Emudriver and Switchres handle the real mode switching.
+### Windows / CRT Emudriver / VMMaker Note
+
+For **Windows** with a supported **AMD dGPU** using **CRT Emudriver**, the recommended and ideal path is normally to use **VMMaker**.
+
+VMMaker already handles the important software-side pieces:
+
+```text
+EDID emulation at OS/software level
+Modelist generation
+CRT-safe mode installation
+Integration with CRT Emudriver / Switchres workflows
+```
+
+Because of this, VideoAmp EDID should **not** be described as a replacement for VMMaker, or as an upgrade over CRT Emudriver's normal software workflow.
+
+For CRT Emudriver users, the real VideoAmp benefits are mainly:
+
+```text
+RGB video amplification
+Physical monitor/load detection convenience
+H/V sync to combined sync handling
+Configurable frequency protection
+SCART RGB / RGBS / VGA output options
+GunCon / GunCon2 sync support
+Other hardware convenience features
+```
+
+The VideoAmp EDID function can still be used if a user deliberately wants that workflow, but it should be explained clearly that VMMaker already provides EDID and modelist features natively. Otherwise it can sound like extra hardware is required to do something the software already does well.
+
+A safe way to describe this is:
+
+```text
+For CRT Emudriver + VMMaker users, VideoAmp EDID is optional.
+Use VMMaker for EDID/modelist generation unless you have a specific reason not to.
+If you choose to use VideoAmp EDID anyway, keep it simple and avoid duplicating mode-management in multiple places.
+```
 
 This note is specific to:
 
@@ -437,7 +477,7 @@ This note is specific to:
 Windows
 Supported AMD dGPU
 CRT Emudriver
-Switchres CLI
+VMMaker / Switchres workflows
 ```
 
 It should not be generalized to stock Windows drivers, NVIDIA, Intel, or Linux/Batocera setups.
@@ -543,9 +583,11 @@ The word `Modeline` is optional in the VideoAmp readme example.
 
 Older V1/V2 boards can store a more limited number of modelines. V3 and newer boards can store more. The practical number of modes that the OS/GPU actually reads also depends on the GPU driver and EDID limits.
 
-For non-Batocera setups, a carefully selected set of super resolutions can be better than trying to store every possible native resolution in the VideoAmp EDID.
+For setups where VideoAmp is intentionally used as the main EDID provider, a carefully selected set of super resolutions can be better than trying to store every possible native resolution in the VideoAmp EDID.
 
 For **Batocera CRT Script**, this section is mostly optional because Batocera can generate and apply its own EDID binary file on the output connector. In that case, keep the VideoAmp EDID simple or disabled and let Batocera manage the available modes.
+
+For **Windows CRT Emudriver**, do not treat VideoAmp EDID modeline storage as a replacement for VMMaker. VMMaker already handles EDID emulation and modelist generation at the software/driver level.
 
 ---
 
@@ -753,11 +795,12 @@ VideoAmp and Switchres solve different parts of the CRT output problem.
 VideoAmp:
 
 ```text
-Stores EDID modes
-Reports modes to the GPU/OS
+Optionally stores/reports EDID modes if you choose to use that feature
+						   
 Amplifies RGB
 Combines sync
 Filters unsafe horizontal frequencies
+Provides useful hardware connection options
 ```
 
 Switchres:
@@ -777,9 +820,19 @@ Game-specific mode selection must be handled by Batocera, Switchres, GroovyMAME,
 
 ## GroovyMAME Notes
 
-For GroovyMAME, VideoAmp and Switchres still solve different problems.
+For GroovyMAME, VideoAmp and Switchres still solve different parts of the CRT output problem.
 
-On **Windows with a supported AMD dGPU + CRT Emudriver + Switchres CLI**, you do not need to flash a large mode list to the VideoAmp EDID if you do not want to. A common simple workflow is to flash only one safe/default desktop resolution to VideoAmp, then let CRT Emudriver and Switchres handle the real switching.
+On **Windows with a supported AMD dGPU + CRT Emudriver**, the ideal path is normally:
+
+```text
+Use VMMaker / CRT Emudriver for EDID emulation, modelist generation, and mode installation
+Use GroovyMAME / Switchres for game-specific mode selection
+Use VideoAmp for analog RGB output, amplification, combined sync, protection, and connector convenience
+```
+
+Do **not** describe VideoAmp EDID as a replacement for VMMaker. VMMaker already does the EDID/modelist work at the OS/software level.
+
+If a user intentionally wants to use VideoAmp as the main EDID provider anyway, that is possible, but it should be presented as an optional alternative workflow rather than the recommended CRT Emudriver path.
 
 In a **Batocera** or **GroovyArcade** setup, you normally do **not** need the VideoAmp EDID emulator to provide all available modes. Both distributions already include the AMD kernel patches needed for interlaced mode support, and the system can use its own EDID/modeline workflow.
 
@@ -794,11 +847,12 @@ Important points:
 
 - Enable Switchres where appropriate.
 - Use a correct monitor profile.
-- Use super resolutions for broad compatibility.
+- Use super resolutions where they make sense.
 - Use horizontal stretching, not vertical stretching.
 - Keep VideoAmp frequency filters matched to the CRT scan-rate limits.
+- Avoid having VideoAmp EDID, VMMaker, Batocera-generated EDID, or other EDID/mode systems all trying to manage the same display path unless you know exactly why you need that.
 
-If you are using VideoAmp as the main EDID provider outside the normal Batocera/GroovyArcade workflow, then you can load a useful set of EDID modes into the board and allow Switchres to choose between those system modes.
+If you are using VideoAmp as the main EDID provider outside the normal Batocera/GroovyArcade/VMMaker workflow, then you can load a useful set of EDID modes into the board and allow Switchres to choose between those system modes.
 
 Example 15 kHz EDID set idea for that optional workflow:
 
@@ -1121,12 +1175,12 @@ Try:
 - RGB SCART output
 - RGBS arcade monitor output
 - Can feed compatible downstream transcoders / encoders that accept SCART RGB, RGBS, or VGA/RGBHV input
-- Optional EDID emulation for non-Batocera workflows or early boot/log visibility
+- Optional EDID / monitor-detection feature for workflows that intentionally need it, or for early boot/log visibility
 - Useful with Intel, AMD, and NVIDIA when the GPU/driver accepts the modes
 - Pairs especially well with Batocera/GroovyArcade on supported AMD hardware using native analog or supported DP-to-VGA DAC output
 - Works with Batocera, GroovyMAME, RetroArch, Switchres, and other CRT workflows
 - No frame-buffer/scaler latency
-- Can import modelines
+- Can import modelines when intentionally using VideoAmp as an EDID provider
 - Optional keyboard helper inputs
 - GunCon / GunCon2 sync support
 - JammaMia / MegaAdapter extension support
@@ -1141,6 +1195,7 @@ Try:
 - Requires correct CRT-safe modelines
 - Requires a GPU/driver that accepts the requested modes
 - VideoAmp EDID is normally not needed as the primary EDID provider in a Batocera CRT Script setup
+- VideoAmp EDID should not be presented as a replacement or upgrade for CRT Emudriver + VMMaker, because VMMaker already handles EDID emulation and modelist generation
 - Adapter EDID passthrough can be problematic if you choose to use the VideoAmp EDID function
 - Interlaced modes may be limited on some modern GPUs/drivers, especially NVIDIA
 - BIOS/boot behavior is hardware-dependent
@@ -1188,11 +1243,26 @@ Batocera CRT Script already generates an EDID binary file and applies it to the 
 
 One useful optional case is flashing only one safe resolution to the VideoAmp EDID emulator so early boot text, errors, or logs may be visible after BIOS POST and before Batocera has fully applied its normal CRT setup.
 
-### Can VideoAmp replace CRT Emudriver?
+### Can VideoAmp replace CRT Emudriver / VMMaker?
 
-For some non-Batocera setups, EDID emulation can reduce the need for hacked video drivers by exposing CRT modes through EDID. However, the GPU and driver still need to support the modes.
+No.
 
-For Batocera and GroovyArcade, this is normally less relevant because AMD interlaced mode support is already handled by the included kernel patches.
+VideoAmp can optionally provide EDID / monitor-detection data, but **CRT Emudriver + VMMaker** already handles EDID emulation, modelist generation, and CRT-safe mode installation at the OS/software level.
+
+For CRT Emudriver users, VideoAmp should be understood mainly as hardware that adds:
+
+```text
+RGB video amplification
+Combined sync handling
+Frequency protection
+SCART RGB / RGBS / VGA output options
+GunCon / GunCon2 sync support
+Other hardware convenience features
+```
+
+It is OK to use the VideoAmp EDID feature if you deliberately want to, but it should not be presented as a required upgrade over VMMaker.
+
+For Batocera and GroovyArcade, this is also normally less relevant because AMD interlaced mode support is already handled by the included kernel patches and their own EDID/modeline workflow.
 
 ### Can VideoAmp work with NVIDIA?
 
@@ -1210,11 +1280,11 @@ For general VideoAmp EDID experiments, native VGA is the simplest path. DisplayP
 
 For **Batocera / GroovyArcade with supported AMD dGPUs/APUs**, do **not** use HDMI as the CRT output path. Use native analog output if available, or a supported DisplayPort-to-VGA DAC.
 
-### How many resolutions should I flash to VideoAmp for Windows CRT Emudriver?
+### Should I flash resolutions to VideoAmp for Windows CRT Emudriver?
 
-For **Windows with a supported AMD dGPU + CRT Emudriver + Switchres CLI**, you do not need to flash more than one resolution to VideoAmp if you do not want to.
+Usually, you should let **VMMaker** handle EDID and modelist generation for CRT Emudriver.
 
-One safe/default desktop resolution is enough for the VideoAmp EDID side, while CRT Emudriver and Switchres handle the actual mode switching.
+If you intentionally choose to use the VideoAmp EDID feature anyway, avoid presenting it as mandatory or better than VMMaker. A minimal VideoAmp EDID, such as one safe/default desktop resolution, may be useful for a specific personal workflow or default display state, but VMMaker remains the normal recommended path for CRT Emudriver users.
 
 ### Why avoid HDMI for supported AMD Batocera/GroovyArcade CRT output?
 
