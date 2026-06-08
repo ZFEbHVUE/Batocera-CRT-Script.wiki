@@ -839,7 +839,7 @@ Important points:
 - Use super resolutions where they make sense.
 - Use horizontal stretching, not vertical stretching.
 - Keep VideoAmp frequency filters matched to the CRT scan-rate limits.
-- Avoid having VideoAmp EDID, VMMaker, Batocera-generated EDID, or other EDID/mode systems all trying to manage the same display path unless you know exactly why you need that.
+- Avoid having VideoAmp EDID, VMMaker, GroovyArcade, Batocera-generated EDID, or other EDID/mode systems all trying to manage the same display path unless you know exactly why you need that.
 
 If you are using VideoAmp as the main EDID provider outside the normal Batocera/GroovyArcade/VMMaker workflow, then you can load a useful set of EDID modes into the board and allow Switchres to choose between those system modes.
 
