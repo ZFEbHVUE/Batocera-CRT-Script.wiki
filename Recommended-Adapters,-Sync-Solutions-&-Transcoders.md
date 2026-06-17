@@ -158,8 +158,7 @@ Examples: **UMSA**, **RetroTINK VGA2SCART**, **Mike Chi’s open source design**
 | Device | Vendor / Creator | Notes |
 |--------|------------------|-------|
 | **VideoAmp / VideoAMP** | njz3 & Bandicoot | Advanced VGA / analog RGB interface with RGB amplification, active sync protection, SCART RGB output, RGBS output, VGA pass-through, optional EDID emulation, audio routing, and GunCon / GunCon2 sync support. Can also feed compatible downstream transcoders / encoders that accept SCART RGB, RGBS, or VGA/RGBHV input. See the [dedicated VideoAmp wiki page](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/VideoAmp-%E2%80%90-VGA---Analog-RGB-CRT-Interface-with-Sync-Protection-and-Optional-EDID) for full details. |
-| **HD15-2-SCART** | Rondo Products | Does **not** supply SCART pin 16 (RGB mode). Relies on TV auto-detection or manual override. |
-| **UMSA (Ultimate SCART Adapter)** | Arcade Forge | Classic design; limited stock; lacks advanced sync protection. |
+| **HD15-2-SCART** | Rondo Products | The HD15-2-SCART is an excellent sync-combiner and VGA-to-SCART adapter for RetroTINKs, PVMs, Extron equipment and RGB-modded CRTs. However, it is generally not recommended as a universal solution for factory SCART televisions because it does not generate the SCART RGB blanking voltage required by many consumer TVs to enter RGB mode automatically. | Arcade Forge | Classic design; limited stock; lacks advanced sync protection. |
 | **VGA2SCART Sync Converter** | Retro Upgrades | Based on Mike Chi’s open-source design. Includes USB-powered **SCART pin 16 blanking voltage**. |
 | **RetroTINK VGA to SCART** | Mike Chi (Open Source) | Lacks pin 16 voltage; RGB mode must be forced manually. |
 | **The Ultimate VGA to SCART Adapter** | Scart Vader ([Hackaday](https://hackaday.io/project/165634-the-ultimate-vga-to-scart-adapter)) | Uses PIC microcontroller for sync filtering. Has issues with **slow sync recovery**. DIY build available. |
