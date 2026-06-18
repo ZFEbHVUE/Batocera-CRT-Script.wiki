@@ -13,6 +13,7 @@ It combines several CRT-friendly functions in one board:
 - Combined sync output for arcade / SCART use
 - Selectable sync polarity
 - Horizontal frequency protection filters
+- Optional lowpass video filter for noisy video / EMC-noise troubleshooting (V5.2+)
 - Optional EDID emulation for 15 kHz, 24 kHz, 31 kHz, and super-resolution modes
 - RGB SCART output for consumer CRT TVs and compatible SCART RGB devices
 - RGBS output for arcade monitors and compatible RGBS devices
@@ -44,6 +45,7 @@ It combines several CRT-friendly functions in one board:
   - [Optional Single-Resolution EDID for Boot Messages](#optional-single-resolution-edid-for-boot-messages)
   - [Windows / CRT Emudriver / VMMaker Note](#windows--crt-emudriver--vmmaker-note)
 - [Companion App](#companion-app)
+  - [Optional Lowpass Video Filter (V5.2+)](#optional-lowpass-video-filter-v52)
 - [Modelines and EDID Limits](#modelines-and-edid-limits)
 - [Super Resolutions](#super-resolutions)
   - [Linux / X11 / Frontend Caveat - Super Resolutions Are Not a Universal Workaround](#linux--x11--frontend-caveat---super-resolutions-are-not-a-universal-workaround)
@@ -76,10 +78,10 @@ It combines several CRT-friendly functions in one board:
 </details>
 
 ## VideoAmp V5.2 overhead view
-![VideoAmp V5.2 overhead view](https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/VideoAMP_images/videoamp-v5.2-overhead-view.png?raw=1)
+![VideoAmp V5.2 overhead view](https://github.com/Redemp/VideoAmp_wiki/blob/main/wiki_page_files/VideoAMP_images/videoamp-v5.2-overhead-view.png?raw=1)
 
 ## VideoAmp V5.2 underside view
-![VideoAmp V5.2 underside view](https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/VideoAMP_images/videoamp-v5.2-underside-view.png?raw=1)
+![VideoAmp V5.2 underside view](https://github.com/Redemp/VideoAmp_wiki/blob/main/wiki_page_files/VideoAMP_images/videoamp-v5.2-underside-view.png?raw=1)
 ---
 
 ## Important Clarification - VideoAmp Is Not a Scaler
@@ -218,7 +220,7 @@ Designed to better support simultaneous output use, such as SCART OUT and VGA OU
 This can be useful if you want to feed a CRT through SCART while also keeping the VGA output connected for pass-through, monitoring, capture, testing, or EDID-related use.
 
 ## VideoAmp V5.2 Pro model overhead view
-![VideoAmp V5.2 Pro model overhead view](https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/VideoAMP_images/videoamp-v5.2-pro-overhead-view.png?raw=1)
+![VideoAmp V5.2 Pro model overhead view](https://github.com/Redemp/VideoAmp_wiki/blob/main/wiki_page_files/VideoAMP_images/videoamp-v5.2-pro-overhead-view.png?raw=1)
 
 ---
 
@@ -226,7 +228,7 @@ This can be useful if you want to feed a CRT through SCART while also keeping th
 
 The V5.2 board has several connection options. On the regular model, the outputs should generally be treated as different wiring options, not as a normal multi-output video splitter. The Pro model is better suited for simultaneous output use, as described above.
 
-![VideoAmp V5.2 side view - RGBS output, VGA output, USB power, DC power](https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/VideoAMP_images/videoamp-v5.2-side-rgbs-vga-output-power.png?raw=1)
+![VideoAmp V5.2 side view - RGBS output, VGA output, USB power, DC power](https://github.com/Redemp/VideoAmp_wiki/blob/main/wiki_page_files/VideoAMP_images/videoamp-v5.2-side-rgbs-vga-output-power.png?raw=1)
 
 ### Connector / Control Overview
 
@@ -263,7 +265,7 @@ This area contains several important jumpers and helper connectors:
 - VGA 5V jumper
 - Keyboard emulation pin header
 
-![VideoAmp V5.2 close-up - sync, keyboard, VGA jumpers, GunCon connector](https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/VideoAMP_images/videoamp-v5.2-closeup-sync-keyboard-vga-jumpers.png?raw=1)
+![VideoAmp V5.2 close-up - sync, keyboard, VGA jumpers, GunCon connector](https://github.com/Redemp/VideoAmp_wiki/blob/main/wiki_page_files/VideoAMP_images/videoamp-v5.2-closeup-sync-keyboard-vga-jumpers.png?raw=1)
 
 ### Sync Polarity
 
@@ -296,7 +298,7 @@ Important:
 
 This side of the board contains the RGBS screw terminal, DIP switches, RGB gain pots, audio input routing, and the extension connector area.
 
-![VideoAmp V5.2 close-up - DIP switches, RGB gains, RGBS output and audio](https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/VideoAMP_images/videoamp-v5.2-closeup-dip-switches-rgb-gains-audio.png?raw=1)
+![VideoAmp V5.2 close-up - DIP switches, RGB gains, RGBS output and audio](https://github.com/Redemp/VideoAmp_wiki/blob/main/wiki_page_files/VideoAMP_images/videoamp-v5.2-closeup-dip-switches-rgb-gains-audio.png?raw=1)
 
 ### RGBS Output
 
@@ -328,7 +330,7 @@ The 3.5 mm audio jack is routed to the SCART output.
 
 The L/R swap jumper area allows channel routing to be corrected if left and right audio are reversed.
 
-![VideoAmp V5.2 close-up - audio input and JammaMia/MegaAdapter connector](https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/VideoAMP_images/videoamp-v5.2-closeup-audio-jammamia-adapter.png?raw=1)
+![VideoAmp V5.2 close-up - audio input and JammaMia/MegaAdapter connector](https://github.com/Redemp/VideoAmp_wiki/blob/main/wiki_page_files/VideoAMP_images/videoamp-v5.2-closeup-audio-jammamia-adapter.png?raw=1)
 
 ---
 
@@ -346,7 +348,7 @@ VGA 5V jumper, if supported by the source device
 
 For a stable setup, USB or the DC input is usually the cleanest option.
 
-![VideoAmp V5.2 close-up - USB-C and DC 5V power inputs](https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/VideoAMP_images/videoamp-v5.2-closeup-usb-dc-power-inputs.png?raw=1)
+![VideoAmp V5.2 close-up - USB-C and DC 5V power inputs](https://github.com/Redemp/VideoAmp_wiki/blob/main/wiki_page_files/VideoAMP_images/videoamp-v5.2-closeup-usb-dc-power-inputs.png?raw=1)
 
 ---
 
@@ -520,6 +522,7 @@ The companion app can be used to:
 - Import modelines
 - Write EDID data to the board
 - Configure frequency protection filters
+- Enable or disable the optional lowpass video filter
 - Configure keyboard emulation
 - Update firmware
 - Reset the board configuration
@@ -556,6 +559,38 @@ The filter page allows the four filter banks to be configured manually.
 The filters can be selected by DIP1/DIP2 or forced active using the companion app's **Always On** option.
 
 This is useful for multi-sync/tri-sync monitors where several scan-rate ranges should be accepted at the same time.
+
+### Optional Lowpass Video Filter (V5.2+)
+
+The companion app also includes an optional **Lowpass video filter** setting.
+
+According to **njz3**, this option enables the lowpass filter inside the **THS7375** video amplifier. This limits the video bandwidth to roughly **6 MHz**, giving a filtering effect similar to what a **JammaSD** can provide.
+
+This was added for difficult noise cases, such as a setup with an **Astro City** cabinet and **JammaMia** where visible EMC-style noise appeared in the video signal. In that case, the underlying cause was eventually traced back to the power supply and bad capacitors, not the VideoAmp itself.
+
+Important points:
+
+```text
+Lowpass video filter: disabled by default
+Available on boards since V5.2
+Useful for troubleshooting noisy video / EMC-style interference
+Not required for normal clean setups
+```
+
+Use this option only when needed. It can help hide or reduce high-frequency noise, but because it lowers video bandwidth, it may also slightly soften the picture.
+
+If enabling the lowpass filter improves the image, also check the rest of the setup:
+
+```text
+Power supply condition
+Bad or aging capacitors
+Grounding
+Cable shielding
+Cabinet wiring
+Nearby EMI / EMC noise sources
+```
+
+The lowpass filter should be treated as a troubleshooting and compatibility option, not as a replacement for fixing a noisy power supply or poor grounding.
 
 ---
 
@@ -1127,6 +1162,25 @@ Possible causes:
 
 For Batocera and GroovyArcade on AMD hardware, interlaced mode support should normally be provided by the included AMD kernel patches.
 
+### Visible video noise / EMC-style interference
+
+If the image has visible noise, shimmer, interference, or EMC-style artifacts, check the physical setup first:
+
+```text
+Power supply condition
+Bad or aging capacitors
+Grounding
+Cable shielding
+Cabinet wiring
+Nearby EMI / EMC noise sources
+```
+
+On VideoAmp V5.2 and newer boards, you can also try the companion app's **Lowpass video filter** option.
+
+This enables the lowpass filter inside the THS7375 video amplifier and limits video bandwidth to roughly 6 MHz. It can reduce certain types of high-frequency noise, but it may also slightly soften the picture.
+
+If the lowpass filter helps, treat that as a useful clue. The real cause may still be outside the VideoAmp, such as a noisy power supply or bad capacitors.
+
 ### Image is horizontally squeezed or has borders
 
 This is common with super resolutions.
@@ -1161,6 +1215,7 @@ Try:
 - Combined sync output
 - Selectable sync polarity
 - Configurable 15/24/31 kHz protection filters
+- Optional lowpass video filter for difficult/noisy setups
 - RGB SCART output
 - RGBS arcade monitor output
 - Can feed compatible downstream transcoders / encoders that accept SCART RGB, RGBS, or VGA/RGBHV input
@@ -1186,6 +1241,7 @@ Try:
 - VideoAmp EDID is normally not needed as the primary EDID provider in a Batocera CRT Script setup
 - In CRT Emudriver + VMMaker setups, VideoAmp EDID is optional because VMMaker already handles EDID emulation and modelist generation
 - Adapter EDID passthrough can be problematic if you choose to use the VideoAmp EDID function
+- Lowpass video filtering can slightly soften the image and should be used only when needed
 - Interlaced modes may be limited on some modern GPUs/drivers, especially NVIDIA
 - BIOS/boot behavior is hardware-dependent
 - Normal SCART TV use should be treated as 15 kHz only
@@ -1198,17 +1254,17 @@ Try:
 
 ## Image Gallery
 
-![VideoAmp V5.2 angled view - SCART, RGBS, DIP and gain side](https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/VideoAMP_images/videoamp-v5.2-angled-scart-rgbs-dip-side.png?raw=1)
+![VideoAmp V5.2 angled view - SCART, RGBS, DIP and gain side](https://github.com/Redemp/VideoAmp_wiki/blob/main/wiki_page_files/VideoAMP_images/videoamp-v5.2-angled-scart-rgbs-dip-side.png?raw=1)
 
-![VideoAmp V5.2 angled view - VGA input, GunCon and SCART side](https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/VideoAMP_images/videoamp-v5.2-angled-vga-in-guncon-scart-side.png?raw=1)
+![VideoAmp V5.2 angled view - VGA input, GunCon and SCART side](https://github.com/Redemp/VideoAmp_wiki/blob/main/wiki_page_files/VideoAMP_images/videoamp-v5.2-angled-vga-in-guncon-scart-side.png?raw=1)
 
-![VideoAmp V5.2 angled view - power and VGA pass-through side](https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/VideoAMP_images/videoamp-v5.2-angled-power-vga-passthrough-side.png?raw=1)
+![VideoAmp V5.2 angled view - power and VGA pass-through side](https://github.com/Redemp/VideoAmp_wiki/blob/main/wiki_page_files/VideoAMP_images/videoamp-v5.2-angled-power-vga-passthrough-side.png?raw=1)
 
-![VideoAmp V5.2 side view - audio input and RGBS output](https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/VideoAMP_images/videoamp-v5.2-side-audio-rgbs-output.png?raw=1)
+![VideoAmp V5.2 side view - audio input and RGBS output](https://github.com/Redemp/VideoAmp_wiki/blob/main/wiki_page_files/VideoAMP_images/videoamp-v5.2-side-audio-rgbs-output.png?raw=1)
 
-![VideoAmp V5.2 side view - GunCon, SCART and JammaMia/MegaAdapter connector](https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/VideoAMP_images/videoamp-v5.2-side-guncon-scart-jammamia-adapter.png?raw=1)
+![VideoAmp V5.2 side view - GunCon, SCART and JammaMia/MegaAdapter connector](https://github.com/Redemp/VideoAmp_wiki/blob/main/wiki_page_files/VideoAMP_images/videoamp-v5.2-side-guncon-scart-jammamia-adapter.png?raw=1)
 
-![VideoAmp V5.2 side view - VGA input and keyboard emulation header](https://github.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/blob/main/wiki_page/VideoAMP_images/videoamp-v5.2-side-vga-input-keyboard-emu.png?raw=1)
+![VideoAmp V5.2 side view - VGA input and keyboard emulation header](https://github.com/Redemp/VideoAmp_wiki/blob/main/wiki_page_files/VideoAMP_images/videoamp-v5.2-side-vga-input-keyboard-emu.png?raw=1)
 
 ---
 
@@ -1294,6 +1350,14 @@ Yes, if the external device accepts the signal VideoAmp is sending.
 VideoAmp can provide SCART RGB, RGBS, or VGA/RGBHV-style output depending on the connector and jumper setup. That can be useful before a compatible Component video transcoder or S-Video/Composite encoder.
 
 VideoAmp itself does not perform the Component, S-Video, or Composite conversion. The external transcoder/encoder does that part.
+
+### What does the Lowpass video filter option do?
+
+On VideoAmp V5.2 and newer boards, the companion app includes an optional **Lowpass video filter** setting.
+
+According to **njz3**, this enables the lowpass filter inside the **THS7375** video amplifier, limiting video bandwidth to roughly **6 MHz**. It can help reduce certain types of high-frequency video noise or EMC-style interference.
+
+The option is **disabled by default** and is not needed for normal clean setups. Use it only if you have visible noise issues. If it helps, also check the power supply, capacitors, grounding, cable shielding, and cabinet wiring, because the filter may be hiding a problem elsewhere in the setup.
 
 ### Should I still use the Batocera CRT Script safety warnings?
 
