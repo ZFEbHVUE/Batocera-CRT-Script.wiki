@@ -210,7 +210,7 @@ These are discrete AMD GPUs where native CRT mode output is considered supported
 | Radeon R9 270 / 270X | GCN 1.x |
 | Radeon R9 280 / 280X | GCN 1.x |
 | Radeon R9 370 / 370X | Listed as supported in the current compatibility notes. |
-| Radeon R5 240 / 430 / 435 | OEM variants. |
+| Radeon R5 240 / 340 / 430 / 435 | OEM variants. |
 | Radeon 520 | Oland variant. |
 | FirePro D300 / D500 / D700 | Workstation variants. |
 | FirePro W600 / W5000 / W7000 / W8000 / W9000 | Workstation variants. |
