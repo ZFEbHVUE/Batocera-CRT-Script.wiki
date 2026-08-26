@@ -90,11 +90,12 @@ QUICK MENU → Core Options → Display settings
 Crop mode: All Borders
 
 1. Navigate to:
-   - `Quick Menu → Core Options → Display settings → Crop mode: All Borders
+   - `Quick Menu → Core Options → Display settings → Crop mode: Only Overscan Area`
+   - `Change it to: All Borders`
    2. Then restart the core:
    - `Quick Menu → Quick Menu → Restart`
-3. Re-check that the overscan setting is still off:
-   - `Quick Menu → Core Options → Crop Overscan → Off`
+3. Re-check that the overscan setting is still set to All Borders:
+   - `Quick Menu → Core Options → Crop Overscan → All Borders`
 4. Finally, save the override to persist across sessions:
    - `Quick Menu → Overrides → Save Content Directory Overrides`   
 
