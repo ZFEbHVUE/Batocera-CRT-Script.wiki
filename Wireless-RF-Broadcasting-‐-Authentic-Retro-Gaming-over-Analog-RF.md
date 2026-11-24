@@ -19,15 +19,19 @@ Both the TV100 and TV-TX200 work with Batocera CRT setups using a compatible Com
 - [Wireless RF Transmitters](#wireless-rf-transmitters)
   - [TV100 - Compact Analog TV Transmitter](#tv100---compact-analog-tv-transmitter)
   - [TV-TX200 - VHF/UHF Analog TV Transmitter](#tv-tx200---vhfuhf-analog-tv-transmitter)
+- [Real-world Example: Wireless Analog RF Image Quality](#real-world-example-wireless-analog-rf-image-quality)
 - [Composite vs. HDMI Input](#composite-vs-hdmi-input)
 - [240p, 480i and Resolution Switching](#240p-480i-and-resolution-switching)
 - [Connecting Batocera to a Wireless RF Transmitter](#connecting-batocera-to-a-wireless-rf-transmitter)
+  - [Recommended VGA to S-Video / Composite (CVBS) Encoder](#recommended-vga-to-s-video--composite-cvbs-encoder)
+  - [Multiple Analog Video Connections from a Single Batocera PC](#multiple-analog-video-connections-from-a-single-batocera-pc)
 - [PAL and NTSC Compatibility](#pal-and-ntsc-compatibility)
 - [Broadcasting to Multiple CRT Televisions](#broadcasting-to-multiple-crt-televisions)
 - [Limitations and Considerations](#limitations-and-considerations)
 - [RF Broadcasting Regulations](#rf-broadcasting-regulations)
 - [Product Links and Video References](#product-links-and-video-references)
 - [Community Feedback](#community-feedback)
+- [No CRT Left Behind](#no-crt-left-behind)
 
 </details>
 
@@ -165,6 +169,26 @@ These are individual user experiences. They do not establish a guaranteed range,
 
 ---
 
+## Real-world Example: Wireless Analog RF Image Quality
+
+RF is often associated with a blurry picture, noise, colour bleeding and interference. However, the quality of the original analog RGB signal, the Composite encoder, the RF transmitter and the television's tuner all contribute to the final picture, along with antenna placement and local interference.
+
+With a properly implemented analog signal chain, wireless RF can produce a surprisingly clean and sharp picture.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/main/wiki_page/TV100%20Transmitter-Gun.Smoke-NES.jpg" alt="Gun.Smoke for NES running on a CRT television via the TV100 wireless analog RF transmitter" width="600" />
+  <br/>
+  <b>Gun.Smoke (NES) running on Batocera through wireless analog RF</b>
+  <br/>
+  Native analog RGB → Improved AD723 Composite encoder → TV100 wireless RF transmitter → CRT television
+</p>
+
+The photograph above shows a real CRT receiving an analog RF broadcast through its built-in tuner, rather than a direct RGB, Component, S-Video or Composite connection. Batocera supplies the native 15 kHz analog RGB signal, which is encoded to Composite by the improved AD723-based encoder and then transmitted wirelessly by the TV100.
+
+This demonstrates how good RF can look when the complete analog signal chain is properly implemented. The result will naturally vary with the equipment and reception conditions.
+
+---
+
 ## Composite vs. HDMI Input
 
 The most important consideration when using either transmitter for CRT gaming is **which input you use**.
@@ -243,9 +267,31 @@ Batocera + Batocera CRT Script / Switchres
 
 VGA carries video only and does not provide audio. Connect the Batocera PC's analog audio output separately to the transmitter's left and right (L/R) audio inputs, typically using a 3.5 mm stereo-to-dual-RCA cable. If necessary, use a compatible USB audio adapter and select the appropriate audio output in Batocera.
 
-### RGB-to-Composite encoders
+### Recommended VGA to S-Video / Composite (CVBS) Encoder
 
-Examples already documented in the Batocera CRT Script Wiki include:
+For the best possible picture quality through Composite or analog RF, the quality of the RGB-to-Composite encoder is particularly important.
+
+An improved VGA to S-Video / Composite (CVBS) encoder based on the Analog Devices AD723 has been developed by njz3 with PC-based CRT gaming in mind. It accepts analog RGB through VGA (RGBHV or RGBS) and provides S-Video and Composite output.
+
+Its key features include:
+
+- RGBHV and RGBS input through VGA.
+- S-Video and Composite (CVBS) output.
+- Support for native 15 kHz progressive and interlaced video timings.
+- Proper Luma Trap implementation for Composite video.
+- A trimmer potentiometer to fine-tune and reduce dot crawl.
+- Analog video encoding without digital scaling or frame buffering.
+
+The Luma Trap reduces unwanted luminance energy around the colour subcarrier, helping to reduce interference between luma and chroma. The adjustable dot crawl reduction allows the Composite picture to be fine-tuned further.
+
+**The improved AD723 encoder is the preferred recommendation over the Antonio Villena VGA to Composite / S-Video encoder**, particularly when aiming for the cleanest possible Composite signal for direct connection or RF modulation.
+
+> [!NOTE]
+> A dedicated Wiki page for the improved AD723 VGA to S-Video / Composite (CVBS) encoder is coming soon.
+
+### Other RGB-to-Composite encoders
+
+Other examples already documented in the Batocera CRT Script Wiki include:
 
 | Encoder | Input signal | Considerations |
 | --- | --- | --- |
@@ -270,6 +316,36 @@ Existing Batocera Composite video chain
 ```
 
 If your existing Batocera CRT setup already provides a compatible Composite signal through its analog video chain, connect that signal to the transmitter's AV input. There is no need to add another encoder.
+
+### Multiple Analog Video Connections from a Single Batocera PC
+
+A powered VGA distribution amplifier (active VGA splitter) can distribute the same native analog RGB signal to multiple devices simultaneously. This makes it possible to keep RGB SCART, Component (with a suitable transcoder), S-Video, Composite and RF connections available from a single Batocera PC.
+
+```text
+Batocera PC (native 15 kHz analog RGB)
+                 |
+        Powered VGA splitter
+                 |
+                 +--> RGB SCART (suitable sync solution)
+                 |
+                 +--> RGB-to-YPbPr transcoder --> Component
+                 |
+                 +--> Improved AD723 encoder
+                            |
+                            +--> S-Video
+                            |
+                            +--> Composite (CVBS)
+                                       |
+                                       +--> Direct Composite input
+                                       |
+                                       +--> TV100 / TV-TX200 --> Wireless RF
+                                       |
+                                       +--> Wired RF modulator --> Wired RF
+```
+
+The branches illustrate possible connections, not a requirement to use all of them. If a Composite output needs to feed several devices at once, use a suitable 75-ohm video distribution amplifier rather than a passive splitter. Connect analog audio from the PC separately as required.
+
+On a CRT with several compatible inputs, this setup allows switching between the different analog video connections without changing Batocera's video configuration, making it easy to compare the picture from the same game at the same resolution and refresh rate. Wireless RF is also useful for antenna-only televisions, while a conventional wired RF modulator remains an alternative for sets with a compatible RF input.
 
 ### Basic setup considerations
 
@@ -388,5 +464,15 @@ When sharing technical findings, including the transmitter model/revision, Batoc
 Community feedback can be shared through the [Batocera CRT Script project](https://github.com/ZFEbHVUE/Batocera-CRT-Script) and its community channels.
 
 ---
+
+## No CRT Left Behind
+
+While RGB, Component and S-Video generally provide a cleaner picture, many older CRT televisions offer only Composite or an analog RF antenna input. These televisions can still be used for authentic retro gaming without replacing or modifying them, provided the complete signal chain is compatible.
+
+By combining Batocera's native CRT output with a properly designed analog encoder and, where needed, a compatible wired RF modulator or authorised wireless RF transmitter, even RF-only televisions can be brought back into use.
+
+Whether using RGB, Component, S-Video, Composite, wired RF or wireless RF, the objective remains the same:
+
+**Native CRT resolutions, authentic analog video and no CRT left behind.**
 
 **Retro gaming doesn't always have to be about achieving the best possible picture quality. Sometimes it's simply about recreating the experience, experimenting with old technology and having fun.**
