@@ -180,10 +180,10 @@ With a properly implemented analog signal chain, wireless RF can produce a surpr
   <br/>
   <b>Gun.Smoke (NES) running on Batocera through wireless analog RF</b>
   <br/>
-  Native analog RGB → Improved AD723 Composite encoder → TV100 wireless RF transmitter → CRT television
+  Native analog RGB → njz3 AD723 Composite encoder → TV100 wireless RF transmitter → CRT television
 </p>
 
-The photograph above shows a real CRT receiving an analog RF broadcast through its built-in tuner, rather than a direct RGB, Component, S-Video or Composite connection. Batocera supplies the native 15 kHz analog RGB signal, which is encoded to Composite by the improved AD723-based encoder and then transmitted wirelessly by the TV100.
+The photograph above shows a real CRT receiving an analog RF broadcast through its built-in tuner, rather than a direct RGB, Component, S-Video or Composite connection. Batocera supplies the native 15 kHz analog RGB signal, which is encoded to Composite by the njz3 AD723-based encoder and then transmitted wirelessly by the TV100.
 
 This demonstrates how good RF can look when the complete analog signal chain is properly implemented. The result will naturally vary with the equipment and reception conditions.
 
@@ -279,23 +279,29 @@ Its key features include:
 - S-Video and Composite (CVBS) output.
 - Support for native 15 kHz progressive and interlaced video timings.
 - Proper Luma Trap implementation for Composite video.
-- A trimmer potentiometer to fine-tune and reduce dot crawl.
+- Separate PAL and NTSC trimmer capacitors to fine-tune the colour subcarrier frequency and reduce visible dot crawl.
 - Analog video encoding without digital scaling or frame buffering.
 
 The Luma Trap reduces unwanted luminance energy around the colour subcarrier, helping to reduce interference between luma and chroma. The adjustable dot crawl reduction allows the Composite picture to be fine-tuned further.
 
-**The improved AD723 encoder is the preferred recommendation over the Antonio Villena VGA to Composite / S-Video encoder**, particularly when aiming for the cleanest possible Composite signal for direct connection or RF modulation.
+**The njz3 AD723 encoder is the preferred recommendation for Batocera CRT setups requiring S-Video or Composite**, including direct Composite connections and RF modulation.
 
-> [!NOTE]
-> A dedicated Wiki page for the improved AD723 VGA to S-Video / Composite (CVBS) encoder is coming soon.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/main/wiki_page/njz3-AD723-Encoder-PCB-Front.jpg" alt="njz3 AD723 VGA to S-Video and CVBS encoder" width="500" />
+</p>
+
+For full specifications, setup, PAL/NTSC timing requirements, frequency tuning, jumper configuration and availability, see:
+
+➡️ [VGA to S-Video and CVBS Encoder (njz3)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/VGA-to-S%E2%80%90Video-and-CVBS-Encoder-%28njz3%29)
+
+The previously recommended Antonio Villena encoder is no longer recommended for new purchases due to recurring community reports of unreliable or defective units. See the [known reliability issues](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-%26-Transcoders#antonio-villena-vga-to-composite--s-video-no-longer-recommended) in the Recommended Adapters Wiki page for further context.
 
 ### Other RGB-to-Composite encoders
 
-Other examples already documented in the Batocera CRT Script Wiki include:
+Other options already documented in the Batocera CRT Script Wiki include:
 
 | Encoder | Input signal | Considerations |
 | --- | --- | --- |
-| Antonio Villena VGA to Composite / S-Video | RGBHV (with suitable sync combiner) | AD723-based analog encoder; confirm the required colour standard and input timing support |
 | linuxbot3000 RGB VGA to NTSC S-Video / Composite | Compatible VGA/RGB signals | CXA2075-based encoder; check supported sync format and NTSC timing |
 | AxunWorks RGB to Composite & S-Video v2.0 | RGBS | Suitable for a compatible RGBS source; check supported colour standard |
 
@@ -330,7 +336,7 @@ Batocera PC (native 15 kHz analog RGB)
                  |
                  +--> RGB-to-YPbPr transcoder --> Component
                  |
-                 +--> Improved AD723 encoder
+                 +--> njz3 AD723 encoder
                             |
                             +--> S-Video
                             |
@@ -450,6 +456,7 @@ Additional references:
 
 - [RetroRGB - ZERO LAG, Wireless Composite Video (article)](https://retrorgb.com/zero-lag-wireless-composite-video.html), including model-specific purchase links and a light gun demonstration.
 - [RetroRGB - TV-TX200 - Wireless RF Transmitter Testing (follow-up video)](https://www.youtube.com/watch?v=KeRhAmKWdQA). Published December 30, 2025; the video description confirms the first TV-TX200 sample was defective. The full video transcript and comments have not yet been reviewed.
+- [VGA to S-Video and CVBS Encoder (njz3)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/VGA-to-S%E2%80%90Video-and-CVBS-Encoder-%28njz3%29).
 - [Batocera CRT Script Wiki - Recommended Adapters, Sync Solutions & Transcoders](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-%26-Transcoders).
 - [Batocera CRT Script Wiki](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki).
 
