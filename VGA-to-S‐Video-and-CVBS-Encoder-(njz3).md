@@ -22,16 +22,27 @@ Unlike a scan converter, it encodes an already compatible RGB signal without dig
 - [Why This Encoder Was Developed](#why-this-encoder-was-developed)
 - [Features and Specifications](#features-and-specifications)
 - [PCB Overview](#pcb-overview)
+- [Supported RGB Sources](#supported-rgb-sources)
 - [S-Video vs. Composite](#s-video-vs-composite)
 - [Luma Trap and Dot Crawl Reduction](#luma-trap-and-dot-crawl-reduction)
+- [AD723 vs. AD725](#ad723-vs-ad725)
 - [PAL and NTSC Compatibility](#pal-and-ntsc-compatibility)
+  - [Reference oscillator frequencies](#reference-oscillator-frequencies)
+  - [Why PAL timing is particularly important](#why-pal-timing-is-particularly-important)
 - [Power and Jumper Configuration](#power-and-jumper-configuration)
+  - [RGBHV and RGBS (combined sync)](#rgbhv-and-rgbs-combined-sync)
 - [Connecting the Encoder to Batocera](#connecting-the-encoder-to-batocera)
 - [Adjusting the Frequency Tuning](#adjusting-the-frequency-tuning)
+  - [Recommended tuning tools](#recommended-tuning-tools)
+  - [Dot crawl varies between CRTs](#dot-crawl-varies-between-crts)
+- [Testing and Adjusting Image Quality](#testing-and-adjusting-image-quality)
+- [Optimizing Switchres Modelines](#optimizing-switchres-modelines)
 - [Resolution Switching and Latency](#resolution-switching-and-latency)
 - [Using the Encoder with Analog RF](#using-the-encoder-with-analog-rf)
 - [Enclosure and Production](#enclosure-and-production)
+  - [3D-printable enclosure](#3d-printable-enclosure)
 - [Troubleshooting](#troubleshooting)
+  - [S-Video through SCART](#s-video-through-scart)
 - [Availability](#availability)
 - [Related Wiki Pages and Technical References](#related-wiki-pages-and-technical-references)
 
@@ -62,7 +73,9 @@ The intention is not to replace RGB or Component where these are preferred, but 
 | Input timing | Native standard-definition 15 kHz RGB |
 | Typical modes | 240p / 480i or 288p / 576i, with compatible timings |
 | Composite filtering | Luma Trap (Y-Trap) |
-| Frequency tuning | Separate PAL and NTSC adjustable trimmers |
+| Frequency tuning | Separate PAL and NTSC adjustable trimmer capacitors |
+| Tuning component | STC3ME30-T1 (confirmed for the June 2026 revision) |
+| NTSC reference oscillator | 14.31818 MHz quartz, specified 10 ppm frequency tolerance |
 | Power | 5 V via USB-C or supported VGA pin 9 supply |
 | RGB termination | Configurable 75-ohm input termination |
 | Processing | Analog encoding without scaling or frame buffering |
@@ -100,6 +113,29 @@ The PCB revision shown in the photographs is marked `AD723 2026-05-05 by njz3`.
 
 ---
 
+## Supported RGB Sources
+
+Although the encoder was developed with PC-based CRT gaming in mind, its input is not specific to Batocera or any particular operating system.
+
+| Source | Requirements |
+| --- | --- |
+| Batocera / GroovyArcade | Compatible native 15 kHz analog RGB output |
+| Windows with CRT Emudriver | Compatible GPU, driver and native 15 kHz RGB modes |
+| MiSTer FPGA | Compatible analog RGB output and appropriate sync configuration |
+| Original consoles with RGB SCART | Correctly wired SCART-to-VGA adapter, compatible RGB and sync levels |
+| Arcade superguns, such as the HAS Supergun | Suitable 15 kHz RGB output, correctly attenuated RGB and compatible sync levels |
+
+The AD723 supports both separate horizontal and vertical sync (RGBHV) and combined sync (RGBS). When using RGBS, see the [Power and Jumper Configuration](#power-and-jumper-configuration) section for the purpose of `J_VSYNC`.
+
+A suitable adapter, such as the [Retro Upgrades SCART to VGA Adapter](https://www.retroupgrades.co.uk/product/scart-to-vga-adapter/), can be used to route compatible RGB signals from original hardware to the VGA input. Verify that the source uses suitable RGB and sync levels; a connector adapter alone does not convert sync formats or voltage levels.
+
+These are possible applications based on the encoder's input capabilities, not a compatibility list of individually verified devices. Raw arcade RGB or unsuitable sync signals must not be connected directly without appropriate conditioning.
+
+> [!IMPORTANT]
+> The encoder is unidirectional. It converts analog RGB to S-Video and Composite, not S-Video or Composite back to RGB. It does not perform scan-rate conversion.
+
+---
+
 ## S-Video vs. Composite
 
 S-Video keeps the brightness (luma) and colour (chroma) information separate. Composite combines them into one video signal, making the result more dependent on the television's video decoder.
@@ -113,6 +149,10 @@ S-Video keeps the brightness (luma) and colour (chroma) information separate. Co
 | Conventional analog RF modulator | Requires Composite encoding | Compatible with suitable AV inputs |
 
 S-Video is an excellent alternative for CRTs without RGB or Component. Composite is particularly useful for older televisions, RF modulators and games that benefit from analog dithering blending.
+
+A cleaner Composite signal does not necessarily remove the blending that retro games use for pseudo transparency. Effects such as the waterfalls in Sonic the Hedgehog and Sonic the Hedgehog 2 can still benefit from the limited bandwidth of Composite video. The degree of blending depends on the source, encoder and television's decoder.
+
+For RGB or Component users who want to recreate this effect without using a Composite connection, see [Pseudo Transparency (Composite Blending) Shader](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Pseudo-Transparency-%28Composite-Blending%29-Shader).
 
 ## Luma Trap and Dot Crawl Reduction
 
@@ -129,11 +169,29 @@ The Luma Trap reduces cross-colour artifacts at the expense of some luminance de
 
 ### Separate PAL and NTSC frequency tuning
 
-The two frequency tuning trimmers allow fine adjustment of the colour subcarrier oscillator for the selected standard. Small differences in the relationship between source line timing and the colour subcarrier can affect the appearance and motion of Composite artifacts. Fine-tuning can help reduce visible dot crawl or shimmering.
+The two frequency tuning trimmer capacitors allow fine adjustment of the colour subcarrier oscillator for the selected standard. Small differences in the relationship between source line timing and the colour subcarrier can affect the appearance and motion of Composite artifacts. Fine-tuning can help reduce visible dot crawl or shimmering.
 
 These are two distinct improvements: the Luma Trap filters luminance near the subcarrier, while the tuning controls adjust the oscillator frequency. Neither guarantees complete removal of artifacts on every television.
 
 For the underlying circuit theory, see the [AD723 datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/ad723.pdf), printed pages 17-18.
+
+---
+
+## AD723 vs. AD725
+
+Both the Analog Devices AD723 and AD725 were evaluated during development. Both can encode RGB to S-Video and Composite and support Luma Trap filtering when implemented correctly.
+
+| Feature | AD723 | AD725 |
+| --- | --- | --- |
+| S-Video output | Very similar visual quality in the evaluated designs | Very similar visual quality in the evaluated designs |
+| Composite output | Slightly less visible dot crawl in one side-by-side comparison | Comparable, with slightly more visible dot crawl in that comparison |
+| Luma Trap support | Yes | Yes |
+| Output circuit | Does not require the same external AC-coupling capacitors as the evaluated AD725 design | Additional output AC-coupling capacitors were required in the evaluated design |
+| Production encoder | Selected | Evaluated during development |
+
+Some early AD725 samples exhibited problems with the Luma Trap. A later AD725 sourced from an authorised distributor demonstrated normal Luma Trap operation and similar dot crawl behaviour to the AD723. The earlier results should therefore not be interpreted as an inherent limitation of the AD725.
+
+The AD723 was chosen for the production design based on the overall picture quality, circuit implementation and component requirements. This does not mean that a correctly implemented AD725 encoder is inherently inferior. The external circuitry and the television's decoder also influence the result.
 
 ---
 
@@ -150,10 +208,29 @@ The `VIDEO_SEL` switch selects the encoder's colour standard. The source must al
 
 These are timing families, not fixed pixel widths or a guarantee of compatibility with every modeline.
 
+### Reference oscillator frequencies
+
+The AD723 uses a reference clock at four times the colour subcarrier frequency for conventional PAL and NTSC encoding.
+
+| Standard | Nominal colour subcarrier | Nominal 4× reference clock |
+| --- | ---: | ---: |
+| NTSC | 3.579545 MHz | 14.31818 MHz |
+| PAL | 4.43361875 MHz | 17.734475 MHz |
+
+The NTSC quartz crystal used in the design is specified at 10 ppm frequency tolerance. The AD723's clock-related Luma Trap circuitry uses the same reference clock as the colour encoding circuitry, while the external filter components remain important for correct operation. The separate PAL and NTSC trimmer capacitors allow small adjustments around their respective nominal frequencies.
+
+### Why PAL timing is particularly important
+
+PAL colour encoding depends on the relationship between the colour subcarrier, horizontal line timing and the PAL phase-alternation sequence. A modeline that produces a stable 50 Hz image in RGB is not necessarily a suitable PAL Composite or S-Video source.
+
+During development, colour banding was encountered with certain 50 Hz progressive source timings on both the AD723 and AD725 designs. A programmable oscillator was used during development to investigate frequency accuracy; it resolved the problem in one test, but later results also indicated that source timings were a factor. The production design uses quartz oscillators and frequency tuning controls, not the experimental programmable oscillator.
+
+If PAL colour is unstable, first verify horizontal timing and the selected video standard. A conventional 576i/50 mode at approximately 15.625 kHz provides a useful baseline on a compatible CRT. A correct interlaced baseline does not guarantee that every progressive or non-standard arcade timing will behave identically.
+
 > [!IMPORTANT]
 > The rear PCB specifically notes that PAL timings are particularly strict with respect to HSync. Confirm the actual source timing and selected colour standard before attempting frequency adjustments.
 
-The PAL / NTSC switch does not convert 50 Hz into 60 Hz or vice versa. The connected CRT must also support the selected colour standard. `J_SA` provides an option for South American PAL standards, which can require different clock frequencies and video timings. 
+The PAL / NTSC switch does not convert 50 Hz into 60 Hz or vice versa. The connected CRT must also support the selected colour standard. `J_SA` provides an option for South American PAL standards, which can require different clock frequencies and video timings.
 
 ---
 
@@ -182,6 +259,19 @@ Not every VGA output or DisplayPort-to-VGA DAC provides suitable power on pin 9.
 For a normal point-to-point RGBHV connection, retain the appropriate separate-sync configuration and input termination. Passively splitting RGB into two terminated inputs can reduce signal levels. Use a powered VGA distribution amplifier instead of removing termination arbitrarily.
 
 These configuration pads may require soldering. Leave their original configuration unchanged unless required by your source. Refer to the instructions for your board revision for exact pad positions, solder settings and supported electrical sync levels.
+
+### RGBHV and RGBS (combined sync)
+
+The AD723 can accept separate HSync and VSync, or combined sync on its HSync input. When combined sync is used, the encoder's VSync input must be held constant in accordance with its circuit configuration.
+
+| Source | VGA HSync (pin 13) | VGA VSync (pin 14) |
+| --- | --- | --- |
+| RGBHV | Horizontal sync | Vertical sync |
+| RGBS | Combined sync | Disconnected from the encoder's VSync input using the appropriate `J_VSYNC` configuration |
+
+Some RGBS sources continue to output vertical sync pulses on VGA pin 14 even when combined sync is present on pin 13. This can interfere with the encoder. The `J_VSYNC` solder configuration was included specifically to disconnect the incoming VSync signal when necessary.
+
+Do not short sync outputs together. A source carrying sync-on-composite-video or sync-on-luma may require a suitable sync separator or conditioner before connection. Exact solder pad settings and supported input sync levels depend on the board revision and should be confirmed with the developer before changing them.
 
 ---
 
@@ -234,7 +324,7 @@ This allows a CRT with multiple suitable inputs to switch between different anal
 
 ## Adjusting the Frequency Tuning
 
-The separate PAL and NTSC trimmers are fine frequency adjustments, not brightness or sharpness controls. If the picture is already stable and looks good, there is no need to adjust them.
+The separate PAL and NTSC trimmer capacitors are fine frequency adjustments, not brightness or sharpness controls. If the picture is already stable and looks good, there is no need to adjust them.
 
 If tuning is needed:
 
@@ -242,10 +332,65 @@ If tuning is needed:
 2. Use a direct Composite connection to the CRT before introducing RF equipment.
 3. Display a test pattern with fine vertical lines or contrasting colour edges, for example using the 240p Test Suite.
 4. Note the original trimmer position. Use a suitable non-conductive trimming tool to adjust only the control for the selected standard in very small increments.
-5. Check for stable colour and reduced visible dot crawl. If colour lock worsens, return to the original setting.
+5. Remove the tuning tool after each small adjustment and check for stable colour and reduced visible dot crawl. If colour lock worsens, return to the original setting.
 6. Check other compatible modes and games before settling on an adjustment.
 
-Avoid forcing the trimmer or touching surrounding components. Do not adjust anything inside the CRT television. 
+Avoid forcing the trimmer or touching surrounding components. Do not adjust anything inside the CRT television.
+
+### Recommended tuning tools
+
+For the June 2026 board revision, the developer identified the trimmer capacitor as **STC3ME30-T1**, LCSC part number `C22468123`.
+
+- Use a small non-conductive plastic or suitable ceramic trimming tool, such as those used for oscilloscope probe adjustment.
+- The recommended flat-blade width is approximately **1.8 mm**. A 2 mm blade does not fit the opening of the specified trimmer.
+- Check the actual component fitted to your board, as later revisions may differ.
+
+Component references: [STC3ME30-T1 product information](https://www.lcsc.com/product-detail/C22468123.html) and [component datasheet](https://item.szlcsc.com/datasheet/STC3ME30-T1/24174643.html).
+
+> [!IMPORTANT]
+> A metal screwdriver can alter the oscillator frequency while it is inserted, even if its handle is insulated. Dot crawl may become almost invisible during adjustment and return when the screwdriver is removed. A likely explanation is parasitic capacitance introduced by the tool and the user's hand. Use a non-conductive tool and always judge the final picture with the tool removed.
+
+### Dot crawl varies between CRTs
+
+The best frequency adjustment is not necessarily the same on every CRT. Different Composite decoders, chassis designs and source timings can change the visibility of the same artifact. An adjustment that looks excellent on one CRT may need refinement on another.
+
+Some viewers prefer slowly moving or nearly stationary dot crawl, while others find rapidly moving artifacts less noticeable. Neither approach necessarily removes the underlying luma/chroma interference. Prioritise stable colour and the least distracting appearance on the intended display, and check several games and resolutions before settling on a setting.
+
+If the picture is already stable and clean, leave the trimmer alone. Frequency tuning is not a substitute for correct modeline timing or proper signal termination.
+
+---
+
+## Testing and Adjusting Image Quality
+
+A few suitable test patterns and games make it easier to distinguish genuine improvements from changes in sharpness or colour lock.
+
+| Test pattern or game | What to look for |
+| --- | --- |
+| White text on a black background | False colours around fine white details; useful for evaluating the Luma Trap |
+| Fine vertical lines or alternating light/dark bands | Cross-colour, rainbow patterns and fine detail |
+| Sonic the Hedgehog or Sonic the Hedgehog 2 waterfalls | Natural dithering blending and pseudo transparency |
+| High-contrast coloured edges | Moving dot crawl and colour fringes |
+| Colour bars (e.g. 240p Test Suite) | Stable colour reproduction and correct PAL/NTSC selection |
+
+Start with a direct Composite connection. If possible, use the same CRT, source mode and scene when comparing S-Video, Composite or different tuning positions. A powered VGA splitter can help with comparisons between RGB and encoded outputs.
+
+The goal is not to make Composite indistinguishable from RGB, but to retain the natural characteristics of Composite while reducing distracting artifacts.
+
+---
+
+## Optimizing Switchres Modelines
+
+Switchres generates modelines appropriate to a selected monitor profile. When an RGB signal is fed into an analog colour encoder, the timing must also be suitable for the chosen PAL or NTSC standard.
+
+The horizontal scanning frequency depends on the actual pixel clock and total pixels per line, including blanking. The active resolution alone does not determine whether a mode is suitable for colour encoding. This also applies to super resolutions.
+
+- Start with the existing compatible monitor profile and a conventional mode appropriate to the selected colour standard.
+- Check actual horizontal and vertical timing rather than relying only on the resolution label or nominal refresh rate.
+- Establish stable colour before adjusting the encoder's frequency tuning.
+- Check progressive/interlaced transitions and several games, particularly those using unusual arcade refresh rates.
+- Do not force a CRT or encoder beyond its supported timing ranges in an attempt to reduce dot crawl.
+
+Custom Switchres CRT ranges may help improve colour stability or the appearance of dot crawl in some configurations. No dedicated, validated CRT range for this encoder is currently provided here. Such profiles should only be published after testing across representative modes and CRTs.
 
 ---
 
@@ -287,6 +432,14 @@ See [Wireless RF Broadcasting - Authentic Retro Gaming over Analog RF](https://g
 
 The enclosure design is intended to protect the PCB during regular use. The image is a design render, not a photograph of a finished retail unit.
 
+### 3D-printable enclosure
+
+The enclosure-compatible PCB design includes two M3 mounting holes. Two M3 screws are installed from the underside into the plastic of the top case. The case provides access to the VGA input, S-Video and Composite outputs and side-mounted USB-C power connector.
+
+The developer has prepared 3D-printable enclosure files for the VGA-to-S-Video/CVBS encoder. Confirm that the enclosure matches your PCB revision before printing, and use appropriate screw lengths to avoid damaging the PCB or case.
+
+**STL downloads:** Coming soon. The encoder enclosure files will be made available here once they have been prepared for publication.
+
 ---
 
 ## Troubleshooting
@@ -298,15 +451,30 @@ The enclosure design is intended to protect the PCB during regular use. The imag
 | Rolling or unstable picture | Source modeline, sync format, polarity and colour standard |
 | Dim or excessively bright image | RGB termination, incorrect levels or passive splitting |
 | Dot crawl or rainbow patterns | Composite decoder, Luma Trap, source timing and frequency tuning |
-| S-Video is monochrome | Y/C cable or adapter wiring, missing chroma signal or unsupported input |
+| S-Video is monochrome | Enable S-Video mode on the CRT, check Y/C wiring, missing chroma or unsupported input |
+| Composite is blurry after using S-Video | Disable the TV's S-Video mode and select the correct Composite input |
+| Dot crawl returns when the tuning tool is removed | Use a non-conductive tuning tool; check the picture with the tool removed |
+| PAL has colour bands or unstable colour | Check HSync timing, PAL selection and colour lock using a conventional compatible PAL mode |
 | Temporary loss of picture when switching modes | CRT sync/colour lock, timing compatibility and selected standard |
 | No sound | Connect PC audio separately |
 
 If using an RF transmitter, try a direct S-Video or Composite connection first to isolate encoder issues from RF reception problems.
 
+### S-Video through SCART
+
+Some European CRT televisions support S-Video only on a specific SCART input (often AV2). A SCART adapter with an S-Video socket does not guarantee that the television supports Y/C on that input.
+
+Check the television's input settings or AV menu and select S-Video when using Y/C. If a Composite connection is selected instead, disable S-Video mode so the TV decodes the incoming signal correctly. An incorrect input mode can produce a monochrome S-Video image or a degraded Composite image even when the encoder and cable are working correctly.
+
+Some television-specific SCART adapters or input-detection arrangements may require additional configuration. Consult the television's documentation before attempting workarounds.
+
 ## Availability
 
-The encoder has been assembled in batches. Purchase information, ordering links and revision-specific configuration instructions will be added here when available.
+The encoder is produced in small batches by njz3. The AD723 is a legacy encoder IC and component availability may depend on existing stock, so availability can vary between production batches.
+
+For current availability, pricing and shipping information, contact njz3 directly. Direct orders via Discord private message or email are intended to be supported. Confirm current ordering arrangements with the developer before placing an order.
+
+Purchase links, confirmed contact details and revision-specific configuration instructions will be added here when available.
 
 ---
 
