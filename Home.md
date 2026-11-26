@@ -27,6 +27,7 @@
 - ➡️ [VGA to S‐Video and CVBS Encoder (njz3)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/VGA-to-S%E2%80%90Video-and-CVBS-Encoder-%28njz3%29)
 - ➡️ [Wireless RF Broadcasting ‐ Authentic Retro Gaming over Analog RF](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Wireless-RF-Broadcasting-%E2%80%90-Authentic-Retro-Gaming-over-Analog-RF)
 - ➡️ [Digital to Analog (DAC)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Digital-to-Analog-(DAC))
+- ➡️ [DP2VGA ‐ DisplayPort to VGA DAC (njz3)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/DP2VGA-%E2%80%90-DisplayPort-to-VGA-DAC-(njz3))
 
 ### 🎨 Display & CRT Tuning
 - ➡️ [Glossary: CRT Signals & Hardware Explained](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Glossary:-CRT-Signals-&-Hardware-Explained)
