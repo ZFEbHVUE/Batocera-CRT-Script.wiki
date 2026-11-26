@@ -472,9 +472,13 @@ Some television-specific SCART adapters or input-detection arrangements may requ
 
 The encoder is produced in small batches by njz3. The AD723 is a legacy encoder IC and component availability may depend on existing stock, so availability can vary between production batches.
 
-For current availability, pricing and shipping information, contact njz3 directly. Direct orders via Discord private message or email are intended to be supported. Confirm current ordering arrangements with the developer before placing an order.
+**Price for EU customers:** €30
 
-Purchase links, confirmed contact details and revision-specific configuration instructions will be added here when available.
+**Ordering and contact:** `videoamp dot info at gmail.com`
+
+Contact njz3 directly to confirm current stock, ordering arrangements and shipping costs.
+
+US pricing may be higher due to shipping and customs costs. For destinations outside the EU, confirm the total price before ordering.
 
 ---
 
