@@ -43,7 +43,7 @@ Unlike a scan converter, it encodes an already compatible RGB signal without dig
   - [3D-printable enclosure](#3d-printable-enclosure)
 - [Troubleshooting](#troubleshooting)
   - [S-Video through SCART](#s-video-through-scart)
-- [Availability](#availability)
+- [Availability and Ordering](#availability-and-ordering)
 - [Related Wiki Pages and Technical References](#related-wiki-pages-and-technical-references)
 
 </details>
@@ -467,18 +467,22 @@ Some European CRT televisions support S-Video only on a specific SCART input (of
 Check the television's input settings or AV menu and select S-Video when using Y/C. If a Composite connection is selected instead, disable S-Video mode so the TV decodes the incoming signal correctly. An incorrect input mode can produce a monochrome S-Video image or a degraded Composite image even when the encoder and cable are working correctly.
 
 Some television-specific SCART adapters or input-detection arrangements may require additional configuration. Consult the television's documentation before attempting workarounds.
+## Availability and Ordering
 
-## Availability
-
-The encoder is produced in small batches by njz3. The AD723 is a legacy encoder IC and component availability may depend on existing stock, so availability can vary between production batches.
+The encoder is produced in small batches by njz3.
 
 **Price for EU customers:** €30
 
-**Ordering and contact:** `videoamp dot info at gmail.com`
+### How to Order
 
-Contact njz3 directly to confirm current stock, ordering arrangements and shipping costs.
+Contact njz3 directly through either of the following:
 
-US pricing may be higher due to shipping and customs costs. For destinations outside the EU, confirm the total price before ordering.
+- **Discord:** `njz3` (Private Message)
+- **Email:** `videoamp dot info at gmail.com`
+
+Please contact njz3 to confirm current stock, shipping costs and ordering arrangements.
+
+Pricing outside the EU may be higher due to international shipping, customs duties and import fees.
 
 ---
 
