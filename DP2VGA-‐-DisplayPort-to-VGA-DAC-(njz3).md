@@ -143,7 +143,7 @@ Use a VGA cable or adapter that actually carries pin 9. The DP2VGA must be in it
 > [!WARNING]
 > Do not also connect the downstream encoder's USB power supply while its VGA power jumper is closed. Disconnect power before changing jumpers. The maximum permissible current on the DP2VGA's VGA pin 9 has not been established here. A USB supply's current rating does not by itself establish the DAC's safe output current. Confirm the power requirements of other downstream devices before relying on this feature.
 
-See [VGA to S-Video and CVBS Encoder (njz3)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/VGA-to-S%E2%80%90Video-and-CVBS-Encoder-%28njz3%29) for encoder configuration details.
+See [VGA to S-Video and CVBS Encoder (njz3)](VGA-to-S%E2%80%90Video-and-CVBS-Encoder-%28njz3%29) for encoder configuration details.
 
 ## EDID Passthrough
 
@@ -259,7 +259,7 @@ The DP2VGA provides analog RGBHV over VGA, with separate horizontal and vertical
 
 Do not assume that setting a composite-sync capability in an EDID causes the GPU or DAC to output combined sync. Support depends on the complete hardware and driver path. Use a suitable external sync solution where RGBS is required.
 
-See [Recommended Adapters, Sync Solutions & Transcoders](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-%26-Transcoders) for downstream hardware options.
+See [Recommended Adapters, Sync Solutions & Transcoders](Recommended-Adapters,-Sync-Solutions-%26-Transcoders) for downstream hardware options.
 
 ## Firmware and Programming Interface
 
@@ -389,12 +389,12 @@ Pricing outside the EU may be higher due to international shipping, customs duti
 
 ## Related Wiki Pages
 
-- [Batocera CRT Script Wiki](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki)
-- [Digital to Analog (DAC)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Digital-to-Analog-%28DAC%29)
-- [VideoAmp - VGA / Analog RGB CRT Interface with Sync Protection and Optional EDID](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/VideoAmp-%E2%80%90-VGA---Analog-RGB-CRT-Interface-with-Sync-Protection-and-Optional-EDID)
-- [VGA to S-Video and CVBS Encoder (njz3)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/VGA-to-S%E2%80%90Video-and-CVBS-Encoder-%28njz3%29)
-- [Recommended Adapters, Sync Solutions & Transcoders](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-%26-Transcoders)
-- [Wireless RF Broadcasting - Authentic Retro Gaming over Analog RF](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Wireless-RF-Broadcasting-%E2%80%90-Authentic-Retro-Gaming-over-Analog-RF)
+- [Batocera CRT Script Wiki](Home)
+- [Digital to Analog (DAC)](Digital-to-Analog-%28DAC%29)
+- [VideoAmp - VGA / Analog RGB CRT Interface with Sync Protection and Optional EDID](VideoAmp-%E2%80%90-VGA---Analog-RGB-CRT-Interface-with-Sync-Protection-and-Optional-EDID)
+- [VGA to S-Video and CVBS Encoder (njz3)](VGA-to-S%E2%80%90Video-and-CVBS-Encoder-%28njz3%29)
+- [Recommended Adapters, Sync Solutions & Transcoders](Recommended-Adapters,-Sync-Solutions-%26-Transcoders)
+- [Wireless RF Broadcasting - Authentic Retro Gaming over Analog RF](Wireless-RF-Broadcasting-%E2%80%90-Authentic-Retro-Gaming-over-Analog-RF)
 
 Special thanks to njz3 for developing the DP2VGA.
 

@@ -1,490 +1,508 @@
-This guide provides detailed information about each step in the Batocera CRT Script v43 configuration process. Use this when you need to understand what each option means or troubleshoot configuration choices.
+# What Each Script Step Means
+
+Read this while the script is asking its questions. **Nothing is saved until the last one, Confirm and save.**
+
+> [!NOTE]
+> **Zen3 dual-boot:** the first run is Phase 1 and asks different questions ([Dual-Boot Installation](Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11))). These questions are for Phase 2.
+
+## Before the questions
+
+- **First install:** the script saves copies of your original boot files and says where. Press **ENTER**.
+- **Running it again:** see [Running the script again](#running-the-script-again).
+- Some screens in between only show information. Press **ENTER** to move on.
+
+## Short answers
+
+| Step | The script asks | Pick |
+|---|---|---|
+| [1](#step-1-accept-the-welcome) | Welcome screens | Press **ENTER** twice. |
+| [2](#step-2-select-your-graphics-card) | Which graphics card | The card your CRT is plugged into. NVIDIA: **Nvidia_Drivers**, then **true**. Not asked if you have only one card. An R9 380 may reboot once. |
+| [3](#step-3-select-your-crt-output-port) | Which output for the CRT | The port your CRT uses: `VGA-1`, `DVI-I-1` or `DP-1` (with a DAC). Missing? Press **R**. |
+| [4](#step-4-keep-your-geometry-or-pick-a-new-monitor) | Keep your geometry? | **1** if your picture was already adjusted and looks right. Only asked for a `custom` monitor. |
+| [5](#step-5-select-your-monitor-profile) | Which monitor type | A normal CRT TV: **`arcade_15`**. Your exact model if it is listed. A PC CRT: a `vesa_` profile. |
+| [6](#step-6-select-the-boot-resolution) | Boot resolution | The **640x480** line. It may read `@30` or `@60`. |
+| [7](#step-7-select-the-physical-rotation) | Is the screen rotated | **ENTER** (None), unless you physically turned the CRT. |
+| [8](#step-8-select-the-emulationstation-orientation) | EmulationStation orientation | **ENTER** (NORMAL), unless you turned the CRT. |
+| [9](#step-9-usb-polling) | USB polling | **ENTER** to keep the default. |
+| [10](#step-10-usb-arcade-encoders) | USB arcade encoders | **ENTER**, unless you know you need one. |
+| [11](#step-11-guncon2-calibration-resolution) | GunCon2 resolution | **ENTER** to keep 320x240. |
+| [12](#step-12-emulationstation-menu-position) | Keep the menu position | **1** if you already centred the menu. Only asked if it was moved. |
+| [13](#step-13-review-then-confirm-change-or-cancel) | Review | Check the output and resolution, then **1 Confirm and save**. |
 
 ---
 
-## Step 1: Select Your CRT Output Port
+## Step 1: Accept the welcome
+
+When the script asks you to **press ENTER**.
+
+**Pick:** Press **ENTER** twice.
+
+<details>
+<summary>More about this step</summary>
+
+**What This Means**
+
+The first screens are the dedication and the welcome. They name the Batocera version, the people who work on the script, and two warnings:
+
+- AMD Sea Islands cards do not do interlace on the `amdgpu` driver. Those cards use `radeon`.
+- A 240p boot resolution is not supported. EmulationStation themes do not render correctly at 240p. Games can still switch to 240p after they launch.
+
+**How to Choose**
+
+Press **ENTER** to leave the dedication, then press **ENTER** again to accept the terms and start. There is no other choice on these screens.
+
+</details>
+
+---
+
+## Step 2: Select your graphics card
+
+When the script asks: **"Make your choice for graphic card"**
+
+**Pick:** The card your CRT is plugged into. NVIDIA: **Nvidia_Drivers**, then **true**. Not asked if you have only one card. An R9 380 may reboot once: run the script again after it.
+
+<details>
+<summary>More about this step</summary>
+
+**What This Means**
+
+The script lists the graphics devices it found. The number you pick is the card that will drive the CRT.
+
+If the machine has only one graphics device, the script selects it and does not ask.
+
+**How to Choose**
+
+Pick the card that the CRT cable is plugged into. On a machine with both a built-in AMD graphics chip and a separate card, pick the one the CRT is actually using.
+
+**If the card is NVIDIA**
+
+The script then asks: **"Do you want Nvidia_Drivers or NOUVEAU"**
+
+| Choice | What it means |
+|--------|----------------|
+| **Nvidia_Drivers** | The proprietary NVIDIA driver |
+| **NOUVEAU** | The open-source driver |
+
+If you pick **Nvidia_Drivers**, it asks for a driver version:
+
+| Choice | What it means |
+|--------|----------------|
+| **true** | The current driver. This is marked as the recommended choice |
+| **legacy580** | An older driver branch |
+| **legacy470** | An older driver branch |
+
+Pick **true** unless you already know this card needs one of the legacy branches.
+
+**If the card is an ATI R9 380 or 380X**
+
+The script may tell you the card is not ready for 15 kHz and ask you to press **ENTER** so it can add `amdgpu.dc=0` to the boot file. It then asks you to press **ENTER** to reboot. After that reboot, start the script again. If the card is already ready, it only asks you to press **ENTER** to continue.
+
+</details>
+
+---
+
+## Step 3: Select your CRT output port
 
 When the script asks: **"Enter the number of the output you like to use for CRT output"**
 
-### What This Means
+**Pick:** The port your CRT uses: `VGA-1`, `DVI-I-1` or `DP-1` (with a DAC). Missing? Press **R**.
 
-Your GPU has multiple video output connectors. The script scans for available outputs via `xrandr` and presents them as a numbered list. You need to select the port where your CRT is (or will be) connected.
+<details>
+<summary>More about this step</summary>
 
-### Common Output Names
+**What This Means**
+
+The card has more than one video connector. The script scans them and shows a numbered list. You pick the connector the CRT is plugged into, or the connector you will move the CRT to after installation.
+
+Press **R** if the connector you need is missing. That runs one rescan.
+
+**Common Output Names**
 
 | Output Type | Example Names | Notes |
 |-------------|---------------|-------|
-| **VGA (D-Sub)** | `VGA-1`, `VGA-2` | Analog-only; best for CRT (15kHz capable) |
-| **DVI-I** | `DVI-I-1`, `DVI-D-1` | DVI-I supports analog (CRT-capable); DVI-D is digital-only |
-| **DisplayPort** | `DP-1`, `DP-2`, `eDP-1` | Requires a DP-to-VGA DAC for CRT output; eDP-1 is embedded/laptop screen |
-| **HDMI** | `HDMI-1`, `HDMI-2` | Digital-only; NOT suitable for direct CRT connection |
+| **VGA (D-Sub)** | `VGA-1`, `VGA-2` | Analog. This is the direct CRT connection |
+| **DVI-I** | `DVI-I-1` | Has analog pins, so it can drive a CRT. `DVI-D` is digital only |
+| **DisplayPort** | `DP-1`, `DP-2` | Needs a DisplayPort-to-VGA adapter for a CRT. `eDP-1` is a built-in laptop panel |
+| **HDMI** | `HDMI-1`, `HDMI-2` | Digital only. It is not a direct CRT connection |
 
-### How to Choose
+**How to Choose**
 
-1. **If you already have your CRT plugged in:** Select the output where your CRT cable is connected
-2. **If you're using a temporary display (HDMI/DVI-D):** Select the output where your CRT **will** be connected after installation
-3. **If unsure which port is which:** You can physically trace cables from the GPU to each monitor
-4. **If the output you need isn't listed:** Press **R** to rescan outputs once via `xrandr`
+1. **The CRT is already plugged in.** Pick the connector that cable uses.
+2. **You are reading the menu on a temporary HDMI or DVI-D screen.** Pick the connector the CRT will use, not the temporary screen.
+3. **You are not sure which name is which.** Follow the cable from the back of the card.
+4. **The connector is not in the list.** Press **R** once.
 
 > [!TIP]
-> You can always rerun the script later and select a different output if you change your setup or move the CRT to a different port.
+> You can run the script again later and pick a different connector. The monitor file for that connector is written only after you confirm at the end.
 
-### What Happens After Selection
-
-The script configures that specific output port and creates a monitor configuration file (`10-monitor.conf`) specifically for that port. If you later move your CRT to a different port, rerun the script and select the new port—it will update automatically.
+</details>
 
 ---
 
-## Step 2: Select Your Monitor Profile
+## Step 4: Keep your geometry, or pick a new monitor
+
+**Pick:** **1** if your picture was already adjusted and looks right. Only asked for a `custom` monitor.
+
+<details>
+<summary>More about this step</summary>
+
+This question appears only when the current Switchres monitor line is `custom`.
+
+When the script says a custom monitor profile is already saved, it asks:
+
+- **1  Keep this geometry**
+- **2  Pick a new monitor profile**
+
+**What This Means**
+
+`custom` means Switchres is using timing ranges that were adjusted for this tube. Those ranges are the geometry: the size and position of the picture. Keeping them leaves that work in place. The script still applies the boot resolution you choose in this run.
+
+**How to Choose**
+
+Pick **1** if this CRT was already adjusted and the picture size and position are right.
+
+Pick **2** if you want to start from a named monitor profile. The next question is that list. Choosing 2 does not delete the custom file until you confirm the whole install at the end.
+
+If the monitor line is not `custom`, the script skips this question and goes straight to the profile list.
+
+</details>
+
+---
+
+## Step 5: Select your monitor profile
 
 When the script asks: **"Make your choice for monitor type"**
 
-### What This Means
+**Pick:** A normal CRT TV: **`arcade_15`**. Your exact model if it is listed. A PC CRT: a `vesa_` profile.
 
-After selecting your CRT output port, the script presents a **categorized list of monitor profiles**. A monitor profile is a pre-configured set of timing standards (modelines) specific to different CRT types. Selecting the correct profile ensures the script generates safe, compatible video modes for your specific CRT hardware.
+<details>
+<summary>More about this step</summary>
 
-### Understanding Monitor Profile Categories
+This question is skipped when you chose **Keep this geometry**.
 
-The script groups profiles into these categories:
+**What This Means**
+
+A monitor profile is a set of timings for a kind of CRT. The script uses it to decide which boot resolutions are safe to offer next.
+
+**Monitor Profile Categories**
 
 | Category | Profiles | Best For |
 |----------|----------|----------|
-| **Generic CRT standards 15 KHz** | `generic_15`, `ntsc`, `pal` | Standard consumer CRTs without a specific manufacturer profile |
-| **Arcade fixed frequency 15 KHz** | `arcade_15`, `arcade_15ex` | Arcade monitors locked to 15 KHz (Jamma cabinets, arcade displays) |
-| **Arcade fixed frequency 25/31 KHz** | `arcade_25`, `arcade_31` | Arcade monitors locked to 25 KHz or 31 KHz |
-| **Arcade multisync 15/25/31 KHz** | `arcade_15_25`, `arcade_15_31`, `arcade_15_25_31` | Arcade monitors that support multiple frequencies (flexible) |
-| **VESA GTF** | `vesa_480`, `vesa_600`, `vesa_768`, `vesa_1024` | PC GTF (General Timing Formula) compliant monitors |
-| **PC monitor 120 Hz** | `pc_31_120`, `pc_70_120` | High-refresh PC monitors (rare in retro setups) |
-| **Hantarex** | `h9110`, `polo`, `pstar` | Hantarex-brand arcade monitors |
-| **Wells Gardner** | `k7000`, `k7131`, `d9200`, `d9400`, `d9800` | Wells Gardner arcade monitor models |
-| **Makvision** | `m2929` | Makvision arcade monitors |
-| **Wei-Ya** | `m3129` | Wei-Ya arcade monitors |
-| **Nanao** | `ms2930`, `ms929` | Nanao arcade monitor models (common in arcades) |
-| **Rodotron** | `r666b` | Rodotron arcade monitors |
+| **Generic CRT standards 15 KHz** | `generic_15`, `ntsc`, `pal` | A consumer CRT that has no matching model in the list |
+| **Arcade fixed frequency 15 KHz** | `arcade_15`, `arcade_15ex` | A 15 kHz arcade monitor |
+| **Arcade fixed frequency 25/31 KHz** | `arcade_25`, `arcade_31` | An arcade monitor locked to 25 kHz or 31 kHz |
+| **Arcade multisync 15/25/31 KHz** | `arcade_15_25`, `arcade_15_31`, `arcade_15_25_31` | An arcade monitor that accepts more than one of those frequencies |
+| **VESA GTF** | `vesa_480`, `vesa_600`, `vesa_768`, `vesa_1024` | A PC CRT that follows VESA GTF timings |
+| **PC monitor 120 Hz** | `pc_31_120`, `pc_70_120` | A high-refresh PC CRT |
+| **Hantarex** | `h9110`, `polo`, `pstar` | Those Hantarex models |
+| **Wells Gardner** | `k7000`, `k7131`, `d9200`, `d9400`, `d9800` | Those Wells Gardner models |
+| **Makvision** | `m2929` | That Makvision model |
+| **Wei-Ya** | `m3129` | That Wei-Ya model |
+| **Nanao** | `ms2930`, `ms929` | Those Nanao models |
+| **Rodotron** | `r666b` | That Rodotron model |
 
-### How to Choose Your Monitor Profile
+**How to Choose**
 
-**Consumer CRTs and BVM/PVMs — recommended testing order:**
+**A consumer CRT, broadcast monitor, or unmarked tube.** Try profiles in this order:
 
-If you have a consumer CRT, broadcast monitor (BVM/PVM), or unmarked display and aren't sure which profile fits, try profiles in this order:
-
-1. **`arcade_15`** — try this first
-2. **`generic_15`** — if `arcade_15` doesn't look right
-3. **`ntsc`** — if still not correct
-4. **`pal`** — only if your CRT is limited to PAL modes (very rare)
+1. **`arcade_15`**
+2. **`generic_15`**, if `arcade_15` does not look right
+3. **`ntsc`**, if it is still wrong
+4. **`pal`**, only if the tube is limited to PAL
 
 > [!TIP]
-> Most users find `arcade_15` works on the first try. Only move down the list if you have display issues.
+> `arcade_15` is the usual first choice. Move down the list only if the picture is wrong after you have booted.
 
-**1. If you know your monitor's brand/model:**
-   - Find your monitor in the list (e.g., `ms929` for Nanao, `k7000` for Wells Gardner)
-   - Select that profile number
+**You know the brand and model.** Pick that name. Examples: `ms929` for that Nanao, `k7000` for that Wells Gardner.
 
-**2. If you have a generic consumer CRT (home arcade, jamma cab, or unmarked):**
-   - Use the testing order above: `arcade_15` → `generic_15` → `ntsc` → `pal`
+**The tube accepts more than one frequency.** Pick the multisync profile that lists the frequencies it supports. If you are not sure, start with `arcade_15`.
 
-**3. If you have a multisync arcade monitor (supports multiple frequencies):**
-   - Use `arcade_15_25`, `arcade_15_31`, or `arcade_15_25_31` depending on which frequencies your monitor supports
-   - If unsure, start with `arcade_15` (most emulators default to 15 KHz)
+**It is a PC VGA CRT.** Pick a VESA profile: `vesa_480`, `vesa_600`, `vesa_768`, or `vesa_1024`.
 
-**4. If you have a PC/VESA monitor:**
-   - Use one of the VESA profiles: `vesa_480`, `vesa_600`, `vesa_768`, or `vesa_1024`
-   - VESA profiles support higher resolutions (800×600+) typical of PC monitors
+**Profile Descriptions**
 
-### Profile Descriptions
+| Profile | Use it for |
+|---------|------------|
+| **generic_15** | A basic 15 kHz CRT |
+| **ntsc** | 15 kHz with NTSC color timing |
+| **pal** | 15 kHz with PAL color timing |
+| **arcade_15** | A standard 15 kHz arcade tube. This is the most common choice |
+| **arcade_15ex** | The extended 15 kHz arcade variant |
+| **arcade_25** | A tube locked to 25 kHz |
+| **arcade_31** | A tube locked to 31 kHz |
+| **arcade_15_25** | 15 kHz and 25 kHz |
+| **arcade_15_31** | 15 kHz and 31 kHz |
+| **arcade_15_25_31** | 15 kHz, 25 kHz, and 31 kHz |
 
-#### Generic 15 KHz Profiles
+**What Happens After Selection**
 
-| Profile | Use Case |
-|---------|----------|
-| **generic_15** | Basic 15 KHz CRT; works with most arcade games and consoles |
-| **ntsc** | 15 KHz optimized for NTSC (North American) color timing |
-| **pal** | 15 KHz optimized for PAL (European) color timing |
+The script loads that profile's timings and builds the boot-resolution list for the next question. A different profile can show a different list.
 
-Choose `ntsc` if you're in North America or have an NTSC-aligned CRT; choose `pal` if you're in Europe or have a PAL CRT; otherwise use `generic_15`.
-
-#### Arcade Fixed Frequency Profiles
-
-| Profile | Frequency | Use Case |
-|---------|-----------|----------|
-| **arcade_15** | 15 KHz only | Standard arcade cabinet; most compatible |
-| **arcade_15ex** | 15 KHz (extended) | Extended 15 KHz variant for specific hardware |
-| **arcade_25** | 25 KHz only | Some arcade monitors (less common) |
-| **arcade_31** | 31 KHz only | Some arcade monitors (less common) |
-
-Most arcade enthusiasts use `arcade_15` because it's the most common arcade frequency.
-
-#### Multisync Arcade Profiles
-
-| Profile | Frequencies | Use Case |
-|---------|-------------|----------|
-| **arcade_15_25** | 15 KHz + 25 KHz | Flexible arcade monitor |
-| **arcade_15_31** | 15 KHz + 31 KHz | Flexible arcade monitor |
-| **arcade_15_25_31** | 15 KHz + 25 KHz + 31 KHz | Most flexible; supports all common frequencies |
-
-If your monitor is multisync, choose the profile that matches its supported frequencies. If unsure, start with `arcade_15` (defaults to 15 KHz).
-
-#### Manufacturer-Specific Profiles
-
-| Manufacturer | Profiles | Notes |
-|--------------|----------|-------|
-| **Nanao** | `ms2930`, `ms929` | Popular in arcade communities; very reliable |
-| **Wells Gardner** | `k7000`, `k7131`, `d9200`, `d9400`, `d9800` | Professional arcade monitors; widely used |
-| **Hantarex** | `h9110`, `polo`, `pstar` | European arcade monitors |
-| **Makvision** | `m2929` | Soviet-era arcade monitors (rare) |
-| **Wei-Ya** | `m3129` | Soviet-era arcade monitors (rare) |
-| **Rodotron** | `r666b` | Specialized arcade monitor (uncommon) |
-
-If you have a manufacturer-specific monitor, use the matching profile for best compatibility.
-
-### What Happens After Selection
-
-Once you select a monitor profile, the script:
-1. Loads that profile's timing standards from the Switchres database
-2. Uses those timings to generate a list of **available EDID resolutions** (next step)
-3. Only resolutions that are safe for your chosen profile will appear in Step 3
-
-The profile determines which resolutions are available—different profiles support different resolution options.
-
-> [!TIP]
-> If you're unsure which profile to use, **start with `arcade_15`**. It's the most universal 15 KHz profile and works with the vast majority of arcade monitors and setups. You can always rerun the script later if you find a better match.
+</details>
 
 ---
 
-## Step 3: Select Your CRT Resolution (EDID Resolution)
+## Step 6: Select the boot resolution
 
 When the script asks: **"Make your choice for the EDID Resolution"**
 
-### What This Means
+**Pick:** The **640x480** line. It may read `@30` or `@60`.
 
-The script presents a list of predefined resolution options that match common CRT display types. These resolutions determine:
-- The horizontal and vertical pixel count
-- The refresh rate (Hz)
-- Whether the signal is interlaced (i) or progressive (p)
+<details>
+<summary>More about this step</summary>
 
-This is **NOT** a freeform text entry—you must pick from the numbered list provided.
+**What This Means**
 
-### Understanding the Resolution Format
+This is the resolution used to boot and to draw EmulationStation. It is a numbered list. You cannot type your own resolution. Lines marked disabled cannot be selected.
 
-Resolutions are shown as: **`HORIZONTALxVERTICAL@REFRESHRATE Hz`**
+The form is **`WIDTHxHEIGHT@REFRESH Hz`**. `640x480@60Hz` is 640 pixels across, 480 down, redrawn 60 times a second.
 
-Example: `640x480@60Hz` means:
-- **640** = horizontal pixels (width)
-- **480** = vertical pixels (height)  
-- **60Hz** = refresh rate (60 times per second)
+**Common choices**
 
-### Common v43 EDID Resolutions
+The list depends on your monitor profile, so the same resolution can show a different number after the `@`.
 
-#### 15kHz CRTs (Arcade/Consumer Arcade-Style Displays)
+| You may see | What it is |
+|-----------|---------|
+| `640x480@30` or `640x480@60` | The usual choice. On profiles such as `arcade_15` and `generic_15` it reads `@30`, which is normal 480i |
+| `768x576@25` or `768x576@50` | A PAL-style tube, or a larger menu |
+| `800x600@60` | A 31 kHz PC CRT, when offered |
 
-| Resolution | Refresh Rate | Aspect | Use Case |
-|-----------|-------------|--------|----------|
-| 640×480 | 60Hz | 4:3 | Most compatible; standard arcade |
-| 768×576 | 50Hz | 4:3 | PAL region arcade; higher horizontal pixels |
+With the NOUVEAU driver the widths read `1280` instead, for example `1280x480@30`.
 
-#### 31kHz CRTs (PC/VGA Monitors)
+**How to Choose**
 
-| Resolution | Refresh Rate | Aspect | Use Case |
-|-----------|-------------|--------|----------|
-| 640×480 | 60Hz | 4:3 | Standard PC VGA mode |
-| 800×600 | 60Hz | 4:3 | Higher resolution VGA |
-
-### How to Choose
-
-1. **Start with 640×480 @ 60Hz** — most compatible across emulators and games
-2. **Use 768×576 @ 50Hz** if you have a PAL-compatible display or want more horizontal pixel detail
-3. **For 31kHz monitors,** choose 640×480 or 800×600
+Start with the **640x480** line. Use **768x576** when the tube is PAL or you want a larger menu.
 
 > [!IMPORTANT]
-> **240p is NOT supported as a boot/Emulation Station resolution.** The script automatically disables all 240p options because Batocera themes do not have official support for 240p vertical display. 240p can only be used for in-game resolution switching via Switchres, not for boot or EmulationStation UI.
+> **240p cannot be selected as the boot or EmulationStation resolution.** The script disables those lines. Themes do not render correctly at 240p. Switchres can still switch a game to 240p after launch.
 
-### Theme Support
-
-Current Batocera themes officially support:
-- **640×480** ✅ (best support)
-- **768×576** ✅ (good support)
-
-**240p boot/ES is not supported and cannot be used.**
+</details>
 
 ---
 
-## Step 4: Select Your Monitor Rotation
+## Step 7: Select the physical rotation
 
 When the script asks: **"Make your choice for the sens of your rotation screen"**
 
-### What This Means
+**Pick:** **ENTER** (None), unless you physically turned the CRT.
 
-Some CRTs can be physically rotated. This setting tells Batocera and emulators how your monitor is oriented and how to handle vertical games.
+<details>
+<summary>More about this step</summary>
 
-### Rotation Options
+**What This Means**
 
-| Option | Physical Setup | Aspect Ratio | Use Case |
-|--------|---------------|-------------|----------|
-| **None (Default)** | Landscape (wider than tall) | 4:3 | Standard horizontal setup; 99% of users |
-| **Clockwise (90°)** | Portrait (taller than wide), rotated clockwise | Vertical (rotated) | Vertical arcade cabinets |
-| **Counter-Clockwise (270°)** | Portrait (taller than wide), rotated counter-clockwise | Vertical (rotated) | Vertical arcade cabinets (alternate) |
+This is how the tube is sitting on the desk or in the cabinet, not how a single game is drawn.
 
-### Emulation Station Orientation Names
+| Option | The tube is |
+|--------|-------------|
+| **None** | Wider than it is tall. This is the normal horizontal setup |
+| **Clockwise** | Turned 90 degrees clockwise, so it is taller than it is wide |
+| **Counter-Clockwise** | Turned 90 degrees the other way |
 
-The script maps your choice to EmulationStation orientation settings:
+**How to Choose**
 
-| Your Choice | ES Orientation | Degrees | Use For |
-|------------|----------------|---------|---------|
-| **None** | NORMAL | 0° | Horizontal games on horizontal screen |
-| **Clockwise** | TATE270 | 270° / -90° | Vertical games (rotated clockwise) |
-| **Counter-Clockwise** | TATE90 | 90° | Vertical games (rotated counter-clockwise) |
+Choose **None** unless you have physically turned the tube. If you have turned it, pick the direction that matches the turn. If the picture is sideways after boot, run the script again and pick the other direction.
 
-### How to Choose
+GroovyMAME can rotate a vertical game on its own. Other emulators are less consistent. The script prints that detail above the question.
 
-1. **If your CRT is in landscape (wider than tall):** Choose **None**
-2. **If your CRT is in portrait (taller than wide):** Choose **Clockwise** or **Counter-Clockwise** depending on which direction matches your physical setup
-3. **If unsure:** Start with **None** — this is the default
-
-### Important Emulator Notes
-
-Different emulators handle rotation differently:
-
-| Emulator | Horizontal Games | Vertical Games | Notes |
-|----------|------------------|----------------|-------|
-| **MAME (GroovyMAME)** | ✅ Works | ✅ Works | Automatically detects and rotates vertical games |
-| **FBNeo** | ✅ Works | ⚠️ Varies | Manual rotation needed for some vertical games |
-| **Libretro cores** | ✅ Works | ⚠️ Limited | Some TATE modes may have issues |
-| **Standalone emulators** | ✅ Works | ⚠️ Limited | Horizontal on rotated screens works; vertical may have bugs |
-| **Future Pinball** | ✅ Works | ✅ Works | Works correctly in both orientations |
-
-> [!NOTE]
-> **Default behavior:** By default, emulators run in horizontal mode (no rotation). Only MAME/GroovyMAME automatically detects vertical games and rotates them. For other emulators, you may need to manually configure rotation per game or system.
+</details>
 
 ---
 
-## Step 5: Advanced Configuration (Optional)
+## Step 8: Select the EmulationStation orientation
 
-> [!WARNING]
-> **⚠️ AT YOUR OWN RISK**
->
-> Advanced configuration options should **ONLY** be used if you:
-> - Understand technical GPU concepts like pixel clock, dotclock, and modelines
-> - Are experiencing specific hardware compatibility issues
-> - Have consulted CRT community resources or support for guidance
->
-> **Incorrect settings can result in:** black screens, unstable video modes, or hardware detection issues. If unsure, **always press ENTER to skip and use defaults**. Defaults work for 99% of users.
+When the script asks: **"Select your EmulationStation orientation"**
 
-When the script asks: **"Do you want to enter the advanced configuration menu?"**
+**Pick:** **ENTER** (NORMAL), unless you turned the CRT.
 
-### What This Means
+<details>
+<summary>More about this step</summary>
 
-Advanced configuration is for experienced users who need to fine-tune hardware-specific settings. **Press ENTER to skip and use defaults** (recommended for most users).
+**What This Means**
 
-### Advanced Options Breakdown
+This is how the EmulationStation menu is drawn on that tube. The script shows four positions, measured from a horizontal monitor:
 
-#### 1/3: Minimum Dotclock Configuration
+| Choice | What you see | Degrees |
+|--------|----------------|---------|
+| **NORMAL** | Horizontal, upright | 0 |
+| **TATE90** | Vertical, turned counter-clockwise | 90 |
+| **INVERTED** | Horizontal, upside down | 180 |
+| **TATE270** | Vertical, turned clockwise | 270 |
 
-**What it is:** The lowest pixel clock (MHz) your GPU can use when generating video modes.
+**How to Choose**
 
-**Default behavior (0 MHz):** Works for almost all users. AMD and modern NVIDIA (Maxwell and newer) GPUs support 0 MHz by design.
+For a normal horizontal tube, pick **NORMAL**.
 
-**When to adjust:**
-- You're experiencing black screen on launch in specific emulators (NES, PC Engine, etc.)
-- You have an older NVIDIA GPU that needs a higher minimum
-- You know your hardware's specific limitations
+For a tube turned on its side, pick the vertical entry that matches Step 7. **Counter-Clockwise** matches **TATE90**. **Clockwise** matches **TATE270**.
 
-**Dotclock Options:**
-| Option | Value | Use Case |
-|--------|-------|----------|
-| **Low** | 0 MHz | Default; recommended for most users |
-| **Mild** | 6 MHz | Older hardware compatibility |
-| **Medium** | 12 MHz | GPU stability issues |
-| **High** | 25 MHz | Very old/restricted GPUs |
-| **CUSTOM** | 0–25 MHz | Enter your own value if known |
-
-#### 1b/3: MAME Monitor Dotclock (Optional)
-
-**What it is:** A separate minimum dotclock setting specifically for MAME/GroovyMAME emulator.
-
-**When this appears:** Only if you configured a specific monitor profile for MAME during installation.
-
-**Default behavior:** Uses the same dotclock as your main monitor (press ENTER to keep it).
-
-#### 2/3: Interlace Force Even Configuration
-
-**What it is:** Fine-tuning for how the script handles interlaced video signals.
-
-**Default behavior (unchecked):** Recommended; uses Switchres defaults.
-
-**When to enable:**
-- You're experiencing display stability issues with interlaced resolutions
-- You have specific CRT compatibility needs
-- Advanced troubleshooting for vertical arcade cabinets
-
-#### 3/3: Switchres Advanced Options
-
-**What it is:** Direct control over Switchres modeline generation parameters.
-
-**Default behavior:** Uses Switchres recommended settings.
-
-**When to use:** Only if directed by CRT community experts or troubleshooting guides.
+</details>
 
 ---
 
-## Step 6: GunCon2 Lightgun Calibration (Optional - Lightgun Users Only)
+## Step 9: USB polling
 
-When the script asks: **"Configure the resolution for calibrating your GunCon2 lightgun"**
+When the script asks: **"Select your USB polling rate option"**
 
-### What This Means
+**Pick:** **ENTER** to keep the default.
 
-If you have a GunCon2 lightgun (arcade light gun controller), this step lets you set the **calibration resolution for the lightgun only**. This resolution is used **only for GunCon2 calibration scripts** and has **NO effect on your boot or Emulation Station resolution**.
+<details>
+<summary>More about this step</summary>
 
-### GunCon2 Configuration Options
+**What This Means**
 
-> [!IMPORTANT]
-> GunCon2 calibration resolution is **completely separate** from your main boot resolution. Changing this does NOT affect your boot/ES display at all. Your boot resolution remains whatever you chose in Step 3 (640×480 or 768×576).
+This changes how often the system reads USB controllers and encoders. Faster polling can make controls feel quicker. It can also use more CPU or misbehave with some devices.
 
-#### Default Calibration (Recommended)
+| Choice | What it means |
+|--------|----------------|
+| **1 Activate (reduce input lag)** | Turn fast polling on |
+| **2 Keep default**, or **ENTER** | Leave Batocera's normal polling |
 
-**Press ENTER to use:** 320×240 @ 60Hz
+Keep the default unless you have a reason to lower controller latency and you can test that the controllers still behave.
 
-**Works best for:**
-- AMD/ATI GPUs
-- NVIDIA Maxwell and newer GPUs
-- Most standard setups
+</details>
 
-**When to use:** Default choice. Calibration accuracy is best at 320×240p for lightgun use.
+---
 
-#### Custom Calibration (Experimental)
+## Step 10: USB arcade encoders
 
-**Choose YES to:**
-- Test alternative resolutions (640×480, 768×576, etc.)
-- Troubleshoot calibration issues on specific hardware
-- Optimize for your GPU's dotclock settings
+When the script asks you to **select your USB arcade encoder(s)**.
 
-**If you choose custom:**
-1. **Enter horizontal resolution** (e.g., 640)
-2. **Enter vertical resolution** (e.g., 480)
-3. **Enter refresh rate** (e.g., 60)
+**Pick:** **ENTER**, unless you know you need one.
 
-### Common GunCon2 Resolutions
+<details>
+<summary>More about this step</summary>
 
-| GPU Type | Recommended Resolution | Why |
-|----------|------------------------|-----|
-| **AMD/ATI** | 320×240 @ 60Hz | Calibration standard; best accuracy |
-| **NVIDIA (Maxwell+)** | 320×240 @ 60Hz | Calibration standard; best accuracy |
-| **Older NVIDIA (dotclock_min=25 MHz)** | 640×480 @ 60Hz | May be required for compatibility |
+**What This Means**
 
-### GunCon2 Setup & Configuration
+Some USB encoder boards need a layout chosen here. You can pick more than one by typing the numbers with spaces or commas, for example `1 2 3`.
 
-After the script completes, you'll have:
-- `GunCon2_Calibration.sh` — calibration script in `/crt/` folder
-- GunCon2 shader & plugin files installed for GroovyMAME
-- udev rules for lightgun device detection
+| Choice | What it means |
+|--------|----------------|
+| **ENTER**, or **0** | You have no encoder, or you want Batocera to handle it. This is the recommended answer |
+| **One or more numbers** | Install the layout for those encoder names |
 
-You can recalibrate at any time by running:
+The script says to press **0** or **ENTER** unless you know you need one of the named layouts.
+
+</details>
+
+---
+
+## Step 11: GunCon2 calibration resolution
+
+When the script asks: **"Configure the resolution for calibrating your GunCon2 lightgun"** and then **"Make your choice"**.
+
+**Pick:** **ENTER** to keep 320x240.
+
+<details>
+<summary>More about this step</summary>
+
+**What This Means**
+
+This resolution is used only to calibrate a GunCon2 light gun. It does not change the boot resolution from Step 6.
+
+| Choice | What it means |
+|--------|----------------|
+| **1 NO**, or **ENTER** | Use 320×240 at 60 Hz. This is the recommended calibration |
+| **2 YES** | Type your own width, height, and refresh rate |
+
+320×240 at 60 Hz is the accurate choice for AMD, ATI, and NVIDIA Maxwell or newer. An older NVIDIA card that needed a 25 MHz dotclock may need 640×480 at 60 Hz instead. Pick **YES** only to try that.
+
+After the install, the calibration script is available at `/userdata/system/scripts/1_GunCon2.sh`.
+
+</details>
+
+---
+
+## Step 12: EmulationStation menu position
+
+**Pick:** **1** if you already centred the menu. Only asked if it was moved.
+
+<details>
+<summary>More about this step</summary>
+
+This question appears only when a saved menu position is not centered. One of the four offsets has to be something other than zero.
+
+The script shows:
+
+- Horizontal position (`screenoffset_x`)
+- Vertical position (`screenoffset_y`)
+- Horizontal size (`screensizeoffset_x`)
+- Vertical size (`screensizeoffset_y`)
+
+Then it asks:
+
+- **1  Keep this menu position**
+- **2  Reset the menu position**
+
+**What This Means**
+
+These numbers are how far the EmulationStation menu was moved and resized on this tube. Keeping them leaves that adjustment. Resetting them puts the menu back to the center, and the four values become 0.
+
+**How to Choose**
+
+Pick **1** if you already lined the menu up on this CRT. Pick **2** if you want the menu back at the default position. If the menu was never moved, the script does not ask.
+
+</details>
+
+---
+
+## Step 13: Review, then confirm, change, or cancel
+
+When the script shows **"Review the CRT install"**.
+
+**Pick:** Check the output and resolution, then **1 Confirm and save**.
+
+<details>
+<summary>More about this step</summary>
+
+**What This Means**
+
+This screen repeats the answers: card, driver, output, monitor profile, geometry when you kept it, boot resolution, rotation, EmulationStation orientation, USB polling, USB encoders, and the GunCon2 calibration. The menu-position question in Step 12 is asked from this screen when it applies.
+
+Nothing is written to the boot partition until you confirm.
+
+| Choice | What it means |
+|--------|----------------|
+| **1 Confirm and save** | Write the boot entry, system files, and overlay, using the answers on this screen |
+| **2 Change answers** | Discard the unconfirmed files and ask the questions again, starting from the graphics card |
+| **3 Cancel** | Stop. The boot partition is not changed |
+
+On a normal install, confirm reboots the machine into CRT mode. On a CRT dual-boot run, confirm saves the CRT overlay and then shuts the machine down. You power it on to boot CRT mode. The screen tells you which of those two will happen.
+
+> [!TIP]
+> Read the output name and the boot resolution on this screen before you press 1. Those are the two answers that most often send the picture to the wrong connector or the wrong size.
+
+</details>
+
+---
+
+## After you confirm
+
+EmulationStation should come up on your CRT. Under **Main Menu > System Settings > Hardware**, **Video Output** and **Video Mode** should match what you confirmed.
+
+**Black screen?** Usually the wrong port (Step 3) or a resolution the CRT cannot show (Step 6). Run the script again and change that answer.
+
+## Running the script again
+
 ```bash
-/userdata/system/scripts/1_GunCon2.sh
+cd /userdata/system/Batocera-CRT-Script/Batocera_ALLINONE && chmod 755 Batocera-CRT-Script-v44.sh && ./Batocera-CRT-Script-v44.sh
 ```
 
----
+It shows **A previous installation was found**. Press **Enter** to run the installer again. The other choices are on [Backup and Restore](Backup-and-Restore-to-Factory-HD-Mode).
 
-## After Configuration: What Happens Next
+After that it **reboots once** to clear the old screen setup. When it is back, run the same command, press **Enter** again, and the questions start.
 
-Once you've completed the configuration steps (output, resolution, rotation, and optionally advanced settings & GunCon2), the script will:
+<details>
+<summary>Why it never asks about dotclock or super-resolution</summary>
 
-1. **Generate an EDID** (monitor firmware) for your CRT using Switchres
-2. **Create modelines** for safe CRT output
-3. **Configure system settings** for your chosen output and resolution
-4. **Prompt you to reboot** to apply all changes
+The installer does not ask about these two settings.
 
-### First Boot After Installation
+- **Minimum dotclock** is set automatically from your graphics card and output. You do not choose it, and the review screen does not show it.
+- **Super-resolution** is not set for the whole system. Set it per emulator, where a game or core needs it.
 
-On first boot after rebooting:
+</details>
 
-1. **Emulation Station should appear on your CRT** in your chosen resolution
-2. **The UI should be readable and properly sized**
-3. **All menus should respond to controller input**
-4. Go to **MAIN MENU > SYSTEM SETTINGS > HARDWARE** to **verify** VIDEO OUTPUT and VIDEO MODE are set correctly (the script sets these automatically; you should not need to configure them manually)
+## Related pages
 
-If you see:
-- **Black screen:** See troubleshooting in [X11 Exclusive Installation](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/X11-Exclusive-Installation) or [Dual-Boot Installation](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Dual%E2%80%90Boot-Installation-(Zen3-Wayland---X11))
-- **Stretched/distorted image:** Your resolution may not match your CRT's native capability
-- **Wrong rotation:** Go back through the script or run it again to select a different rotation
-
----
-
-## Changing Configuration Later
-
-You can rerun the CRT Script at any time to change these settings:
-
-```bash
-/userdata/system/Batocera-CRT-Script/Batocera_ALLINONE/./Batocera-CRT-Script-v43.sh
-```
-
-When you rerun it, you can:
-- Select a different output port
-- Choose a different EDID resolution
-- Adjust rotation
-- Reconfigure everything from scratch
-
-After rerunning and making selections, reboot to apply changes.
-
----
-
-## Troubleshooting Configuration Choices
-
-### "I selected the wrong output port"
-
-→ Rerun the script and select the correct port. The configuration will update automatically.
-
-### "My CRT shows the correct image, but it looks stretched or oversized"
-
-→ Your EDID resolution may not match your CRT's native display size. Try a different resolution from the list.
-
-### "The image is too small or takes up only part of the screen"
-
-→ Your CRT's underscan may be set too aggressively. This is typically a **hardware setting on your CRT monitor** (look for Size, Position, Overscan buttons on the monitor itself).
-
-→ Alternative: Try a higher resolution if available (e.g., 768×576 instead of 640×480).
-
-### "Text is hard to read; everything is cramped"
-
-→ You may be using too low a resolution. Switch to 768×576 @ 50Hz for more screen real estate and better readability.
-
-→ Note: 240p is not supported for boot/Emulation Station.
-
-### "I moved my CRT to a different port and now it's black screen"
-
-→ Rerun the script and select the new port number. The configuration will update automatically.
-
-### "I'm not sure which resolution I actually need"
-
-→ **Start with 640×480 @ 60Hz** — it's the most compatible and well-supported across all games and emulators. It also has the best Batocera theme support.
-
-→ If games look cramped or you want more detail, try 768×576 @ 50Hz next.
-
-### "I want to rotate my games but I'm not sure which rotation option to pick"
-
-→ Unless you have a physically rotated CRT (portrait orientation), choose **None**.
-
-→ If you do have a portrait CRT, test with **Clockwise** first. If it looks wrong, rerun the script and try **Counter-Clockwise**.
-
----
-
-## v43 Configuration Steps Summary
-
-v43 includes these interactive configuration steps:
-
-1. ✅ **Output Selection** — Choose your CRT output port
-2. ✅ **Monitor Profile Selection** — Select your CRT type (arcade_15, ms929, etc.)
-3. ✅ **EDID Resolution Selection** — Pick from predefined CRT-safe resolutions
-4. ✅ **Monitor Rotation** — None, Clockwise, or Counter-Clockwise
-5. ❓ **Advanced Configuration** — Optional; skip for defaults
-6. ❓ **GunCon2 Calibration** — Optional; only if you have a lightgun
-
----
-
-## v43-Specific Notes
-
-**What changed from v42:**
-
-- v43 **automatically disables 240p boot resolutions** due to lack of official Emulation Station theme support
-- v43 **automatically sets VIDEO OUTPUT and VIDEO MODE** during installation, so you no longer need the manual post-installation steps that were required in v42 (verify only)
-
----
+- [Quick Start](Home)
+- [Troubleshooting FAQ](Troubleshooting-FAQ)

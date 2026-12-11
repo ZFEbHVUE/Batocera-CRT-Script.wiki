@@ -206,7 +206,7 @@ The Composite results are consistent with an analog signal path that does not re
 At 60 Hz, one to two frames correspond to approximately 17-33 ms. The HDMI path can therefore introduce a noticeable delay compared with the Composite input.
 
 > [!TIP]
-> Always use the Composite (AV) input for Batocera CRT setups. Use native analog VGA or DVI-I output, or a supported DisplayPort-to-VGA DAC, followed by a suitable RGB-to-Composite encoder. For supported video outputs and adapters, see the [Digital to Analog (DAC)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Digital-to-Analog-%28DAC%29) Wiki page.
+> Always use the Composite (AV) input for Batocera CRT setups. Use native analog VGA or DVI-I output, or a supported DisplayPort-to-VGA DAC, followed by a suitable RGB-to-Composite encoder. For supported video outputs and adapters, see the [Digital to Analog (DAC)](Digital-to-Analog-%28DAC%29) Wiki page.
 
 [RetroRGB HDMI latency comparison - 06:35](https://youtu.be/cx544qSMpB4?t=395)
 
@@ -292,9 +292,9 @@ The Luma Trap reduces unwanted luminance energy around the colour subcarrier, he
 
 For full specifications, setup, PAL/NTSC timing requirements, frequency tuning, jumper configuration and availability, see:
 
-➡️ [VGA to S-Video and CVBS Encoder (njz3)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/VGA-to-S%E2%80%90Video-and-CVBS-Encoder-%28njz3%29)
+➡️ [VGA to S-Video and CVBS Encoder (njz3)](VGA-to-S%E2%80%90Video-and-CVBS-Encoder-%28njz3%29)
 
-The previously recommended Antonio Villena encoder is no longer recommended for new purchases due to recurring community reports of unreliable or defective units. See the [known reliability issues](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-%26-Transcoders#antonio-villena-vga-to-composite--s-video-no-longer-recommended) in the Recommended Adapters Wiki page for further context.
+The previously recommended Antonio Villena encoder is no longer recommended for new purchases due to recurring community reports of unreliable or defective units. See the [known reliability issues](Adapter-and-Transcoder-Notes#antonio-villena-vga-to-composite--s-video-no-longer-recommended) in the Recommended Adapters Wiki page for further context.
 
 ### Other RGB-to-Composite encoders
 
@@ -305,7 +305,7 @@ Other options already documented in the Batocera CRT Script Wiki include:
 | linuxbot3000 RGB VGA to NTSC S-Video / Composite | Compatible VGA/RGB signals | CXA2075-based encoder; check supported sync format and NTSC timing |
 | AxunWorks RGB to Composite & S-Video v2.0 | RGBS | Suitable for a compatible RGBS source; check supported colour standard |
 
-See the existing [Recommended Adapters, Sync Solutions & Transcoders](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-%26-Transcoders) Wiki page for more information.
+See the existing [Recommended Adapters, Sync Solutions & Transcoders](Recommended-Adapters,-Sync-Solutions-%26-Transcoders) Wiki page for more information.
 
 A VideoAmp or VGA-to-SCART sync combiner can optionally be used before an encoder that requires RGBS. It does not itself encode Composite video. A passive VGA-to-RCA cable or a composite-sync signal alone is also not a Composite video encoder.
 
@@ -456,9 +456,9 @@ Additional references:
 
 - [RetroRGB - ZERO LAG, Wireless Composite Video (article)](https://retrorgb.com/zero-lag-wireless-composite-video.html), including model-specific purchase links and a light gun demonstration.
 - [RetroRGB - TV-TX200 - Wireless RF Transmitter Testing (follow-up video)](https://www.youtube.com/watch?v=KeRhAmKWdQA). Published December 30, 2025; the video description confirms the first TV-TX200 sample was defective. The full video transcript and comments have not yet been reviewed.
-- [VGA to S-Video and CVBS Encoder (njz3)](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/VGA-to-S%E2%80%90Video-and-CVBS-Encoder-%28njz3%29).
-- [Batocera CRT Script Wiki - Recommended Adapters, Sync Solutions & Transcoders](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Recommended-Adapters,-Sync-Solutions-%26-Transcoders).
-- [Batocera CRT Script Wiki](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki).
+- [VGA to S-Video and CVBS Encoder (njz3)](VGA-to-S%E2%80%90Video-and-CVBS-Encoder-%28njz3%29).
+- [Batocera CRT Script Wiki - Recommended Adapters, Sync Solutions & Transcoders](Recommended-Adapters,-Sync-Solutions-%26-Transcoders).
+- [Batocera CRT Script Wiki](Home).
 
 Special thanks to Bob from RetroRGB for demonstrating and testing these devices, especially the difference between their analog Composite and HDMI input paths.
 
