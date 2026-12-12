@@ -8,6 +8,9 @@ In a typical setup this means connecting to an arcade CRT monitor or an RGB SCAR
 
 For PCs with supported AMD hardware that lack native analog output, the [DP2VGA - DisplayPort to VGA DAC (njz3)](DP2VGA-%E2%80%90-DisplayPort-to-VGA-DAC-(njz3)) is the preferred DisplayPort-to-VGA DAC. VideoAmp can receive its analog RGBHV output directly. Native VGA or DVI-I analog output remains suitable where available.
 
+> [!NOTE]
+> This page focuses on integration with Batocera CRT Script. For platform-independent hardware documentation, see the [official VideoAmp product page](https://github.com/Redemp/VideoAmp_wiki/wiki/VideoAmp-%E2%80%90-VGA---Analog-RGB-CRT-Interface-with-Sync-Protection-and-Optional-EDID) on the VideoAmp Wiki.
+
 It combines several CRT-friendly functions in one board:
 
 - RGB video amplification for arcade monitor input levels
@@ -1551,6 +1554,10 @@ Yes. VideoAmp improves safety, but it does not replace correct setup and CRT-saf
 
 ### VideoAmp Project / Documentation
 
+- [Official VideoAmp hardware documentation](https://github.com/Redemp/VideoAmp_wiki/wiki/VideoAmp-%E2%80%90-VGA---Analog-RGB-CRT-Interface-with-Sync-Protection-and-Optional-EDID)
+- [Official DP2VGA hardware documentation](https://github.com/Redemp/VideoAmp_wiki/wiki/DP2VGA-%E2%80%90-DisplayPort-to-VGA-DAC-%28njz3%29)
+- [Official VGA2AV (AD723) hardware documentation](https://github.com/Redemp/VideoAmp_wiki/wiki/VGA-to-S%E2%80%90Video-and-CVBS-Encoder-%28njz3%29)
+- [VideoAmp STL case files](https://drive.google.com/file/d/1YUTl2u67dwrsd4I-dXCSrpOxB97NLclg/view?usp=drivesdk)
 - [VideoAmp thread on Gamoover](https://www.gamoover.net/Forums/index.php?topic=44224.0)
 - [VideoAmp thread on Arcade-Projects](https://www.arcade-projects.com/threads/vga-video-amplifier-board-for-arcade-monitor-with-sync-filter.24936/)
 - [VideoAmp internal EDID emulator explanation](https://github.com/Redemp/VideoAmp_wiki/wiki/VideoAmp's-internal-EDID-emulator-usage)
@@ -1559,11 +1566,7 @@ Yes. VideoAmp improves safety, but it does not replace correct setup and CRT-saf
 ### Windows / CRT Emudriver / Switchres Guides
 
 - [VideoAmp Wiki Home](https://github.com/Redemp/VideoAmp_wiki/wiki)
-- [CRT Emudrivers Installation](https://github.com/Redemp/VideoAmp_wiki/wiki/%E2%80%90-1--CRT-Emudrivers-Installation)
-- [How to setup the Switchres Tool](https://github.com/Redemp/VideoAmp_wiki/wiki/%E2%80%90-2-How-to-setup-the-Switchres-Tool)
-- [How to setup RetroArch](https://github.com/Redemp/VideoAmp_wiki/wiki/%E2%80%90-3-How-to-setup-Retroarch)
-- [How to setup GroovyMAME](https://github.com/Redemp/VideoAmp_wiki/wiki/%E2%80%90-4-How-to-setup-GroovyMame)
-- [How to use Switchres to launch games](https://github.com/Redemp/VideoAmp_wiki/wiki/%E2%80%90-5-How-to-use-switchres-to-launch-games)
+- [VideoAmp with CRT Emudriver and Switchres on Windows - Optional EDID Workflow](https://github.com/Redemp/VideoAmp_wiki/wiki/VideoAmp-with-CRT-Emudriver-and-Switchres-on-Windows-%E2%80%90-Optional-EDID-Workflow)
 
 ### Batocera CRT Script
 
