@@ -6,6 +6,9 @@ The encoder is intended for CRT televisions without RGB SCART, Component (YPbPr)
 
 Unlike a scan converter, it encodes an already compatible RGB signal without digital scaling or frame buffering. It does not convert standard 31 kHz PC video modes into 15 kHz CRT modes.
 
+> [!NOTE]
+> This page focuses on integration with Batocera CRT Script. For platform-independent hardware documentation, see the [official VGA to S-Video and CVBS Encoder (VGA2AV) product page](https://github.com/Redemp/VideoAmp_wiki/wiki/VGA-to-S%E2%80%90Video-and-CVBS-Encoder-%28njz3%29) on the VideoAmp Wiki.
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/Redemp/Redemp-Batocera-CRT-Script-wiki-repository/main/wiki_page/njz3-AD723-Encoder-PCB-Front.jpg" alt="Assembled njz3 AD723 encoder" width="650" />
   <br/><b>njz3 VGA to S-Video / CVBS Encoder</b>
@@ -531,7 +534,7 @@ The enclosure-compatible PCB design includes two M3 mounting holes. Two M3 screw
 
 The developer has prepared 3D-printable enclosure files for the VGA-to-S-Video/CVBS encoder. Confirm that the enclosure matches your PCB revision before printing, and use appropriate screw lengths to avoid damaging the PCB or case.
 
-**STL downloads:** Coming soon. The encoder enclosure files will be made available here once they have been prepared for publication.
+**STL downloads:** [DP2VGA and VGA2AV enclosure files](https://drive.google.com/file/d/1-CgrCP0XoyzC6A1r3VY8uWvZ0XcjxnUZ/view?usp=sharing). The shared archive is linked from the [official VideoAmp Wiki](https://github.com/Redemp/VideoAmp_wiki/wiki).
 
 ---
 
@@ -588,7 +591,8 @@ Pricing outside the EU may be higher due to international shipping, customs duti
 
 ## Related Wiki Pages and Technical References
 
-- [Batocera CRT Script Wiki]()
+- [Official VGA2AV (AD723) hardware documentation](https://github.com/Redemp/VideoAmp_wiki/wiki/VGA-to-S%E2%80%90Video-and-CVBS-Encoder-%28njz3%29)
+- [Batocera CRT Script Wiki](Home)
 - [Digital to Analog (DAC)](Digital-to-Analog-(DAC))
 - [DP2VGA - DisplayPort to VGA DAC (njz3)](DP2VGA-%E2%80%90-DisplayPort-to-VGA-DAC-(njz3))
 - [VideoAmp](VideoAmp-%E2%80%90-VGA---Analog-RGB-CRT-Interface-with-Sync-Protection-and-Optional-EDID)
