@@ -4,7 +4,7 @@ New to CRT gaming on Batocera? Read this page first. It covers every decision yo
 
 Already on an older Batocera and trying to upgrade? Start with [Upgrading Batocera](Upgrading-Batocera).
 
-Installing on Batocera 43? The old v43 guide is archived [here](https://github.com/ZFEbHVUE/Batocera-CRT-Script/wiki/Home/ff12fafe6cd682cca065eb6d766a61182de83e9f).
+Installing on Batocera 43? The v43 guide is archived [here](https://github.com/net-terminal-gene/Batocera-CRT-Script-v43-docs/wiki).
 
 ---
 
