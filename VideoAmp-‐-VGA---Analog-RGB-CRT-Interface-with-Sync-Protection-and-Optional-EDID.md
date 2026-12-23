@@ -84,6 +84,7 @@ It combines several CRT-friendly functions in one board:
 - [Cons / Limitations](#cons--limitations)
 - [Image Gallery](#image-gallery)
 - [Quick FAQ](#quick-faq)
+- [Availability and Ordering](#availability-and-ordering)
 - [External Links / Sources](#external-links--sources)
 
 </details>
@@ -254,7 +255,7 @@ Designed for simultaneous SCART OUT and VGA pass-through use.
 ```
 
 > [!IMPORTANT]
-> If you intend to use SCART OUT and the VGA pass-through port simultaneously, explicitly request the **VideoAmp V5.2 Pro model when ordering**. The additional amplification is a Pro-only hardware feature, not a setting that can be enabled in firmware.
+> If you intend to use SCART OUT and the VGA pass-through port simultaneously, explicitly request the **VideoAmp V5.2 Pro** [when ordering](#availability-and-ordering). The additional amplification is a Pro-only hardware feature, not a setting that can be enabled in firmware.
 
 This can be useful if you want to feed a CRT through SCART while also keeping the VGA output connected for pass-through, monitoring, capture, testing, or EDID-related use.
 
@@ -1530,7 +1531,7 @@ The DP2VGA supplies 5 V on VGA pin 9 in its normal USB-powered configuration. Wh
 
 ### Can I use SCART and VGA pass-through simultaneously?
 
-Use the V5.2 Pro for this configuration. Only the Pro has the additional amplification intended to drive both ports at once. On the regular V5.2, it is highly recommended to leave SCART OUT disconnected when using VGA pass-through. Explicitly request the Pro model when ordering.
+Use the V5.2 Pro for this configuration. Only the Pro has the additional amplification intended to drive both ports at once. On the regular V5.2, it is highly recommended to leave SCART OUT disconnected when using VGA pass-through. Explicitly request the Pro model [when ordering](#availability-and-ordering).
 
 ### Does frequency protection also apply to VGA pass-through?
 
@@ -1547,6 +1548,31 @@ The option is **disabled by default** and is not needed for normal clean setups.
 ### Should I still use the Batocera CRT Script safety warnings?
 
 Yes. VideoAmp improves safety, but it does not replace correct setup and CRT-safe monitor profiles.
+
+---
+
+## Availability and Ordering
+
+**njz3** and **Bandicoot** design and build the VideoAmp.
+
+| Model | Price in Europe (excluding shipping) |
+|---|---:|
+| VideoAmp V5.2 (standard) | **€45** |
+| VideoAmp V5.2 Pro | **€55** |
+
+**njz3** confirmed these prices on **22 December 2026**.
+
+### How to Order
+
+To place an order, contact **njz3** using either of the [methods he lists on Arcade-Projects](https://www.arcade-projects.com/threads/vga-video-amplifier-board-for-arcade-monitor-with-sync-filter.24936/post-511211).
+
+- **Discord** · Send a private message to `njz3`.
+- **Email** · Write to `videoamp dot info at gmail.com`.
+
+Include your country and the model you want. Ask njz3 to confirm availability and the total cost including shipping. If you live outside the EU, check whether import fees or customs duties apply.
+
+> [!IMPORTANT]
+> If you plan to use **SCART OUT and VGA pass-through at the same time**, explicitly request the **VideoAmp V5.2 Pro** when ordering. Only the Pro has the extra amplification for both outputs. With the regular **V5.2**, leave SCART OUT disconnected when using VGA pass-through.
 
 ---
 
